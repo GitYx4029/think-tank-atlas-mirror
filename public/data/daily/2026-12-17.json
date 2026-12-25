@@ -1,0 +1,61 @@
+{
+  "day": "2026-12-17",
+  "items": [
+    {
+      "key": "dec26-1219-1216",
+      "category": "气候与能源",
+      "source": "环境诚信项目（EIP）",
+      "published": "2026-12-16",
+      "status": "项目调查",
+      "title": "美国数据中心配套燃气发电项目拟建规模上升",
+      "summary": "EIP 根据截至 11 月 16 日的项目统计和许可文件估计，拟建机组发电容量合计可达 191 吉瓦，项目仍处于不同开发阶段。",
+      "impact": "评估数据中心用电排放时，需分别考虑自备燃气发电和外购电力。",
+      "original": "AI Boom Drives 76% Increase in Proposed Gas Power Plants for Data Centers Since April",
+      "url": "https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/",
+      "focus": true
+    },
+    {
+      "key": "dec26-1210-1210",
+      "category": "可持续金融",
+      "source": "荷兰国库署",
+      "published": "2026-12-10",
+      "status": "发行计划",
+      "title": "荷兰计划在 2027 年秋季发行七年期欧洲绿色债券",
+      "summary": "荷兰国库署宣布，拟在 2027 年 9 月或 10 月按欧洲绿色债券标准发行七年期债券。",
+      "impact": "投资者可继续跟踪正式发行条款及符合欧洲绿色债券标准的项目分配。",
+      "original": "DSTA announces issuance of European Green Bond",
+      "url": "https://english.dsta.nl/latest/news/2026/12/10/dsta-announces-issuance-of-european-green-bond",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1215-1212",
+      "category": "供应链与国际贸易",
+      "source": "EcoVadis、科尔尼",
+      "published": "2026-12-12",
+      "status": "供应商研究",
+      "title": "约 5.6 万家企业的碳管理评估显示，中级向高级过渡是常见难点",
+      "summary": "研究分析 EcoVadis 碳管理工具的评估记录，发现供应商参与与高可靠性或经核验的数据同时出现时，企业实现科学减排目标的比例更高。",
+      "impact": "采购团队可将供应商参与度与数据质量分开评价，决定哪些供应商需要优先辅导或核验。",
+      "original": "The Carbon Maturity Ladder: 5 Breakthrough Actions - EcoVadis",
+      "url": "https://ecovadis.com/blog/carbon-maturity-ladder/",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1203-1118",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-11-18",
+      "status": "适用日期",
+      "title": "挪威和冰岛将从 2027 年元旦起适用 CBAM",
+      "summary": "欧委会说明，进入挪威和冰岛关境的适用商品将按与进入欧盟关境相同的方式适用碳边境调节机制。",
+      "impact": "向两国出口相关商品的供应商可提前与当地进口商确认产品编码和隐含排放数据交接安排。",
+      "original": "Extension of CBAM to Iceland and Norway",
+      "url": "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en",
+      "kind": "watch",
+      "due": "2027-01-01",
+      "focus": false
+    }
+  ]
+}

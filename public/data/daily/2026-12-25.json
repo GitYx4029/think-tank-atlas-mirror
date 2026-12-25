@@ -1,0 +1,101 @@
+{
+  "day": "2026-12-25",
+  "items": [
+    {
+      "key": "epa-tsca-use-specific-risk-final-2026",
+      "category": "政策与监管",
+      "source": "美国环保署（EPA）",
+      "published": "2026-12-23",
+      "status": "最终规则公布并生效",
+      "title": "美国调整化学品风险评估程序，按使用情形分别判定风险",
+      "summary": "美国环保署修订《有毒物质控制法》风险评估程序，12月23日生效。环保署将对纳入评估的各项使用情形分别作出风险判定，取代对化学物质整体作出单一判定的做法。制造商申请风险评估所需提交的信息也有所减少。",
+      "impact": "对美供应化学品的企业宜按具体用途整理暴露数据，避免将一种用途的评估结论套用于其他用途。",
+      "original": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26197.pdf",
+      "focus": true
+    },
+    {
+      "key": "agl-morrison-art-platform-formation",
+      "category": "可持续金融",
+      "source": "AGL Energy",
+      "published": "2026-12-24",
+      "status": "投资平台协议达成，项目转入附条件",
+      "title": "澳大利亚养老基金拟持有风电与储能投资平台50%份额，平台预计承担50亿澳元资本开支",
+      "summary": "AGL宣布与Morrison和澳大利亚退休信托基金（ART）组建投资平台，ART、Morrison支持的Chrysalis Renewables和AGL拟分别持有50%、30%和20%。首批三个项目中，平台预计承担的资本开支约为50亿澳元。各项目权益须在发出开工通知并满足开发、商业和融资条件后方可转入。",
+      "impact": "评估设备订单机会时，供应商应逐项跟踪融资交割和开工通知，平台预算仍可能随采购进展调整。",
+      "original": "AGL establishes a strategic $5bn investment platform with Morrison and ART to deliver over 2 GW of renewable capacity",
+      "url": "https://www.agl.com.au/content/dam/digital/agl/documents/about-agl/news-centre/2026/261224-agl-establishes-strategic-investment-platform.pdf",
+      "focus": true
+    },
+    {
+      "key": "cn-nea-power-stats-2026-nov",
+      "category": "气候与能源",
+      "source": "国家能源局",
+      "published": "2026-12-24",
+      "status": "全国电力统计发布",
+      "title": "中国风电装机同比增长20%，全国发电设备平均利用小时同比减少224小时",
+      "summary": "截至11月底，全国发电装机42.0亿千瓦，同比增长10.8%。其中风电装机7.2亿千瓦，太阳能发电装机13.4亿千瓦，同比分别增长20.0%和15.7%。1至11月，全国发电设备累计平均利用2,633小时，同比减少224小时。",
+      "impact": "风光项目投资方测算发电收入时仍需查阅当地分电源利用小时，全国全口径降幅无法直接反映风电或光伏的消纳情况。",
+      "original": "国家能源局发布2026年1-11月份全国电力统计数据",
+      "url": "https://www.nea.gov.cn/20261224/824aa8efe2e04c9c827b4e6d833a9574/c.html",
+      "focus": false
+    },
+    {
+      "key": "uk-defra-air-damage-tool-discount-2026",
+      "category": "自然与社会",
+      "source": "英国环境、食品与农村事务部（Defra）",
+      "published": "2026-12-23",
+      "status": "评估工具更新",
+      "title": "英国更新空气污染损害成本测算工具，纳入财政部贴现率变化",
+      "summary": "英国环境、食品与农村事务部12月23日更新空气质量评估工具包中的损害成本计算工具，以反映财政部《绿皮书》贴现率的变化。",
+      "impact": "正在比较交通或工业减排方案的评估团队宜用新版工具重算长期效益现值，确保各方案采用相同的贴现假设。",
+      "original": "Assess air quality impacts",
+      "url": "https://www.gov.uk/government/publications/assess-air-quality-impacts",
+      "focus": false
+    },
+    {
+      "key": "scatec-buciumi-storage-financial-close",
+      "category": "可持续金融",
+      "source": "Scatec",
+      "published": "2026-12-22",
+      "status": "融资交割完成，启动建设",
+      "title": "罗马尼亚储能项目完成融资交割，欧洲复兴开发银行提供2,340万欧元无追索权融资",
+      "summary": "Scatec宣布，Buciumi储能项目规模为88兆瓦／176兆瓦时，预计总资本开支5,200万欧元。欧洲复兴开发银行的2,340万欧元项目贷款将由欧盟InvestEU计划提供首损担保。项目计划通过辅助服务和日前、日内市场价差交易获取收入。",
+      "impact": "评估同类储能项目融资可行性时，贷款机构可分别测算电价差收窄对偿债能力的影响，以及首损担保对贷款损失的覆盖程度。",
+      "original": "Scatec has reached financial close and starts construction of battery storage project in Romania",
+      "url": "https://www.scatec.com/en/?p=8986",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "uk-cbam-commencement-watch-20270101",
+      "category": "供应链与国际贸易",
+      "source": "英国政府",
+      "published": "2026-12-17",
+      "status": "政策摘要更新，临近实施",
+      "title": "2027年1月1日英国启动碳边境调节机制，进口商需按5万英镑门槛判断注册义务",
+      "summary": "英国碳边境调节机制（CBAM）适用于自该日起进口的指定商品。进口商须每日判断未来30天预计计入的进口额是否达到5万英镑，并在每月首日回看过去12个月的金额，首年仅回溯至2027年1月1日。",
+      "impact": "英国进口商宜按商品编码和原产地筛查订单，核实豁免条件，并与境外供应商约定排放数据交付时间。",
+      "original": "Carbon Border Adjustment Mechanism (CBAM): Policy summary",
+      "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+      "kind": "watch",
+      "due": "2027-01-01",
+      "focus": false
+    },
+    {
+      "key": "ifrs-s2-ghg-amendments-watch-20270101",
+      "category": "披露与标准",
+      "source": "国际可持续准则理事会（ISSB）",
+      "published": "2025-12-11",
+      "status": "修订已发布，允许提前采用",
+      "title": "IFRS S2温室气体披露修订适用于2027年1月1日或以后开始的年度报告期",
+      "summary": "修订允许企业将范围三第15类排放的计量和披露限定于IFRS S2定义的融资排放。企业拆分融资排放信息时，也可使用全球行业分类标准（GICS）以外的行业分类体系。",
+      "impact": "采用IFRS S2的金融机构宜核对当地采纳安排，在新报告期开始前明确融资排放边界并记录行业分类映射。",
+      "original": "ISSB issues targeted amendments to IFRS S2 to support implementation",
+      "url": "https://www.ifrs.org/news-and-events/news/2025/12/issb-issues-targeted-amendments-ifrs-s2/",
+      "kind": "watch",
+      "due": "2027-01-01",
+      "focus": false
+    }
+  ]
+}

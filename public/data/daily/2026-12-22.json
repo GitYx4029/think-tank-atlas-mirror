@@ -1,0 +1,48 @@
+{
+  "day": "2026-12-22",
+  "items": [
+    {
+      "key": "dec26-1491-1217",
+      "category": "可持续金融",
+      "source": "欧洲环境署",
+      "published": "2026-12-17",
+      "status": "市场研究",
+      "title": "2025 年欧盟绿债发行额达 2,870 亿欧元，占全部债券发行的 8%",
+      "summary": "欧洲环境署报告指出，合格项目储备有限、各成员国参与不均和发行能力差异仍制约绿债供给。",
+      "impact": "准备发债的企业可先梳理可融资项目和资金使用证明，再确定发行规模。",
+      "original": "Unlocking the potential of green bonds to finance Europe's green transition",
+      "url": "https://www.eea.europa.eu/en/newsroom/news/unlocking-the-potential-of-green-bonds-to-finance-europes-green-transition",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1501-1216",
+      "category": "企业与市场实践",
+      "source": "卡特彼勒",
+      "published": "2026-12-16",
+      "status": "产品发布",
+      "title": "卡特彼勒 6060 电动液压矿铲采用双电机设计",
+      "summary": "该机型支持多种电压和频率，并提供反铲、正铲等配置，便于与矿区运载设备匹配。",
+      "impact": "评估矿山设备电动化时，可将供电改造、设备匹配和作业效率纳入同一测算。",
+      "original": "New Cat® 6060 Electric Mining Shovel",
+      "url": "https://www.cat.com/en_US/news/machine-press-releases/new-cat-6060-electric-mining-shovel-helps-mines-lower-emissions-boost-productivity.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1485-1217",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-12-17",
+      "status": "适用日期",
+      "title": "欧盟零毁林法规主要义务将适用于大中型经营者",
+      "summary": "欧委会提示，适用时间取决于主体规模、商品生产日期及投放市场时间，部分木材产品另有过渡安排。",
+      "impact": "涉及相关商品的企业应先核实产品编码和经营者身份，再检查来源地资料是否齐备。",
+      "original": "The EUDR Regulation takes effect from 30 December 2026",
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026",
+      "kind": "watch",
+      "due": "2026-12-30",
+      "focus": false
+    }
+  ]
+}

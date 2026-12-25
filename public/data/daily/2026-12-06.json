@@ -1,0 +1,19 @@
+{
+  "day": "2026-12-06",
+  "items": [
+    {
+      "key": "dec26-404-1203",
+      "category": "披露与标准",
+      "source": "丹麦商会",
+      "published": "2026-12-03",
+      "status": "立法进展",
+      "title": "丹麦议会通过年度财务报表法修订，缩小可持续报告范围",
+      "summary": "据丹麦商会，议会于 12 月 1 日通过 L 7 法案，落实欧盟简化方案的部分调整，并取消若干丹麦本国附加要求。",
+      "impact": "在丹麦设有子公司的集团可重新核对当地单体报告义务及集团报送安排。",
+      "original": "Omnibussen er endeligt parkeret i Folketinget – Nu er ESG-regler på plads",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/omnibussen-er-endeligt-parkeret-i-folketinget---nu-er-esg-regler-pa-plads/",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

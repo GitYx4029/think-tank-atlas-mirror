@@ -1,0 +1,62 @@
+{
+  "day": "2026-12-15",
+  "items": [
+    {
+      "key": "dec26-1059-1210",
+      "category": "披露与标准",
+      "source": "IFRS 基金会",
+      "published": "2026-12-10",
+      "status": "对照文件",
+      "title": "IFRS 基金会发布 ISSB 自然披露提案与 TNFD 建议对照",
+      "summary": "对照文件说明两套要求的相同点和差异，并结合 ISSB 现有准则解释拟议实务声明。征询截止日为 2027 年 2 月 19 日。",
+      "impact": "已按 TNFD 编制报告的企业可先标出可复用的内容，再核对提案涉及的补充信息。",
+      "original": "IFRS - IFRS Foundation publishes comparison of ISSB proposed nature-related disclosures and TNFD recommendations",
+      "url": "https://www.ifrs.org/news-and-events/news/2026/12/comparison-proposed-nature-related-disclosures-tnfd-recommendations-publication/",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1105-1210",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-12-10",
+      "status": "立法提案",
+      "title": "欧委会提议建立统一的数字产品护照框架",
+      "summary": "《欧洲产品法案》提案拟整合部分产品规则，推动产品信息数字化，并为适用数字产品护照的产品建立共同框架。",
+      "impact": "出口制造商可将产品标识、技术文件与供应商证明关联，保留按产品法规调整字段的空间。",
+      "original": "Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2738/IP_26_2738_EN.pdf",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1051-1210",
+      "category": "政策与监管",
+      "source": "中国政府网",
+      "published": "2026-12-10",
+      "status": "会议部署",
+      "title": "中央经济工作会议部署落实碳排放双控制度",
+      "summary": "会议提出稳步落实碳排放双控制度，引导高载能产业向新能源富集地区有序转移，同时加强固体废物和新污染物综合治理。",
+      "impact": "高耗能项目选址时可同时比较地区供电结构、碳排放约束和治理成本。",
+      "original": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "url": "https://www.mee.gov.cn/ywdt/szyw/202612/t20261210_1189205.shtml",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1109-1111",
+      "category": "供应链与国际贸易",
+      "source": "英国环境、食品和农村事务部",
+      "published": "2026-11-11",
+      "status": "征询截止",
+      "title": "英国征集木材和森林风险商品尽调制度意见",
+      "summary": "英国政府就大不列颠地区商业活动中使用相关商品的尽调方案征求意见，反馈窗口截至当地时间 2027 年 1 月 17 日 23 时 59 分。",
+      "impact": "涉及相关原料的企业可核对商品清单、来源合法性证明和供应商取证难点。",
+      "original": "Implementing due diligence regulations on the use of timber and forest risk commodities in Great Britain - Defra Consultations",
+      "url": "https://consultations.defra.gov.uk/implementing-due-diligence-regulations-in-great-britain",
+      "kind": "watch",
+      "due": "2027-01-17",
+      "focus": false
+    }
+  ]
+}

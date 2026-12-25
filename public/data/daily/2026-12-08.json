@@ -1,0 +1,46 @@
+{
+  "day": "2026-12-08",
+  "items": [
+    {
+      "key": "dec26-542-1207",
+      "category": "披露与标准",
+      "source": "市场监管总局",
+      "published": "2026-12-07",
+      "status": "获批组建",
+      "title": "全国环境社会治理标准化技术委员会获批组建",
+      "summary": "标委会将统筹 ESG 国家标准制修订，重点包括基础通用、管理、披露实施、评价鉴证和投融资应用。",
+      "impact": "集团建立指标库时，可将数据定义、披露要求和鉴证证据分别维护。",
+      "original": "以环境社会治理（ESG）标准化赋能可持续 发展 全国环境社会治理标准化技术委员会 获批组建",
+      "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_50ccbc6e63e142878e83bf6943dd2a2f.html",
+      "focus": true
+    },
+    {
+      "key": "dec26-546-1203",
+      "category": "披露与标准",
+      "source": "GRI",
+      "published": "2026-12-03",
+      "status": "研究发布",
+      "title": "GRI 解释影响报告与 ISSB 财务披露如何配合",
+      "summary": "GRI 研究讨论企业对外部环境和社会造成的影响，以及可持续议题如何影响企业财务表现，分别说明两种披露视角。",
+      "impact": "开展双重重要性分析时，可将同一议题的外部影响证据和财务传导依据并列记录。",
+      "original": "GRI - One global reporting system, two complementary elements",
+      "url": "https://www.globalreporting.org/news/news-center/one-global-reporting-system-two-complementary-elements/",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-526-1201",
+      "category": "供应链与国际贸易",
+      "source": "商务部",
+      "published": "2026-12-01",
+      "status": "公开征询",
+      "title": "商务部征集 CBAM 及拟议扩围对中国贸易的影响",
+      "summary": "第 66 号公告征集产品准入、成本、销售、就业和直接或间接出口等方面的影响，同时征求企业应对难点及建议。",
+      "impact": "出口商可以按具体产品列出订单、材料成本及客户索取数据的变化，形成可核实的案例。",
+      "original": "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
+      "url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_aa8559495d66460fa25508807dbf1104.html",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

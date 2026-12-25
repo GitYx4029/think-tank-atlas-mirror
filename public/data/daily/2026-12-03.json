@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-03",
+  "items": [
+    {
+      "key": "dec26-488-1202",
+      "category": "评级与资本市场",
+      "source": "CDP",
+      "published": "2026-12-02",
+      "status": "年度评分",
+      "title": "CDP 公布 2026 年 A 名单，约 6% 获评企业取得 A 级",
+      "summary": "CDP 按气候变化、森林和水安全三个领域披露年度表现。6% 的分母为所有获得评分的企业。",
+      "impact": "做同行比较时，先核对企业在哪个主题获得 A 级，再比较披露覆盖面。",
+      "original": "CDP 2026 Scores Show Sustainability Remains a Boardroom Focus",
+      "url": "https://www.cdp.net/en/press-releases/cdp-2026-scores-show-sustainability-remains-a-boardroom-focus",
+      "focus": true
+    },
+    {
+      "key": "dec26-219-1202",
+      "category": "可持续金融",
+      "source": "中国货币网",
+      "published": "2026-12-02",
+      "status": "清单更新",
+      "title": "中欧共同分类目录新增 6 只境内绿债，合计 26 亿元",
+      "summary": "11 月版清单对 10 月银行间市场新发绿债进行筛选，其中 2 只已在发行时获得符合共同分类目录的认证。",
+      "impact": "跨境融资团队可区分发行时认证和发行后筛选，按投资人的要求准备证明。",
+      "original": "符合中欧《共同分类目录》标准的中国存量绿色债券清单(2026年11月版)",
+      "url": "https://www.chinamoney.com.cn/chinese/rdgz/20261202/3459697.html",
+      "focus": false
+    },
+    {
+      "key": "dec26-242-1126",
+      "category": "评级与资本市场",
+      "source": "MSCI",
+      "published": "2026-11-26",
+      "status": "指数审议",
+      "title": "MSCI 调整北美气候变化 CTB 指数的脱碳路径",
+      "summary": "MSCI 在 11 月指数审议中宣布，对代码 728527 的指数按 CTB/PAB 框架第 5.2 节规定的默认方式调整脱碳路径。",
+      "impact": "跟踪气候指数的团队可据此复核组合排放基准，并单独核对实际成分调整。",
+      "original": "ANNOUNCEMENT FOR THE MSCI NORTH AMERICA CLIMATE CHANGE CTB INDEX",
+      "url": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=4gGuElEKviA=",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "day": "2026-11-27",
+  "items": [
+    {
+      "key": "eu-taxonomy-criteria-adoption",
+      "category": "可持续金融",
+      "source": "欧盟委员会",
+      "published": "2026-11-26",
+      "status": "欧委会通过，待审查",
+      "title": "欧委会简化可持续活动分类法的技术筛选标准",
+      "summary": "修订删去重复要求，明确企业可用哪些材料证明符合标准。欧洲议会和欧盟理事会的审查期为四个月，必要时可延长两个月。",
+      "impact": "编制分类法披露的团队可以先对照新旧证据要求，待审查结束后再切换口径。",
+      "original": "Commission adopts amended criteria to simplify the EU taxonomy",
+      "url": "https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en",
+      "focus": true
+    },
+    {
+      "key": "cop31-antalya-outcomes",
+      "category": "气候与能源",
+      "source": "Cornerstone Barristers",
+      "published": "2026-11-24",
+      "status": "会议结果解读",
+      "title": "COP31 未形成总体决定，适应基金仍取得进展",
+      "summary": "据会议法律观察，安塔利亚大会未能就总体决定达成一致。单项决定允许适应基金接收《巴黎协定》第六条第四款机制下划拨的 5% 收益份额。",
+      "impact": "评估气候适应项目资金来源时，可以单独跟踪这条融资渠道的实际拨付。",
+      "original": "COP31 Deep Dive: What Collapsed and What Didn’t",
+      "url": "https://cornerstonebarristers.com/cop31-deep-dive-what-collapsed-and-what-didnt/",
+      "focus": true
+    }
+  ]
+}

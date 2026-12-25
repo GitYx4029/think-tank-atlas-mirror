@@ -1,0 +1,47 @@
+{
+  "day": "2026-12-14",
+  "items": [
+    {
+      "key": "dec26-1009-1211",
+      "category": "披露与标准",
+      "source": "财政部会计司",
+      "published": "2026-12-11",
+      "status": "规划解读",
+      "title": "财政部解读到 2030 年基本建成统一可持续披露准则体系的目标",
+      "summary": "财政部会计司在会计改革与发展规划解读中说明了统一准则体系的建设目标、实施路径和国际衔接安排。",
+      "impact": "企业可以为指标保留来源准则、版本和适用年度，方便后续对照新要求。",
+      "original": "稳步推进国家统一的可持续披露准则体系建设 助力经济社会发展全面绿色转型  ——《会计改革与发展“十五五”规划》系列解读之四",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261210_4006280.htm",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1013-1208",
+      "category": "政策与监管",
+      "source": "加州空气资源委员会",
+      "published": "2026-12-08",
+      "status": "执法通知",
+      "title": "加州明确 2027 年范围一、二排放报告的执法安排",
+      "summary": "通知说明，如企业善意保留上一财年排放相关数据并据实申报，监管机构对该周期报告不完整的情况给予执法宽容。未提交报告或规定声明仍可能被调查。",
+      "impact": "适用企业应保存采集、核对及缺失数据处理记录，并确认应提交的文件。",
+      "original": "The Climate Corporate Data Accountability Act – Enforcement Notice",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/2026-12/SB253_EnforcementNotice_Dec2026.pdf",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1022-1210",
+      "category": "可持续金融",
+      "source": "中国银行间市场交易商协会",
+      "published": "2026-12-10",
+      "status": "行业自律",
+      "title": "绿标委审议通过修订绿债评估认证业务检查规程的议案",
+      "summary": "会议还审议了 2025 年度评估认证业务运行情况和评估认证机构市场化评议结果相关议案。",
+      "impact": "发行人选聘评估机构时，可把质量控制和工作底稿留存纳入询价清单。",
+      "original": "强化履职，行稳致远——第二届绿色债券标准委员会召开第四次委员会会议",
+      "url": "https://www.nafmii.org.cn/xhdt/202612/t20261210_327283.html",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

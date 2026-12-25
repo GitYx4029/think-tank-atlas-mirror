@@ -1,0 +1,44 @@
+{
+  "day": "2026-12-04",
+  "items": [
+    {
+      "key": "dec26-285-1202",
+      "category": "供应链与国际贸易",
+      "source": "EUROBAT 等行业组织",
+      "published": "2026-12-02",
+      "status": "行业建议",
+      "title": "欧洲电池行业呼吁为部分护照要求设置至少 18 个月过渡期",
+      "summary": "联合信支持保留 2027 年 2 月 18 日这一核心义务节点，建议为依赖尚未出台配套法规的部分要求另设过渡期。",
+      "impact": "出口企业仍应按现行节点准备核心字段，并单列待配套规则明确的事项。",
+      "original": "Joint Letter: Ensuring a robust Battery Passport launch on 18 Feb 2027: Pragmatic transition period for parts subject to pending secondary legislation - EUROBAT",
+      "url": "https://eurobat.org/resource/4217/",
+      "focus": true
+    },
+    {
+      "key": "dec26-307-1203",
+      "category": "企业与市场实践",
+      "source": "小松制作所",
+      "published": "2026-12-03",
+      "status": "企业披露",
+      "title": "小松连续第 11 年获 CDP 气候 A 级，水安全连续第 7 年获 A",
+      "summary": "小松披露了两个主题的年度评分及各自连续获评年数。",
+      "impact": "工程机械同行对标可分别检查气候目标和生产基地水风险管理，避免用单一等级概括两项表现。",
+      "original": "Komatsu recognized by CDP as the “A List” with the highest rating for climate change and water",
+      "url": "https://www.komatsu.jp/en/newsroom/2026/20261203",
+      "focus": false
+    },
+    {
+      "key": "dec26-298-1203",
+      "category": "气候与能源",
+      "source": "国际电信联盟",
+      "published": "2026-12-03",
+      "status": "标准化研究",
+      "title": "国际电联设立人工智能与能源焦点组",
+      "summary": "工作组将同时关注人工智能用电需求以及利用人工智能提高能源系统效率的机会。",
+      "impact": "评估数据中心项目时，可分别记录计算负荷增加的用电量和调度优化带来的节能量。",
+      "original": "AI and energy: Rising demand, new opportunities - ITU",
+      "url": "https://www.itu.int/hub/2026/12/ai-and-energy-rising-demand-new-opportunities/",
+      "focus": false
+    }
+  ]
+}

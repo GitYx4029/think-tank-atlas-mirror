@@ -1,0 +1,33 @@
+{
+  "day": "2026-12-07",
+  "items": [
+    {
+      "key": "dec26-465-1204",
+      "category": "气候与能源",
+      "source": "英格兰银行",
+      "published": "2026-12-04",
+      "status": "风险分析",
+      "title": "英格兰银行将保险可得性列为长期气候风险传导渠道",
+      "summary": "央行分析了物理风险上升如何影响保险供应和保费负担，并讨论经济增长、财政支出与融资成本的变化。",
+      "impact": "企业做场地气候情景分析时，可将保费、免赔额和无法续保的损失分别估算。",
+      "original": "It’s getting hot in here: climate-related risks to financial stability",
+      "url": "https://www.bankofengland.co.uk/bank-insights/2026/its-getting-hot-in-here-climate-related-risks-to-financial-stability",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-461-1201",
+      "category": "可持续金融",
+      "source": "年利达律师事务所",
+      "published": "2026-12-01",
+      "status": "交易披露",
+      "title": "农发行发行 46 亿元离岸人民币债券，涉及生物多样性项目",
+      "summary": "据交易法律顾问，交易包括 10 亿元三年期玉兰债和 36 亿元五年期绿色点心债，资金投向涵盖生物多样性等合格项目。",
+      "impact": "项目方准备融资材料时，可对照不同债券的资金用途和项目资格要求。",
+      "original": "Linklaters advises on Agricultural Development Bank of China’s landmark biodiversity-themed green dim sum and Yulan bond issuances",
+      "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/december/linklaters-advises-on-agricultural-development-bank-of-chinas-green-dim-sum-and-yulan-bond-issuances",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

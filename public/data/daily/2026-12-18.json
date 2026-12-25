@@ -1,0 +1,46 @@
+{
+  "day": "2026-12-18",
+  "items": [
+    {
+      "key": "dec26-1277-1217",
+      "category": "气候与能源",
+      "source": "欧盟委员会",
+      "published": "2026-12-17",
+      "status": "征求意见",
+      "title": "欧委会就可再生燃料可持续认证规则修订征求反馈",
+      "summary": "草案涉及可再生燃料可持续性和温室气体减排标准的合规核验，反馈截止日为 2027 年 1 月 28 日。",
+      "impact": "燃料生产商和认证机构可核对草案中的验证要求，整理供应链证明缺口。",
+      "original": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
+      "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
+      "focus": true
+    },
+    {
+      "key": "dec26-1273-1214",
+      "category": "评级与资本市场",
+      "source": "欧洲证券及市场管理局",
+      "published": "2026-12-14",
+      "status": "最终报告",
+      "title": "ESMA 发布欧盟 ESG 评级背书制度指南最终报告",
+      "summary": "报告围绕评级条例第 11 条，讨论欧盟机构为第三国机构出具的评级提供背书时的申请及持续监督要求。",
+      "impact": "跨境使用评级的金融机构可核对评级实际提供方、背书机构和各自承担的责任。",
+      "original": "ESMA84-900617762-2699 Final report on the Guidelines on the endorsement regime under Article 11 of the ESG Rating Regulation",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA84-900617762-2699_Final_Report_for_Guidelines_on_Endorsement_under_ESGRR.pdf",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1299-1210",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-12-10",
+      "status": "平台采购协议",
+      "title": "挪威和冰岛签署 CBAM 共同中央平台采购安排",
+      "summary": "两国于 12 月 7 日签署加入平台联合采购安排的协议，欧委会于 12 月 10 日公布相关进展。",
+      "impact": "在北欧有进口业务的企业可跟踪平台接入安排，明确证书采购由哪一方负责。",
+      "original": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "day": "2026-12-01",
+  "items": [
+    {
+      "key": "dec26-4-1130",
+      "category": "披露与标准",
+      "source": "证券时报",
+      "published": "2026-11-30",
+      "status": "报告发布",
+      "title": "A 股首批 430 家强制披露主体均已提交报告",
+      "summary": "据《2026 年 ESG 及可持续发展报告》统计，2,744 家企业发布 ESG 报告，整体披露率为 50.39%，全市场第三方鉴证率为 11.5%。",
+      "impact": "比较报告可信度时，可继续核对鉴证范围、保证程度及被覆盖的关键指标。",
+      "original": "从“合规成本”到“价值基建” ESG上升为必答题",
+      "url": "https://www.stcn.com/article/detail/4357928.html",
+      "focus": true
+    },
+    {
+      "key": "dec26-14-1014",
+      "category": "评级与资本市场",
+      "source": "EcoVadis",
+      "published": "2026-10-14",
+      "status": "方法更新",
+      "title": "EcoVadis 调整定量问卷，聚焦企业的实质性议题",
+      "summary": "第三季度方法更新中，10 月 14 日发布的调整重组了定量报告问题，引入标准化指标，并按企业实质性影响选择问题。",
+      "impact": "准备参评的企业可按实际收到的题目核对指标边界，避免沿用上次问卷的全套数据。",
+      "original": "Methodology Updates Q3 2026 – EcoVadis Help Center",
+      "url": "https://support.ecovadis.com/hc/en-us/articles/39115659839378-Methodology-Updates-Q3-2026",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-35-1116",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-11-16",
+      "status": "实施细则",
+      "title": "CBAM 明确境外已付碳价如何折算为证书抵扣",
+      "summary": "实施条例 2026/2498 说明了碳价归属、独立认证和应交证书数量的换算方法，并允许在适用时使用默认碳价。",
+      "impact": "出口商可把缴款凭证与产品隐含排放对应，供进口商比较两种计算路径。",
+      "original": "CBAM: Commission adopts rules on the recognition of carbon prices paid in non-EU countries",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-46-1117",
+      "category": "可持续金融",
+      "source": "汇丰集团",
+      "published": "2026-11-17",
+      "status": "授信安排",
+      "title": "汇丰把中国内地低碳产业专项授信扩大至 80 亿美元",
+      "summary": "汇丰将可持续与转型专项授信额度扩大一倍，支持内地低碳及清洁能源企业，并扩大对在内地经营的相关国际企业的支持。",
+      "impact": "企业洽谈海外扩张融资时，可向银行核实项目资格、用途限制和所需证明。",
+      "original": "HSBC expands credit facility for China’s low-carbon sectors to $8bn",
+      "url": "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/hsbc-expands-credit-facility-for-chinas-low-carbon-sectors-to-8bn",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-56-1124",
+      "category": "评级与资本市场",
+      "source": "欧洲证券及市场管理局",
+      "published": "2026-11-24",
+      "status": "工作论文",
+      "title": "ESMA 研究发现，保留 ESG 名称的基金减持化石燃料资产",
+      "summary": "研究发现，基金名称指引出台后，保留 ESG 字样的样本基金将化石燃料持仓削减约 46%，另一些基金选择更名。",
+      "impact": "比较同类基金的可持续投资策略时，需同时查看名称变化和实际持仓。",
+      "original": "ESMA50-481369926-34335 Fund manager reactions to portfolio-based exclusions: Evidence from ESMA’s 2024 guidelines on fund names - working paper",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-11/ESMA50-481369926-34335_Fund_manager_reactions_to_portfolio-based_exclusions_Evidence_from_ESMA_s_2024_guidelines_on_fund_names_-_working_paper.pdf",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

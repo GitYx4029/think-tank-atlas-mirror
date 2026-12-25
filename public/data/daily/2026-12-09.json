@@ -1,0 +1,32 @@
+{
+  "day": "2026-12-09",
+  "items": [
+    {
+      "key": "dec26-605-1207",
+      "category": "披露与标准",
+      "source": "富而德律师事务所",
+      "published": "2026-12-07",
+      "status": "规则讨论",
+      "title": "EFRAG 再次讨论非欧盟集团报告的地域边界",
+      "summary": "据富而德追踪，EFRAG 技术组重新讨论一项混合方案，考虑允许相关非欧盟集团对气候以外的议题仅报告与欧盟相关的影响。",
+      "impact": "跨境集团可以保留按地域拆分数据的能力，等待正式范围明确。",
+      "original": "CSRD and Omnibus I: transposition momentum in Member States, continuing uncertainty for non-EU groups",
+      "url": "https://www.freshfields.com/en/our-thinking/blogs/sustainability/csrd-and-omnibus-i-transposition-momentum-in-member-states-continuing-uncertain-102odcb",
+      "focus": true
+    },
+    {
+      "key": "dec26-626-1203",
+      "category": "可持续金融",
+      "source": "气候债券倡议组织",
+      "published": "2026-12-03",
+      "status": "认证方法",
+      "title": "澳大利亚发行人可凭符合条件的本地分类标准申请气候债券认证",
+      "summary": "气候债券倡议组织推出等效性评估方法，先从澳大利亚可持续金融分类目录入手，识别符合国际气候目标的标准。",
+      "impact": "准备双重认证的发行人可核对哪些技术条件已经被认可，减少重复举证。",
+      "original": "Australian issuers can now achieve global Climate Bonds Certification using national taxonomy criteria",
+      "url": "https://www.climatebonds.net/news-events/press-room/press-releases/australian-issuers-achieve-global-climate-bonds-certification-using-national-taxonomy-criteria",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

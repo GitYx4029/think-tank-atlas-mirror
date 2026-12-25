@@ -1,0 +1,440 @@
+{
+  "sources": [
+    {
+      "id": "msci",
+      "name": "MSCI",
+      "short": "MSCI",
+      "type": "评级与数据",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "ESG与气候数据、投资组合、物理风险与转型风险",
+      "entries": [
+        {
+          "label": "研究与洞察",
+          "url": "https://www.msci.com/research-and-insights"
+        },
+        {
+          "label": "MSCI Institute · 研究洞察",
+          "url": "https://www.msci-institute.com/insights/"
+        }
+      ]
+    },
+    {
+      "id": "spglobal",
+      "name": "S&P Global",
+      "short": "Sustainable1",
+      "type": "评级与数据",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "企业可持续表现、气候风险、能源转型与市场研究",
+      "entries": [
+        {
+          "label": "可持续研究报告",
+          "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports"
+        },
+        {
+          "label": "监管动态追踪",
+          "url": "https://www.spglobal.com/sustainable1/en/insights/regulatory-tracker#q=&rows=10&pagenum=1&sort=es_unified_dt%20desc"
+        }
+      ]
+    },
+    {
+      "id": "pri",
+      "name": "责任投资原则组织",
+      "short": "PRI",
+      "type": "行业组织与倡议",
+      "kind": "投资者倡议网络",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "责任投资、投资者尽责管理、气候与自然议题",
+      "entries": [
+        {
+          "label": "投资与可持续议题",
+          "url": "https://www.unpri.org/responsible-investment/sustainability-issues"
+        }
+      ]
+    },
+    {
+      "id": "pku-mgf",
+      "name": "北京大学国家发展研究院宏观与绿色金融实验室",
+      "short": "MGF Lab",
+      "type": "研究机构",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "宏观金融、气候政策、转型金融与碳市场",
+      "entries": [
+        {
+          "label": "实验室与研究",
+          "url": "https://mgflab.nsd.pku.edu.cn/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "iigf",
+      "name": "中央财经大学绿色金融国际研究院",
+      "short": "IIGF",
+      "type": "研究机构",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "绿色金融、气候融资、银行ESG与行业转型",
+      "entries": [
+        {
+          "label": "研究报告",
+          "url": "https://iigf.cufe.edu.cn/yjcg/yjbg.htm"
+        }
+      ]
+    },
+    {
+      "id": "hkgfa",
+      "name": "香港绿色金融协会",
+      "short": "HKGFA",
+      "type": "行业组织与倡议",
+      "kind": "行业协会",
+      "region": "中国香港",
+      "tier": "priority",
+      "focus": "转型融资、绿色债券、自然金融与香港市场实践",
+      "entries": [
+        {
+          "label": "研究及报告",
+          "url": "https://www.hkgreenfinance.org/資源/?lang=zh-hant"
+        }
+      ]
+    },
+    {
+      "id": "unepfi",
+      "name": "联合国环境规划署金融倡议",
+      "short": "UNEP FI",
+      "type": "行业组织与倡议",
+      "kind": "联合国与金融业合作平台",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "银行、保险、投资机构的可持续业务与风险管理",
+      "entries": [
+        {
+          "label": "出版物",
+          "url": "https://www.unepfi.org/category/publications/"
+        }
+      ]
+    },
+    {
+      "id": "cdp",
+      "name": "CDP",
+      "short": "CDP",
+      "type": "评级与数据",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "气候、水与森林披露，供应链及金融机构数据",
+      "entries": [
+        {
+          "label": "研究与洞察",
+          "url": "https://www.cdp.net/en/insights"
+        }
+      ]
+    },
+    {
+      "id": "climate-bonds",
+      "name": "气候债券倡议组织",
+      "short": "Climate Bonds",
+      "type": "行业组织与倡议",
+      "kind": "非营利市场发展组织",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "绿色与可持续债务市场、转型融资、分类标准",
+      "entries": [
+        {
+          "label": "市场报告",
+          "url": "https://www.climatebonds.net/data-insights/publications"
+        }
+      ]
+    },
+    {
+      "id": "tsinghua-cgfr",
+      "name": "清华大学五道口金融学院绿色金融研究中心",
+      "short": "CGFR",
+      "type": "研究机构",
+      "region": "中国内地",
+      "tier": "reference",
+      "focus": "气候风险分析、绿色金融标准与ESG投资研究",
+      "entries": [
+        {
+          "label": "研究中心",
+          "url": "https://greenfinance.pbcsf.tsinghua.edu.cn/"
+        }
+      ]
+    },
+    {
+      "id": "fsdc",
+      "name": "香港金融发展局",
+      "short": "FSDC",
+      "type": "研究机构",
+      "region": "中国香港",
+      "tier": "reference",
+      "focus": "香港金融市场发展、转型金融、碳市场与影响力投资",
+      "entries": [
+        {
+          "label": "研究与洞察",
+          "url": "https://www.fsdc.org.hk/en/insights/"
+        }
+      ]
+    },
+    {
+      "id": "ngfs",
+      "name": "央行与监管机构绿色金融网络",
+      "short": "NGFS",
+      "type": "准则与方法",
+      "region": "国际",
+      "tier": "reference",
+      "focus": "气候情景、金融风险分析与监管方法",
+      "entries": [
+        {
+          "label": "报告与方法",
+          "url": "https://www.ngfs.net/en/publications-and-statistics/ngfs-publications"
+        }
+      ]
+    },
+    {
+      "id": "issb",
+      "name": "国际可持续准则理事会／IFRS基金会",
+      "short": "ISSB / IFRS",
+      "type": "准则与方法",
+      "region": "国际",
+      "tier": "reference",
+      "focus": "IFRS S1、S2及可持续披露实施材料",
+      "entries": [
+        {
+          "label": "可持续披露知识中心",
+          "url": "https://www.ifrs.org/sustainability/knowledge-hub/"
+        }
+      ]
+    },
+    {
+      "id": "iea",
+      "name": "国际能源署",
+      "short": "IEA",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "reference",
+      "focus": "能源投资、资金来源、行业转型与能源融资",
+      "entries": [
+        {
+          "label": "能源投资专题",
+          "url": "https://www.iea.org/topics/investment"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "market-unepfi-asia-adaptation-20261211",
+      "source_id": "unepfi",
+      "institute": "联合国环境规划署金融倡议（UNEP FI）",
+      "published_at": "2026-12-11",
+      "change_type": "新增内容",
+      "content_type": "市场实践",
+      "title": "亚太银行气候适应实践：风险评估与融资案例",
+      "original_title": "Advancing Climate Adaptation in Banking: Managing Risks, Unlocking Opportunities | Asia Pacific Case Studies",
+      "summary": "UNEP FI梳理泰国大城银行、韩国新韩金融集团和三菱日联的实践，涵盖农业韧性支持、实体风险评估与混合融资。案例还介绍GAIA基金2025年首次募集6亿美元，并区分预期影响与已经实现的成果。",
+      "why_it_matters": "为银行如何将气候适应融入客户支持、信用流程和融资安排提供案例参考。",
+      "url": "https://www.unepfi.org/industries/banking/advancing-climate-adaptation-in-banking-managing-risks-unlocking-opportunities-asia-pacific-case-studies/",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "亚太"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "method-cbi-equivalence-20261203",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-12-03",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "Climate Bonds 推出分类标准等效性方法并应用于澳大利亚",
+      "original_title": "Australian issuers can now achieve global Climate Bonds Certification using national taxonomy criteria",
+      "summary": "Climate Bonds推出等效性方法，澳大利亚发行人可使用获认可的本国可持续金融分类标准具体技术条件申请该机构认证，也可继续使用其全球行业标准。该方法逐项评估标准，不会自动认可一国分类体系的全部内容。",
+      "why_it_matters": "展示不同绿色分类体系如何用于减少认证评估重复；认证属于市场自愿安排。",
+      "url": "https://www.climatebonds.net/news-events/press-room/press-releases/australian-issuers-achieve-global-climate-bonds-certification-using-national-taxonomy-criteria",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [
+        "澳大利亚"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "market-nzaoa-observer-20261126",
+      "source_id": "unepfi",
+      "institute": "净零资产所有者联盟（UNEP FI 发布）",
+      "published_at": "2026-11-26",
+      "change_type": "新增内容",
+      "content_type": "市场实践",
+      "title": "净零资产所有者联盟新增观察员加入路径",
+      "original_title": "NZAOA opens new ‘observer’ pathway for asset owners; retains 1.5°C pledge",
+      "summary": "联盟通过治理更新，新增资产所有者观察员身份，观察员可在最长三年内争取成为正式签署方。正式签署方的目标和进展可由联盟或满足同等最低要求的独立第三方审查；更新后的承诺声明保留对《巴黎协定》目标的支持。",
+      "why_it_matters": "有助于判断资产所有者的参与身份与审查安排；观察员不等同于已作正式净零承诺的签署方。",
+      "url": "https://www.unepfi.org/industries/investment/nzaoa-opens-new-observer-pathway-for-asset-owners-retains-1-5c-pledge/",
+      "themes": [
+        "可持续投资",
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续投资"
+    },
+    {
+      "id": "method-cbi-grid-20261125",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-11-25",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "Climate Bonds 更新电网绿色认证标准",
+      "original_title": "Climate Bonds expands green Certification eligibility for electricity grids, opening new opportunity for emerging markets",
+      "summary": "新版输配电与储能认证标准保留原有科学门槛，并为有可信政策和承诺、迈向 2050 年近净零电力系统的电网新增资格路径。适用范围含主电网、微电网和符合条件的储能资产，并引入环境不造成重大损害要求。",
+      "why_it_matters": "为判断转型中的电网项目何时可能获得该机构的绿色认证提供依据；它是认证标准，不是通用法定义务。",
+      "url": "https://www.climatebonds.net/news-events/blog/climate-bonds-expands-green-certification-eligibility-electricity-grids-opening-new-opportunity-emerging-markets",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "method-unepfi-tfc-20261125",
+      "source_id": "unepfi",
+      "institute": "Transformational Finance for Climate Group（UNEP FI 发布）",
+      "published_at": "2026-11-25",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "转型性气候融资工作论文公开征询",
+      "original_title": "Transformational Finance for Climate: From theory of change to implementation – COP31 working paper",
+      "summary": "工作论文征询稿提出四步方法：由各国主导，识别系统性障碍，筛选具有转型潜力的措施，并协调融资与伙伴推进实施。作者建议衔接国家自主贡献和适应计划，让私营部门更早参与可融资方案设计。",
+      "why_it_matters": "可用于分析国家气候目标如何转成项目和融资安排；框架是作者建议，并非获通过的国际规则。",
+      "url": "https://www.unepfi.org/themes/climate-change/blog-transformational-finance-for-climate-cop31/",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-iea-weo-2026",
+      "source_id": "iea",
+      "institute": "国际能源署（IEA）",
+      "published_at": "2026-11-19",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "《世界能源展望2026》：能源安全与转型路径",
+      "original_title": "World Energy Outlook 2026",
+      "summary": "IEA结合最新能源数据与多种情景，分析能源供给冲击、技术选择和政策应对对能源安全、可负担性、排放及经济发展的影响。",
+      "why_it_matters": "为研判能源价格风险、电力需求及长期转型提供情景参考。",
+      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "跨区域"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "气候与能源"
+    },
+    {
+      "id": "research-47632de046b9b5",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-11-06",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "识别支持可持续金融分类标准动员资金的政策工具",
+      "original_title": "Identifying Policy Levers that Support Taxonomies in Mobilising Finance",
+      "summary": "报告研究可持续金融分类标准如何嵌入政策框架，支持资金流向气候和环境目标，重点分析中国和欧盟。机构指出，符合分类标准的数据有限，限制了对政策实际效果的评估。",
+      "why_it_matters": "有助于理解绿色金融标准、配套政策与数据如何共同影响融资实践。",
+      "url": "https://www.climatebonds.net/data-insights/publications/identifying-policy-levers-support-taxonomies-mobilising-finance",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-ea72339b70d561",
+      "source_id": "unepfi",
+      "institute": "UNEP FI / 净零资产所有者联盟",
+      "published_at": "2026-11-05",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "净零资产所有者联盟2026年进展报告",
+      "original_title": "NZAOA 2026 Progress Report",
+      "summary": "报告称，联盟成员2025年气候解决方案投资达7,870亿美元，2023年为5,550亿美元；首个目标周期内88%的目标完全实现。统计范围限于联盟及其报告口径。",
+      "why_it_matters": "提供资产所有者目标完成及气候解决方案投资的实践数据。",
+      "url": "https://www.unepfi.org/publications/nzaoa-2026-progress-report/",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-550522bfe6f845",
+      "source_id": "msci",
+      "institute": "MSCI Institute",
+      "published_at": "2026-11-05",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "转型溢价初现：转型金融追踪器COP31版的五项发现",
+      "original_title": "The transition premium is taking shape: Five highlights from our Transition Finance Tracker, COP31 edition",
+      "summary": "MSCI分析政策压力、企业转型准备度、低碳技术成本和物理风险。按其指数样本，截至2026年9月的十年间清洁能源基础设施表现优于油气生产商；从2020年底起算则油气表现更强。",
+      "why_it_matters": "提供转型准备度与市场表现的研究视角，显示比较时期会影响结果。",
+      "url": "https://www.msci-institute.com/themes/climate/five-highlights-from-our-transition-finance-tracker-cop31-edition/",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-3b6f22cee4ec87",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-11-04",
+      "date_display": "2026-11-04（机构出版物目录；新闻稿为11月5日）",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "超过24万亿美元的气候投资机会",
+      "original_title": "The USD24tn+ Climate Investment Oppportunity",
+      "summary": "机构估算，2026—2035年可持续债务市场潜在投资项目储备超过24万亿美元，其中约16万亿美元来自按年增长5%假设推算的GSS+市场自然增长，约8万亿美元来自全球趋势带来的潜在债务供给。",
+      "why_it_matters": "提供未来可持续债务融资规模的情景参考；数字是基于假设的潜在机会。",
+      "url": "https://www.climatebonds.net/data-insights/publications/usd-24tn-climate-investment-oppportunity",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    }
+  ],
+  "previews": []
+}

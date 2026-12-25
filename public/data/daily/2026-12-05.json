@@ -1,0 +1,32 @@
+{
+  "day": "2026-12-05",
+  "items": [
+    {
+      "key": "dec26-373-1203",
+      "category": "企业与市场实践",
+      "source": "英伟达",
+      "published": "2026-12-03",
+      "status": "企业披露",
+      "title": "英伟达披露 GPU 使用阶段单位算力排放变化",
+      "summary": "从 2023 财年到 2026 财年，每单位算力（PFLOP/s）的排放量由 0.749 吨降至 0.185 吨二氧化碳当量。公司同时披露了自身运营排放。",
+      "impact": "设备制造商对标产品使用阶段排放时，可同时披露单位性能指标与销售产品排放总量。",
+      "original": "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity",
+      "url": "https://blogs.nvidia.com/blog/energy-efficiency-reduce-emissions-intensity/",
+      "focus": true
+    },
+    {
+      "key": "dec26-325-1201",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-12-01",
+      "status": "政治协议",
+      "title": "欧盟就 CBAM 扩围达成政治协议，拟纳入 417 个下游产品编码",
+      "summary": "协议拟自 2028 年 1 月 1 日起覆盖一批碳泄漏风险较高的钢铝密集型下游产品，范围按欧盟商品编码划定。",
+      "impact": "出口团队可先把欧盟商品编码与产品物料清单对应，待正式文本明确后再确定适用范围。",
+      "original": "Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism",
+      "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2634_en.pdf",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

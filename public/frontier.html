@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>气候与可持续前沿 · 经纬</title>
+<meta name="description" content="一站式浏览可持续政策、研究、数据与工具更新，追踪实质变化并直达可靠原文。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/daily.css"><link rel="stylesheet" href="/atlas.css"><link rel="alternate" type="application/rss+xml" href="/rss.xml" title="经纬 · 目录更新"><link rel="alternate" type="application/rss+xml" href="/frontier-rss.xml" title="经纬 · 前沿更新"></head>
+<body class="frontierPage frontierHub">
+<header id="siteHeader"><a href="/">经纬</a><nav><a href="/frontier.html">前沿速览</a><a href="/directory.html">智库目录</a></nav><div id="lightSlot"></div></header>
+<main>
+<section class="frontierHero"><div><h1>气候与可持续前沿<span>.</span></h1><p id="researchCount" aria-live="polite">正在载入资料…</p></div>
+<form id="findAll" class="atlasFind" role="search"><label for="findText">搜索研究、金融与政策</label><div><input id="findText" type="search" placeholder="机构、关键词或政策简称" required><button>搜索</button></div></form></section>
+
+<section id="daily" role="tabpanel" aria-labelledby="dailyTab" tabindex="0" hidden></section>
+<section id="brief" role="tabpanel" aria-labelledby="briefTab" hidden>
+<nav id="issueNav" class="issueNav" aria-label="按议题阅读"></nav>
+<div id="briefBody" aria-live="polite"></div></section>
+<section id="research" role="tabpanel" aria-labelledby="researchTab" tabindex="0" >
+<div class="hubPanelHead"><div><h2>研究与观点精选</h2><p class="hubCollectionCount" id="researchFeedCount" aria-live="polite"></p></div><a class="hubSourceJump" href="#watchlist" data-source-jump="research">智库研究来源</a></div>
+<div id="researchThemes" class="themeFilters hubThemeFilters" aria-label="按主题筛选"></div>
+<div class="hubToolbar hubFeedToolbar"><label class="hubSearch"><span>搜索内容</span><input id="researchSearch" type="search" placeholder="标题、主题或机构" data-feed="research" data-filter="q"></label><label><span>地区</span><select id="researchRegion" aria-label="研究与观点精选地区" data-feed="research" data-filter="region"></select></label><label><span>时间</span><select id="researchPeriod" aria-label="研究与观点精选时间范围" data-feed="research" data-filter="period"><option value="all">全部时间</option><option value="7">近7天</option><option value="30">近30天</option></select></label><details class="hubMoreFilters"><summary>更多筛选</summary><label><span>内容类型</span><select id="researchType" data-feed="research" data-filter="type"></select></label><label><span>来源</span><select id="researchSource" data-feed="research" data-filter="source"></select></label></details><button class="hubReset" type="button" data-reset="research">重置</button></div>
+<p id="researchResult" class="hubResult" aria-live="polite"></p><div id="researchList" class="frontierList hubContentList" aria-live="polite"></div>
+<section id="watchlist" class="hubSourceSection watchlist" tabindex="-1"><div><small class="kicker">THINK TANK SOURCES</small><h2>智库研究来源 <small id="researchSourceCount"></small></h2><p>按机构直达研究栏目，关注正式报告与研究文章。</p></div><div id="watchlistItems" class="financeSourceGrid"></div></section></section>
+<section id="finance" role="tabpanel" aria-labelledby="financeTab" tabindex="0" hidden>
+<div class="hubPanelHead"><div><h2>可持续金融观察</h2><p class="hubCollectionCount" id="financeFeedCount" aria-live="polite"></p></div><a class="hubSourceJump" href="#financeSources" data-source-jump="finance">机构与研究入口</a></div>
+<div id="financeThemes" class="themeFilters hubThemeFilters" aria-label="按主题筛选"></div>
+<div class="hubToolbar hubFeedToolbar"><label class="hubSearch"><span>搜索内容</span><input id="financeSearch" type="search" placeholder="标题、主题或机构" data-feed="finance" data-filter="q"></label><label><span>地区</span><select id="financeRegion" aria-label="可持续金融观察地区" data-feed="finance" data-filter="region"></select></label><label><span>时间</span><select id="financePeriod" aria-label="可持续金融观察时间范围" data-feed="finance" data-filter="period"><option value="all">全部时间</option><option value="7">近7天</option><option value="30">近30天</option></select></label><details class="hubMoreFilters"><summary>更多筛选</summary><label><span>内容类型</span><select id="financeType" data-feed="finance" data-filter="type"></select></label><label><span>来源</span><select id="financeSource" data-feed="finance" data-filter="source"></select></label></details><button class="hubReset" type="button" data-reset="finance">重置</button></div>
+<p id="financeResult" class="hubResult" aria-live="polite"></p><div id="financeList" class="frontierList hubContentList" aria-live="polite"></div>
+<section id="financeSources" class="hubSourceSection" tabindex="-1"><div class="hubPanelHead"><div><small class="kicker">INSTITUTIONS &amp; RESEARCH</small><h2>机构与研究入口 <small id="financeSourceCount"></small></h2><p>优先查看重点来源，专题参考补充报告、准则与方法。</p></div></div><div id="financeTypeFilters" class="themeFilters hubThemeFilters" aria-label="按机构类型筛选"></div><h3 class="hubTierTitle">重点追踪 <span id="financePriorityCount"></span></h3><div id="financePriority" class="financeSourceGrid"></div><details id="financeReference" class="financeReference"><summary>专题与方法参考 <span id="financeReferenceCount"></span></summary><div id="financeReferenceItems" class="financeSourceGrid"></div></details></section></section>
+<section id="policies" role="tabpanel" aria-labelledby="policiesTab" tabindex="0" hidden>
+<div class="deskHead"><h2>政策追踪</h2><button type="button" class="hubTextButton" data-policy-sources>查找政策原文</button></div>
+<div class="hubToolbar"><label class="hubSearch"><span>搜索政策</span><input id="policySearch" type="search" placeholder="名称、适用对象、动态或简称"></label><label><span>地区</span><select id="policyRegion" aria-label="政策地区"></select></label><label><span>主题</span><select id="policyTheme" aria-label="政策主题"></select></label><label><span>政策状态</span><select id="policyStatus" aria-label="政策当前状态"></select></label><button class="hubReset" type="button" data-reset="policies">重置</button></div>
+<details class="hubRecentPolicies"><summary id="updatesTitle">近期政策动态</summary><div id="policyUpdates" class="newsRows"></div></details>
+<p id="policyResult" class="hubResult" aria-live="polite"></p><div id="policyList" class="hubPolicyList" aria-live="polite"></div><section id="policySources" class="hubSourceSection" tabindex="-1"><div class="hubPanelHead"><div><small class="kicker">OFFICIAL POLICY SOURCES</small><h2>政策原文入口</h2><p>聚焦可持续领域，政策状态与具体要求以官方原文为准。</p></div></div><div id="policySourcesItems" class="financeSourceGrid"></div></section>
+</section>
+<footer class="legalBar"><p><strong>免责声明</strong>　本站独立整理公开资料，仅供研究参考，不构成投资、法律或其他专业建议。政策要求以官方原文为准。</p><div class="footerActions"><a href="mailto:playfulesgbycarol@163.com">提建议 · 邮件联系</a></div></footer>
+</main>
+<dialog id="moreDialog" aria-labelledby="moreTitle"><button class="close" type="button" aria-label="关闭">×</button><h2 id="moreTitle">更多研究内容</h2><p>每个研究栏目开放最近 12 篇完整简介，政策基础清单全部免费可读。</p><p>更多内容请联系 <a href="mailto:playfulesgbycarol@163.com">playfulesgbycarol@163.com</a>。欢迎告诉我们哪些内容对你更有帮助。</p></dialog>
+<dialog id="reader" aria-labelledby="readerTitle"><button class="close" type="button" aria-label="关闭阅读">×</button><div id="readerBody"></div><p class="readerLegal">免责声明　仅供研究参考，政策要求以官方原文为准。</p></dialog><script type="module" src="frontier.js"></script>
+</body></html>

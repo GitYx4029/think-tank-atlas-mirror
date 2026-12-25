@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>经纬 · 欧美智库目录</title>
+    <link>https://think-tank-atlas.reagan-park-6434.chatgpt.site/</link>
+    <description>欧美代表性智库目录的数据、来源与功能更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 22 Sep 2026 05:24:58 GMT</lastBuildDate>
+
+    <item>
+      <title>新增 CPI、Grantham Research Institute 与 E3G</title>
+      <link>https://think-tank-atlas.reagan-park-6434.chatgpt.site/</link>
+      <guid isPermaLink="false">think-tank-atlas-climate-specialists-20260922</guid>
+      <pubDate>Tue, 22 Sep 2026 05:24:58 GMT</pubDate>
+      <description>新增气候金融与政策、气候经济与金融体系、气候外交与政策倡议三家专题机构；目录扩展至 38 家。</description>
+    </item>
+    <item>
+      <title>完成三层智库分类与功能角色筛选</title>
+      <link>https://think-tank-atlas.reagan-park-6434.chatgpt.site/</link>
+      <guid isPermaLink="false">think-tank-atlas-taxonomy-20260920</guid>
+      <pubDate>Sat, 20 Sep 2026 07:55:00 GMT</pubDate>
+      <description>新增机构类型、研究领域、功能角色三层分类；支持功能角色筛选、档案与比较导出，并保留 MERICS 与 Clingendael 的来源信息。</description>
+    </item>
+  </channel>
+</rss>

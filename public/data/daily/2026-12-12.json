@@ -1,0 +1,31 @@
+{
+  "day": "2026-12-12",
+  "items": [
+    {
+      "key": "dec26-880-1210",
+      "category": "气候与能源",
+      "source": "英国气象局",
+      "published": "2026-12-10",
+      "status": "年度预测",
+      "title": "英国气象局预计 2027 年全球平均气温可能创纪录",
+      "summary": "以 1850 至 1900 年均值为基线，英国气象局预测 2027 年全球平均气温升幅为 1.58 至 1.82°C，中心估计为 1.70°C。",
+      "impact": "企业安排户外作业和制冷保障时，还需结合厂址所在地区的高温预报。",
+      "original": "2027: Heading for a global temperature record",
+      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+      "focus": true
+    },
+    {
+      "key": "dec26-938-1211",
+      "category": "可持续金融",
+      "source": "欧盟委员会",
+      "published": "2026-12-11",
+      "status": "资金影响报告",
+      "title": "欧盟更新复苏计划绿债的资金分配和减排估算",
+      "summary": "欧委会估计，相关绿债支持的投资每年可避免约 2,180 万吨二氧化碳当量排放，上一版估算为 1,400 万吨。",
+      "impact": "投资者对比两期数据时，应核对新纳入的项目及估算基线。",
+      "original": "NextGenerationEU Green Bonds continue to support sustainable investments across Europe",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2810/IP_26_2810_EN.pdf",
+      "focus": false
+    }
+  ]
+}

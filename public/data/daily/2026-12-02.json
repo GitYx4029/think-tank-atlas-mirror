@@ -1,0 +1,31 @@
+{
+  "day": "2026-12-02",
+  "items": [
+    {
+      "key": "dec26-117-1201",
+      "category": "披露与标准",
+      "source": "财政部、生态环境部",
+      "published": "2026-12-01",
+      "status": "征求意见",
+      "title": "企业生物多样性披露准则草案公开征求意见",
+      "summary": "两部门就第 2 号具体准则草案征求意见，并同步公开起草说明。文件要求在 12 月 18 日前反馈。",
+      "impact": "披露团队可先梳理生产基地与供应链对自然资源的依赖，记录现有数据缺口。",
+      "original": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》意见的函",
+      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "focus": true
+    },
+    {
+      "key": "dec26-150-1201",
+      "category": "可持续金融",
+      "source": "Iberdrola",
+      "published": "2026-12-01",
+      "status": "债券发行",
+      "title": "Iberdrola 发行 10 亿欧元绿色混合债券",
+      "summary": "认购需求超过 60 亿欧元。公司计划用此次发行替换一笔同类债券，维持混合债券总规模稳定。",
+      "impact": "分析新增绿色融资时，应把存量债务再融资与新项目资金分开统计。",
+      "original": "Iberdrola issues €1bn “green” hybrid bond",
+      "url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-issues-1bn-green-hybrid-bond",
+      "focus": false
+    }
+  ]
+}

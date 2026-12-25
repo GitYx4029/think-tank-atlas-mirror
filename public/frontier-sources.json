@@ -1,0 +1,680 @@
+{
+  "sources": [
+    {
+      "name": "世界资源研究所",
+      "short": "WRI",
+      "focus": "气候、自然与数据",
+      "entries": [
+        {
+          "label": "Climate",
+          "url": "https://www.wri.org/climate"
+        },
+        {
+          "label": "Insights",
+          "url": "https://www.wri.org/insights"
+        }
+      ],
+      "id": "think-wri",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "气候政策倡议组织",
+      "short": "CPI",
+      "focus": "气候金融与政策",
+      "entries": [
+        {
+          "label": "Climate Finance",
+          "url": "https://www.climatepolicyinitiative.org/topics/climate-finance/"
+        },
+        {
+          "label": "Climate Finance Tracking",
+          "url": "https://www.climatepolicyinitiative.org/the-programs/climate-finance-tracking/"
+        }
+      ],
+      "id": "think-cpi",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "格兰瑟姆气候变化与环境研究所",
+      "short": "Grantham",
+      "focus": "气候政策与经济",
+      "entries": [
+        {
+          "label": "Research areas",
+          "url": "https://www.lse.ac.uk/granthaminstitute/research-areas/"
+        },
+        {
+          "label": "Publications",
+          "url": "https://www.lse.ac.uk/granthaminstitute/publications/"
+        }
+      ],
+      "id": "think-grantham",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "第三代环境主义",
+      "short": "E3G",
+      "focus": "气候外交与转型",
+      "entries": [
+        {
+          "label": "Latest",
+          "url": "https://www.e3g.org/latest/"
+        },
+        {
+          "label": "Finance & Resilience",
+          "url": "https://www.e3g.org/our-work/finance-amp-resilience/"
+        }
+      ],
+      "id": "think-e3g",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "布鲁盖尔研究所",
+      "short": "Bruegel",
+      "focus": "欧洲经济与气候",
+      "entries": [
+        {
+          "label": "Energy and climate policy",
+          "url": "https://www.bruegel.org/topics/energy-and-climate-policy"
+        },
+        {
+          "label": "Sustainable finance",
+          "url": "https://www.bruegel.org/keyword/sustainable-finance"
+        }
+      ],
+      "id": "think-bruegel",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "欧洲政策研究中心",
+      "short": "CEPS",
+      "focus": "欧盟政策与绿色金融",
+      "entries": [
+        {
+          "label": "Energy, climate change and the environment",
+          "url": "https://www.ceps.eu/ceps-topic/energy-climate-change-environment/"
+        },
+        {
+          "label": "AI, digitalisation and innovation",
+          "url": "https://www.ceps.eu/ceps-topic/ai-digitalisation-innovation/"
+        }
+      ],
+      "id": "think-ceps",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "法国可持续发展与国际关系研究所",
+      "short": "IDDRI",
+      "focus": "可持续发展与治理",
+      "entries": [
+        {
+          "label": "气候研究",
+          "url": "https://www.iddri.org/en/publications-and-events/climate"
+        },
+        {
+          "label": "研究与活动",
+          "url": "https://www.iddri.org/en/publications-and-events"
+        }
+      ],
+      "id": "think-iddri",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "法国",
+      "tier": "priority"
+    },
+    {
+      "name": "海外发展研究所",
+      "short": "ODI Global",
+      "focus": "发展、气候与公平",
+      "entries": [
+        {
+          "label": "Environment",
+          "url": "https://odi.org/en/topics/environment/"
+        },
+        {
+          "label": "Climate finance",
+          "url": "https://odi.org/en/topics/climate-finance/"
+        }
+      ],
+      "id": "think-odi-global",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "皇家国际事务研究所",
+      "short": "Chatham House",
+      "focus": "全球气候与地缘政治",
+      "entries": [
+        {
+          "label": "Environment",
+          "url": "https://www.chathamhouse.org/topics/environment"
+        },
+        {
+          "label": "Environment and Society Centre",
+          "url": "https://www.chathamhouse.org/about-us/our-departments/environment-and-society-centre"
+        }
+      ],
+      "id": "think-chatham-house",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "战略与国际问题研究中心",
+      "short": "CSIS",
+      "focus": "能源、安全与技术",
+      "entries": [
+        {
+          "label": "Energy Security and Climate Change Program — Analysis",
+          "url": "https://www.csis.org/programs/energy-security-and-climate-change-program/analysis"
+        },
+        {
+          "label": "Energy and Sustainability",
+          "url": "https://www.csis.org/topics/energy-and-sustainability"
+        }
+      ],
+      "id": "think-csis",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "name": "彼得森国际经济研究所",
+      "short": "PIIE",
+      "focus": "国际经济与绿色转型",
+      "entries": [
+        {
+          "label": "Climate Change and Environment",
+          "url": "https://www.piie.com/research/economic-issues/climate-change-and-environment"
+        },
+        {
+          "label": "Energy",
+          "url": "https://www.piie.com/research/economic-issues/energy"
+        }
+      ],
+      "id": "think-piie",
+      "group": "智库研究",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "priority"
+    },
+    {
+      "id": "msci",
+      "name": "MSCI",
+      "short": "MSCI",
+      "type": "评级与数据",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "ESG与气候数据、投资组合、物理风险与转型风险",
+      "entries": [
+        {
+          "label": "研究与洞察",
+          "url": "https://www.msci.com/research-and-insights"
+        },
+        {
+          "label": "MSCI Institute · 研究洞察",
+          "url": "https://www.msci-institute.com/insights/"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "spglobal",
+      "name": "S&P Global",
+      "short": "Sustainable1",
+      "type": "评级与数据",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "企业可持续表现、气候风险、能源转型与市场研究",
+      "entries": [
+        {
+          "label": "可持续研究报告",
+          "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports"
+        },
+        {
+          "label": "监管动态追踪",
+          "url": "https://www.spglobal.com/sustainable1/en/insights/regulatory-tracker#q=&rows=10&pagenum=1&sort=es_unified_dt%20desc"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "pri",
+      "name": "责任投资原则组织",
+      "short": "PRI",
+      "type": "行业组织与倡议",
+      "kind": "投资者倡议网络",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "责任投资、投资者尽责管理、气候与自然议题",
+      "entries": [
+        {
+          "label": "投资与可持续议题",
+          "url": "https://www.unpri.org/responsible-investment/sustainability-issues"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "pku-mgf",
+      "name": "北京大学国家发展研究院宏观与绿色金融实验室",
+      "short": "MGF Lab",
+      "type": "研究机构",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "宏观金融、气候政策、转型金融与碳市场",
+      "entries": [
+        {
+          "label": "实验室与研究",
+          "url": "https://mgflab.nsd.pku.edu.cn/index.htm"
+        },
+        {
+          "label": "可持续政策库 · 发现线索",
+          "url": "https://mgflab.nsd.pku.edu.cn/cslm/zcgjsjk/index.htm"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "iigf",
+      "name": "中央财经大学绿色金融国际研究院",
+      "short": "IIGF",
+      "type": "研究机构",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "绿色金融、气候融资、银行ESG与行业转型",
+      "entries": [
+        {
+          "label": "研究报告",
+          "url": "https://iigf.cufe.edu.cn/yjcg/yjbg.htm"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "hkgfa",
+      "name": "香港绿色金融协会",
+      "short": "HKGFA",
+      "type": "行业组织与倡议",
+      "kind": "行业协会",
+      "region": "中国香港",
+      "tier": "priority",
+      "focus": "转型融资、绿色债券、自然金融与香港市场实践",
+      "entries": [
+        {
+          "label": "研究及报告",
+          "url": "https://www.hkgreenfinance.org/資源/?lang=zh-hant"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "unepfi",
+      "name": "联合国环境规划署金融倡议",
+      "short": "UNEP FI",
+      "type": "行业组织与倡议",
+      "kind": "联合国与金融业合作平台",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "银行、保险、投资机构的可持续业务与风险管理",
+      "entries": [
+        {
+          "label": "出版物",
+          "url": "https://www.unepfi.org/category/publications/"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "cdp",
+      "name": "CDP",
+      "short": "CDP",
+      "type": "评级与数据",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "气候、水与森林披露，供应链及金融机构数据",
+      "entries": [
+        {
+          "label": "研究与洞察",
+          "url": "https://www.cdp.net/en/insights"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "climate-bonds",
+      "name": "气候债券倡议组织",
+      "short": "Climate Bonds",
+      "type": "行业组织与倡议",
+      "kind": "非营利市场发展组织",
+      "region": "国际",
+      "tier": "priority",
+      "focus": "绿色与可持续债务市场、转型融资、分类标准",
+      "entries": [
+        {
+          "label": "市场报告",
+          "url": "https://www.climatebonds.net/data-insights/publications"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "tsinghua-cgfr",
+      "name": "清华大学五道口金融学院绿色金融研究中心",
+      "short": "CGFR",
+      "type": "研究机构",
+      "region": "中国内地",
+      "tier": "reference",
+      "focus": "气候风险分析、绿色金融标准与ESG投资研究",
+      "entries": [
+        {
+          "label": "研究中心",
+          "url": "https://greenfinance.pbcsf.tsinghua.edu.cn/"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "fsdc",
+      "name": "香港金融发展局",
+      "short": "FSDC",
+      "type": "研究机构",
+      "region": "中国香港",
+      "tier": "reference",
+      "focus": "香港金融市场发展、转型金融、碳市场与影响力投资",
+      "entries": [
+        {
+          "label": "研究与洞察",
+          "url": "https://www.fsdc.org.hk/en/insights/"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "ngfs",
+      "name": "央行与监管机构绿色金融网络",
+      "short": "NGFS",
+      "type": "准则与方法",
+      "region": "国际",
+      "tier": "reference",
+      "focus": "气候情景、金融风险分析与监管方法",
+      "entries": [
+        {
+          "label": "报告与方法",
+          "url": "https://www.ngfs.net/en/publications-and-statistics/ngfs-publications"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "issb",
+      "name": "国际可持续准则理事会／IFRS基金会",
+      "short": "ISSB / IFRS",
+      "type": "准则与方法",
+      "region": "国际",
+      "tier": "reference",
+      "focus": "IFRS S1、S2及可持续披露实施材料",
+      "entries": [
+        {
+          "label": "可持续披露知识中心",
+          "url": "https://www.ifrs.org/sustainability/knowledge-hub/"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "iea",
+      "name": "国际能源署",
+      "short": "IEA",
+      "type": "研究机构",
+      "region": "国际",
+      "tier": "reference",
+      "focus": "能源投资、资金来源、行业转型与能源融资",
+      "entries": [
+        {
+          "label": "能源投资专题",
+          "url": "https://www.iea.org/topics/investment"
+        }
+      ],
+      "group": "金融与行业研究"
+    },
+    {
+      "id": "mof",
+      "name": "财政部",
+      "short": "MOF",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "企业可持续披露及相关会计政策；仅追踪可持续议题",
+      "entries": [
+        {
+          "label": "政策发布",
+          "url": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/"
+        }
+      ]
+    },
+    {
+      "id": "mee",
+      "name": "生态环境部",
+      "short": "MEE",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "气候、碳市场、环境与产品相关政策",
+      "entries": [
+        {
+          "label": "政策文件",
+          "url": "https://www.mee.gov.cn/zcwj/"
+        }
+      ]
+    },
+    {
+      "id": "hkma",
+      "name": "香港金融管理局",
+      "short": "HKMA",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "中国香港",
+      "tier": "priority",
+      "focus": "绿色银行、气候风险与转型规划",
+      "entries": [
+        {
+          "label": "绿色及可持续银行",
+          "url": "https://www.hkma.gov.hk/eng/key-functions/banking/banking-regulatory-and-supervisory-regime/green-and-sustainable-banking/"
+        }
+      ]
+    },
+    {
+      "id": "hkex",
+      "name": "香港交易所",
+      "short": "HKEX",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "中国香港",
+      "tier": "priority",
+      "focus": "上市公司ESG与气候披露规则",
+      "entries": [
+        {
+          "label": "ESG报告守则",
+          "url": "https://en-rules.hkex.com.hk/rulebook/appendix-c2-environmental-social-and-governance-reporting-code-0"
+        }
+      ]
+    },
+    {
+      "id": "ec",
+      "name": "欧盟委员会",
+      "short": "European Commission",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "欧盟",
+      "tier": "priority",
+      "focus": "可持续金融、气候、环境及产品与供应链要求",
+      "entries": [
+        {
+          "label": "可持续金融",
+          "url": "https://finance.ec.europa.eu/sustainable-finance_en"
+        },
+        {
+          "label": "气候政策",
+          "url": "https://climate.ec.europa.eu/areas-action_en"
+        },
+        {
+          "label": "环境与产品议题",
+          "url": "https://environment.ec.europa.eu/topics_en"
+        }
+      ]
+    },
+    {
+      "id": "fca",
+      "name": "英国金融行为监管局",
+      "short": "FCA",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "英国",
+      "tier": "priority",
+      "focus": "可持续金融、气候披露与投资标签",
+      "entries": [
+        {
+          "label": "气候与可持续金融",
+          "url": "https://www.fca.org.uk/firms/climate-change-sustainable-finance"
+        }
+      ]
+    },
+    {
+      "id": "sec",
+      "name": "美国证券交易委员会",
+      "short": "SEC",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "美国",
+      "tier": "priority",
+      "focus": "仅筛选气候与可持续披露相关规则，不收录一般证券政策",
+      "entries": [
+        {
+          "label": "规则与监管文件",
+          "url": "https://www.sec.gov/rules-regulations"
+        }
+      ]
+    },
+    {
+      "id": "eu-council",
+      "name": "欧盟理事会",
+      "short": "Council of the EU",
+      "focus": "欧盟立法进程与政策决定",
+      "entries": [
+        {
+          "label": "新闻与通告",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/"
+        }
+      ],
+      "group": "政策原文",
+      "type": "政府及监管机构",
+      "region": "欧盟",
+      "tier": "reference"
+    },
+    {
+      "id": "sse",
+      "name": "上海证券交易所",
+      "short": "SSE",
+      "focus": "上市公司可持续发展报告",
+      "entries": [
+        {
+          "label": "规则与指引",
+          "url": "https://www.sse.com.cn/lawandrules/"
+        }
+      ],
+      "group": "政策原文",
+      "type": "监管机构",
+      "region": "中国内地",
+      "tier": "reference"
+    },
+    {
+      "id": "szse",
+      "name": "深圳证券交易所",
+      "short": "SZSE",
+      "focus": "上市公司可持续发展报告",
+      "entries": [
+        {
+          "label": "规则与指引",
+          "url": "https://www.szse.cn/lawrules/"
+        }
+      ],
+      "group": "政策原文",
+      "type": "监管机构",
+      "region": "中国内地",
+      "tier": "reference"
+    },
+    {
+      "id": "hksfc",
+      "name": "香港证券及期货事务监察委员会",
+      "short": "SFC",
+      "focus": "基金气候风险管理与披露",
+      "entries": [
+        {
+          "label": "规则与指引",
+          "url": "https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Codes"
+        }
+      ],
+      "group": "政策原文",
+      "type": "监管机构",
+      "region": "中国香港",
+      "tier": "reference"
+    },
+    {
+      "id": "mofcom",
+      "name": "中华人民共和国商务部",
+      "short": "MOFCOM",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "与可持续发展直接相关的贸易政策与征询",
+      "entries": [
+        {
+          "label": "政策发布",
+          "url": "https://www.mofcom.gov.cn/zwgk/zcfb/"
+        }
+      ]
+    },
+    {
+      "id": "nfra",
+      "name": "国家金融监督管理总局",
+      "short": "金融监管总局",
+      "group": "政策原文",
+      "type": "官方规则来源",
+      "region": "中国内地",
+      "tier": "priority",
+      "focus": "绿色金融、银行保险机构ESG风险管理与相关监管指引",
+      "entries": [
+        {
+          "label": "绿色金融指引",
+          "url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1054663"
+        }
+      ]
+    }
+  ]
+}

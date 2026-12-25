@@ -1,0 +1,19 @@
+{
+  "day": "2026-12-13",
+  "items": [
+    {
+      "key": "dec26-943-1208",
+      "category": "评级与资本市场",
+      "source": "MSCI",
+      "published": "2026-12-08",
+      "status": "资金流研究",
+      "title": "前三季度 ESG 整合型基金净流入，可持续目标型基金净流出",
+      "summary": "MSCI 估算，2026 年前三季度，投资过程中考虑 ESG 因素的基金净流入 343 亿美元，追求环境或社会目标的基金净流出 311 亿美元。",
+      "impact": "上市公司分析投资者偏好时，可先区分基金的选股方法和投资目标。",
+      "original": "Diverging Fund Flows: ESG and Transition Inflows, Sustainable-Fund Outflows",
+      "url": "https://www.msci.com/research-and-insights/quick-take/diverging-fund-flows-esg-and-transition-inflows-sustainable-fund-outflows",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

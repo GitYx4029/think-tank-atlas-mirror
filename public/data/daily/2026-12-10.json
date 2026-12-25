@@ -1,0 +1,46 @@
+{
+  "day": "2026-12-10",
+  "items": [
+    {
+      "key": "dec26-858-1208",
+      "category": "可持续金融",
+      "source": "德国复兴信贷银行",
+      "published": "2026-12-08",
+      "status": "融资计划",
+      "title": "德国复兴信贷银行计划 2027 年至少发行 150 亿欧元绿债",
+      "summary": "该行预计全年通过国际资本市场筹集 900 亿至 950 亿欧元，绿色债券是其中一部分。",
+      "impact": "跟踪绿色融资供给时，应区分全年筹资计划、绿债额度和实际发行额。",
+      "original": "KfW plans to raise EUR 90-95 billion in 2027",
+      "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_916736.html",
+      "focus": true
+    },
+    {
+      "key": "dec26-699-1207",
+      "category": "可持续金融",
+      "source": "卢森堡证券交易所",
+      "published": "2026-12-07",
+      "status": "债券上市",
+      "title": "中国银行在卢交所挂牌 3 亿欧元绿债及 20 亿元离岸人民币债券",
+      "summary": "卢交所披露两笔不同币种的债券上市，其中欧元债券明确列为绿色债券。",
+      "impact": "统计跨境绿债规模时，需按单笔证券的标签和用途确认归类。",
+      "original": "Bank of China marks 40 years of bond listings on LuxSE with new dual-currency bond issuance",
+      "url": "https://www.luxse.com/about-us/press-centre/Bank-of-China-marks-40-years-of-bond-listings-on-LuxSE-with-new-dual-currency-bond-issuance",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-704-1203",
+      "category": "评级与资本市场",
+      "source": "MSCI",
+      "published": "2026-12-03",
+      "status": "投资研究",
+      "title": "MSCI 将股东权利差异列入 2027 年投资观察议题",
+      "summary": "报告比较董事选举、股东提案和交易审批等机制，讨论美国股东提案规则动向和韩国累积投票要求的差异。",
+      "impact": "投资者关系团队可按上市地整理少数股东保护措施，并准备实际执行案例。",
+      "original": "Sustainability & Climate in Focus: Trends to Watch for 2027",
+      "url": "https://www.msci.com/research-and-insights/blog-post/sustainability-and-climate-in-focus-trends-to-watch-for-2027",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

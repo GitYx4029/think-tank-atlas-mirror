@@ -1,0 +1,3689 @@
+{
+  "schema_version": 1,
+  "public_limit": 12,
+  "totals": {
+    "records": 59,
+    "policies": 101,
+    "sources": 38,
+    "by_type": {
+      "政策与监管": 10,
+      "研究与数据": 43,
+      "方法与工具": 3,
+      "市场实践": 3
+    }
+  },
+  "last_content_date": "2026-12-11",
+  "items": [
+    {
+      "id": "policy-mof-15plan-20261211",
+      "source_id": "mof",
+      "institute": "财政部会计司",
+      "published_at": "2026-12-11",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "财政部解读十五五可持续披露准则建设重点",
+      "original_title": "稳步推进国家统一的可持续披露准则体系建设 助力经济社会发展全面绿色转型——《会计改革与发展“十五五”规划》系列解读之四",
+      "summary": "财政部会计司提出，十五五期间将推进气候准则配套及重点行业指南、生物多样性准则、内控指引等，开展准则实施试点，并积极推动A+H股大型股发行人优先实施。实施范围、要求及时间表仍需后续确定；该解读不构成新的强制披露规定。",
+      "why_it_matters": "为企业规划披露体系、行业数据与内部控制提供工作方向；具体约束以未来正式规定为准。",
+      "url": "https://m.mof.gov.cn/zcjd/202612/t20261210_4006280.htm",
+      "themes": [
+        "披露与鉴证"
+      ],
+      "regions": [
+        "中国内地",
+        "中国香港"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "cn-mof-basic-2024",
+        "cn-mof-climate-2025"
+      ]
+    },
+    {
+      "id": "market-unepfi-asia-adaptation-20261211",
+      "source_id": "unepfi",
+      "institute": "联合国环境规划署金融倡议（UNEP FI）",
+      "published_at": "2026-12-11",
+      "change_type": "新增内容",
+      "content_type": "市场实践",
+      "title": "亚太银行气候适应实践：风险评估与融资案例",
+      "original_title": "Advancing Climate Adaptation in Banking: Managing Risks, Unlocking Opportunities | Asia Pacific Case Studies",
+      "summary": "UNEP FI梳理泰国大城银行、韩国新韩金融集团和三菱日联的实践，涵盖农业韧性支持、实体风险评估与混合融资。案例还介绍GAIA基金2025年首次募集6亿美元，并区分预期影响与已经实现的成果。",
+      "why_it_matters": "为银行如何将气候适应融入客户支持、信用流程和融资安排提供案例参考。",
+      "url": "https://www.unepfi.org/industries/banking/advancing-climate-adaptation-in-banking-managing-risks-unlocking-opportunities-asia-pacific-case-studies/",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "亚太"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-iddri-imo-netzero-20261210",
+      "source_id": "think-iddri",
+      "institute": "法国可持续发展与国际关系研究所（IDDRI）",
+      "published_at": "2026-12-10",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "IMO净零框架再度延期：航运脱碳谈判的分歧",
+      "original_title": "Why the IMO delayed its Net-Zero Framework and what it means for shipping",
+      "summary": "IDDRI分析称，国际海事组织海洋环境保护委员会第85次会议未通过净零框架法律修订。作者梳理收入安排、燃料温室气体强度及近零排放激励等分歧，并比较若干后续程序路径；对替代方案效果的判断属于作者分析。",
+      "why_it_matters": "帮助航运、燃料和金融机构识别投资与合规的不确定性；文中时间路径并非已通过规则。",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/why-imo-delayed-its-net-zero-framework-and-what-it-means-shipping",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "policy-cbam-eea-platform-20261210",
+      "source_id": "ec",
+      "institute": "欧盟委员会税务与关税同盟总司",
+      "published_at": "2026-12-10",
+      "event_date": "2026-12-07",
+      "change_type": "实质更新",
+      "content_type": "政策与监管",
+      "title": "挪威和冰岛加入CBAM证书平台联合采购安排",
+      "original_title": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+      "summary": "欧委会称，12月7日与挪威、冰岛签署加入CBAM共同中央平台联合采购安排的协议，届时两国进口商可通过平台购买及回售证书。CBAM在两国自2027年1月1日起适用，平台计划于2027年2月1日运行；此次签署是实施安排，并非新增扩围法规。",
+      "why_it_matters": "补充已有欧洲经济区CBAM事件中的证书采购机制，帮助进口商安排履约流程。",
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "regions": [
+        "欧盟",
+        "挪威",
+        "冰岛"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "eu-cbam-2023"
+      ]
+    },
+    {
+      "id": "method-cbi-equivalence-20261203",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-12-03",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "Climate Bonds 推出分类标准等效性方法并应用于澳大利亚",
+      "original_title": "Australian issuers can now achieve global Climate Bonds Certification using national taxonomy criteria",
+      "summary": "Climate Bonds推出等效性方法，澳大利亚发行人可使用获认可的本国可持续金融分类标准具体技术条件申请该机构认证，也可继续使用其全球行业标准。该方法逐项评估标准，不会自动认可一国分类体系的全部内容。",
+      "why_it_matters": "展示不同绿色分类体系如何用于减少认证评估重复；认证属于市场自愿安排。",
+      "url": "https://www.climatebonds.net/news-events/press-room/press-releases/australian-issuers-achieve-global-climate-bonds-certification-using-national-taxonomy-criteria",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [
+        "澳大利亚"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "policy-eu-cbam-downstream-20261201",
+      "source_id": "eu-council",
+      "institute": "欧盟理事会",
+      "published_at": "2026-12-01",
+      "change_type": "实质更新",
+      "content_type": "政策与监管",
+      "title": "欧盟就CBAM下游扩围达成临时政治协议",
+      "original_title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+      "summary": "欧盟理事会与议会就CBAM修订达成临时协议，拟自2028年1月1日起纳入417类下游货物；覆盖商品的远程销售拟自2028年7月1日起由销售方缴回证书。协议尚待正式通过，最终文本及货物清单待公布。",
+      "why_it_matters": "扩围可能影响对欧供应链与排放数据需求；现阶段不能据原提案清单判断具体产品是否纳入。",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "eu-cbam-2023"
+      ]
+    },
+    {
+      "id": "policy-mof-biodiversity-draft-20261201",
+      "source_id": "mof",
+      "institute": "财政部、生态环境部",
+      "published_at": "2026-12-01",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "企业生物多样性披露准则征求意见",
+      "original_title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》意见的函",
+      "summary": "财政部办公厅发布财办会〔2026〕39号，征求对财政部与生态环境部联合起草的企业生物多样性披露准则意见。官网发布日期为2026年12月1日，函落款11月24日；意见反馈截止为12月18日前。文件目前为征求意见稿。",
+      "why_it_matters": "关注中国企业自然相关披露框架的发展；草案尚未构成现行披露义务。",
+      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "themes": [
+        "披露与鉴证",
+        "自然与生物多样性"
+      ],
+      "regions": [
+        "中国内地"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "cn-mof-basic-2024"
+      ]
+    },
+    {
+      "id": "policy-mofcom-cbam-consultation-20261201",
+      "source_id": "mofcom",
+      "institute": "中华人民共和国商务部",
+      "published_at": "2026-12-01",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "商务部就欧盟CBAM及扩围提案对中国贸易影响征求意见",
+      "original_title": "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
+      "summary": "商务部就欧盟现行CBAM及下游扩围提案对中国贸易的影响征求公众意见，关注产品进入市场、竞争力、成本、销售、就业及直接或间接出口等情况，并征询企业应对困难和建议。意见提交窗口为2026年12月1日至31日。",
+      "why_it_matters": "为受影响企业提供反馈实际成本与供应链问题的渠道；公告本身不设新义务，也不表示已启动正式调查。",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_e35f2f6053f043f8bdad5921d518cb3d.html",
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "regions": [
+        "中国内地",
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "eu-cbam-2023"
+      ]
+    },
+    {
+      "id": "research-wri-shipping-biofuel-20261201",
+      "source_id": "think-wri",
+      "institute": "世界资源研究所（WRI）",
+      "published_at": "2026-12-01",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "航运使用作物生物燃料的粮食与土地影响",
+      "original_title": "Potential Food and Land Use Impacts of Large Use of Crop-Based Biofuels for Maritime Shipping in 2035",
+      "summary": "WRI专家研究测算：若2035年航运燃料需求的25%由粮食和饲料作物生物燃料供应，约需7600万吨植物油及3700万公顷耕地。作者据此提出应限制粮食和饲料作物作为航运脱碳燃料；这些数值是情景估算，非实际需求。",
+      "why_it_matters": "为比较航运减排方案时评估土地利用与粮食安全权衡提供定量参考。",
+      "url": "https://www.wri.org/research/potential-food-and-land-use-impacts-large-use-crop-based-biofuels-maritime-shipping-2035",
+      "themes": [
+        "气候与能源",
+        "自然与生物多样性"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "policy-mee-hj192-20261127",
+      "source_id": "mee",
+      "institute": "生态环境部",
+      "published_at": "2026-11-27",
+      "change_type": "实质更新",
+      "content_type": "政策与监管",
+      "title": "生态环境部解读区域生态质量评价标准",
+      "original_title": "生态环境部自然生态保护司有关负责人就《生态质量评价标准（试行）》答记者问",
+      "summary": "HJ 192—2026 自 2026 年 12 月 1 日实施，替代 HJ 192—2015 和 HJ 623—2011。新标准从多样性、稳定性和持续性设置 8 项基本指标和 3 项可选指标，并将区域现状与该区域自身的期望值对照。",
+      "why_it_matters": "可作为工厂或供应链自然风险筛查的区域背景，不能替代场址调查，也不宜拿区域指数直接对工厂排名。",
+      "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzjd/202611/t20261127_1187707.shtml",
+      "themes": [
+        "自然与生物多样性"
+      ],
+      "regions": [
+        "中国内地"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "policy-ec-taxonomy-tsc-20261126",
+      "source_id": "ec",
+      "institute": "欧盟委员会",
+      "published_at": "2026-11-26",
+      "change_type": "实质更新",
+      "content_type": "政策与监管",
+      "title": "欧委会通过欧盟分类法技术筛选标准修订",
+      "original_title": "Commission Delegated Regulations amending Delegated Regulations (EU) 2021/2139 and (EU) 2023/2486 as regards enhancing the usability of the technical screening criteria",
+      "summary": "欧委会通过气候与其他四个环境目标的配套修订 C(2026) 8398、8397，尚待《欧盟官方公报》刊登。按两件第 2 条，刊登后第 20 天生效，2028 年 1 月 1 日起适用；2027 年内启动的财年可沿用届时旧规。",
+      "why_it_matters": "数据中心气候减缓有一条技术路径要求 PUE 和 WUE 均进入前三档，另须检查冷媒及其他适用条件。不是普遍的机房运营门槛。",
+      "url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/taxonomy-regulation_en",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "market-nzaoa-observer-20261126",
+      "source_id": "unepfi",
+      "institute": "净零资产所有者联盟（UNEP FI 发布）",
+      "published_at": "2026-11-26",
+      "change_type": "新增内容",
+      "content_type": "市场实践",
+      "title": "净零资产所有者联盟新增观察员加入路径",
+      "original_title": "NZAOA opens new ‘observer’ pathway for asset owners; retains 1.5°C pledge",
+      "summary": "联盟通过治理更新，新增资产所有者观察员身份，观察员可在最长三年内争取成为正式签署方。正式签署方的目标和进展可由联盟或满足同等最低要求的独立第三方审查；更新后的承诺声明保留对《巴黎协定》目标的支持。",
+      "why_it_matters": "有助于判断资产所有者的参与身份与审查安排；观察员不等同于已作正式净零承诺的签署方。",
+      "url": "https://www.unepfi.org/industries/investment/nzaoa-opens-new-observer-pathway-for-asset-owners-retains-1-5c-pledge/",
+      "themes": [
+        "可持续投资",
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "method-cbi-grid-20261125",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-11-25",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "Climate Bonds 更新电网绿色认证标准",
+      "original_title": "Climate Bonds expands green Certification eligibility for electricity grids, opening new opportunity for emerging markets",
+      "summary": "新版输配电与储能认证标准保留原有科学门槛，并为有可信政策和承诺、迈向 2050 年近净零电力系统的电网新增资格路径。适用范围含主电网、微电网和符合条件的储能资产，并引入环境不造成重大损害要求。",
+      "why_it_matters": "为判断转型中的电网项目何时可能获得该机构的绿色认证提供依据；它是认证标准，不是通用法定义务。",
+      "url": "https://www.climatebonds.net/news-events/blog/climate-bonds-expands-green-certification-eligibility-electricity-grids-opening-new-opportunity-emerging-markets",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "method-unepfi-tfc-20261125",
+      "source_id": "unepfi",
+      "institute": "Transformational Finance for Climate Group（UNEP FI 发布）",
+      "published_at": "2026-11-25",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "转型性气候融资工作论文公开征询",
+      "original_title": "Transformational Finance for Climate: From theory of change to implementation – COP31 working paper",
+      "summary": "工作论文征询稿提出四步方法：由各国主导，识别系统性障碍，筛选具有转型潜力的措施，并协调融资与伙伴推进实施。作者建议衔接国家自主贡献和适应计划，让私营部门更早参与可融资方案设计。",
+      "why_it_matters": "可用于分析国家气候目标如何转成项目和融资安排；框架是作者建议，并非获通过的国际规则。",
+      "url": "https://www.unepfi.org/themes/climate-change/blog-transformational-finance-for-climate-cop31/",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "market-cinea-if24-20261125",
+      "source_id": "ec",
+      "institute": "欧洲气候、基础设施和环境执行署（CINEA）",
+      "published_at": "2026-11-25",
+      "change_type": "新增内容",
+      "content_type": "市场实践",
+      "title": "欧盟创新基金追加支持十个清洁技术项目",
+      "original_title": "Commission awards €477 million in grants to cleantech projects under the Innovation Fund",
+      "summary": "2024 年净零技术征集的候补名单中，另外十个项目签署资助协议，约获 4.77 亿欧元，使该轮受资助项目增至 64 个。新增项目分布于七个欧洲国家；官方预计项目运营首十年将避免近 2,800 万吨二氧化碳排放。",
+      "why_it_matters": "提供了欧盟排放交易体系收入支持工业脱碳的实际拨款案例；减排是预计值，而非已实现结果。",
+      "url": "https://cinea.ec.europa.eu/news-events/news/commission-awards-eur477-million-grants-cleantech-projects-under-innovation-fund-2026-11-25_en",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "policy-cbam-eea-20261124",
+      "source_id": "ec",
+      "institute": "欧盟委员会",
+      "published_at": "2026-11-24",
+      "change_type": "实质更新",
+      "content_type": "政策与监管",
+      "title": "欧委会明确 CBAM 在欧盟、挪威和冰岛的合并门槛",
+      "original_title": "Information notice on the application of CBAM following incorporation of CBAM in the EEA Agreement",
+      "summary": "欧洲经济区联合委员会第 283/2026 号决定已于 11 月 18 日生效。欧委会说明自 2027 年 1 月 1 日起，同一进口商进口相关铝、钢铁、化肥与水泥的年度 50 吨净重门槛在欧盟、挪威和冰岛合并计算。",
+      "why_it_matters": "跨境供应链不能按三个关区各自用满 50 吨；已按规定进入自由流通的货物在区内后续流转，须保存单据以证明不重复适用。",
+      "url": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "regions": [
+        "欧盟",
+        "挪威",
+        "冰岛"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "eu-cbam-2023"
+      ]
+    },
+    {
+      "id": "policy-eu-plastic-20261121",
+      "source_id": "ec",
+      "institute": "欧盟委员会",
+      "published_at": "2026-11-20",
+      "event_date": "2026-11-21",
+      "event_date_display": "2026-11-21 起适用",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "欧盟禁止向非经合组织国家出口塑料废物",
+      "original_title": "EU bans plastic waste exports to non-OECD countries from November 21",
+      "summary": "根据欧盟《废物运输条例》，自2026年11月21日起，欧盟向非经合组织国家出口塑料废物的禁令开始适用，至少持续至2029年5月21日；向经合组织国家出口仍受监管。",
+      "why_it_matters": "影响欧盟塑料废物跨境流向、回收处理安排及相关循环经济产业链。",
+      "url": "https://environment.ec.europa.eu/news/eu-bans-plastic-waste-exports-non-oecd-countries-2026-11-20_en",
+      "themes": [
+        "供应链与产品"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "eu-waste-shipments-2024-1157"
+      ]
+    },
+    {
+      "id": "policy-sfdr-deal-20261119",
+      "source_id": "eu-council",
+      "institute": "欧盟理事会",
+      "published_at": "2026-11-19",
+      "event_date": "2026-11-19",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "欧盟就修订可持续金融披露规则达成临时协议",
+      "original_title": "Sustainability: Council and Parliament strike deal on simpler transparency rules for financial product",
+      "summary": "欧盟理事会与欧洲议会就修订可持续金融披露条例（SFDR）达成临时协议，拟设可持续、转型和ESG基础三类产品类别。协议仍须正式批准并完成立法程序，修订规则尚未生效。",
+      "why_it_matters": "金融机构及发行人可关注产品分类、信息披露与未来实施细则对投资产品设计的影响。",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/",
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "eu-sfdr"
+      ]
+    },
+    {
+      "id": "research-iea-weo-2026",
+      "source_id": "iea",
+      "institute": "国际能源署（IEA）",
+      "published_at": "2026-11-19",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "《世界能源展望2026》：能源安全与转型路径",
+      "original_title": "World Energy Outlook 2026",
+      "summary": "IEA结合最新能源数据与多种情景，分析能源供给冲击、技术选择和政策应对对能源安全、可负担性、排放及经济发展的影响。",
+      "why_it_matters": "为研判能源价格风险、电力需求及长期转型提供情景参考。",
+      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "跨区域"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-cpi-indonesia-battery-20261119",
+      "source_id": "think-cpi",
+      "institute": "气候政策倡议组织（CPI）",
+      "published_at": "2026-11-19",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "印尼能源转型的电池盲区：提前布局循环利用",
+      "original_title": "The Battery Blind Spot in Indonesia’s Energy Transition",
+      "summary": "CPI文章指出，随着印尼电动车和储能设施增加，电池报废后的环境管理问题日益重要，建议将电池循环利用提前纳入产业与能源转型规划。",
+      "why_it_matters": "为关注东南亚电池产业链的企业提供废电池管理与循环经济视角。",
+      "url": "https://www.climatepolicyinitiative.org/id/the-battery-blind-spot-in-indonesias-energy-transition/",
+      "themes": [
+        "供应链与产品",
+        "气候与能源"
+      ],
+      "regions": [
+        "其他地区"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-cpi-brazil-forest-20261118",
+      "source_id": "think-cpi",
+      "institute": "气候政策倡议组织（CPI）／巴西天主教大学里约分校",
+      "published_at": "2026-11-18",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "巴西森林法州级实施：十项经验",
+      "original_title": "State-Level Implementation of Brazil’s Forest Code: 10 Lessons Learned",
+      "summary": "研究总结巴西各州实施森林法的经验，分析农村环境登记、环境合规计划、数据基础设施和跨部门协调对落实成效的影响。",
+      "why_it_matters": "有助于理解巴西土地利用、森林保护和农业供应链的环境治理。",
+      "url": "https://www.climatepolicyinitiative.org/publication/state-level-implementation-of-brazils-forest-code-10-lessons-learned/",
+      "themes": [
+        "自然与生物多样性",
+        "供应链与产品"
+      ],
+      "regions": [
+        "其他地区"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-47989d8cc567f2",
+      "source_id": "think-grantham",
+      "institute": "Grantham Research Institute",
+      "published_at": "2026-11-06",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "用“碳风险价值”衡量碳移除持久性并构建组合",
+      "original_title": "The Carbon at Risk measure for managing carbon removal risk and guiding portfolio construction",
+      "summary": "研究借鉴金融领域的风险价值方法，提出“碳风险价值”，比较不同碳移除方式的储存持久性风险，估计为达到持久性目标所需的额外缓冲。作者指出，项目失效的相关性会影响组合成本。",
+      "why_it_matters": "为比较自然基础与技术型碳移除的风险、设计缓冲与组合提供方法。",
+      "url": "https://www.lse.ac.uk/granthaminstitute/publication/the-carbon-at-risk-measure-for-managing-carbon-removal-risk-and-guiding-portfolio-construction/",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-47632de046b9b5",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-11-06",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "识别支持可持续金融分类标准动员资金的政策工具",
+      "original_title": "Identifying Policy Levers that Support Taxonomies in Mobilising Finance",
+      "summary": "报告研究可持续金融分类标准如何嵌入政策框架，支持资金流向气候和环境目标，重点分析中国和欧盟。机构指出，符合分类标准的数据有限，限制了对政策实际效果的评估。",
+      "why_it_matters": "有助于理解绿色金融标准、配套政策与数据如何共同影响融资实践。",
+      "url": "https://www.climatebonds.net/data-insights/publications/identifying-policy-levers-support-taxonomies-mobilising-finance",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-7f29886b1d8ad5",
+      "source_id": "think-wri",
+      "institute": "World Resources Institute",
+      "published_at": "2026-11-06",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "为什么各国需要制定摆脱化石燃料的国家计划",
+      "original_title": "Why Countries Need National Plans to Manage the Transition Away from Fossil Fuels (TAFF)",
+      "summary": "WRI指出，清洁能源增长不必然带来化石燃料需求下降，新增能源也可能满足制冷、工业化和数据中心需求。文章主张制定国家计划，协调转型中的财政、基础设施、投资和社会问题。",
+      "why_it_matters": "提供观察能源需求、化石资产安排与社会影响的政策视角。",
+      "url": "https://www.wri.org/technical-perspectives/why-countries-need-national-plans-manage-transition-away-fossil-fuels-taff",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-b0795b01d612b7",
+      "source_id": "think-cpi",
+      "institute": "Climate Policy Initiative / Climate and Clean Air Coalition",
+      "published_at": "2026-11-05",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "甲烷减排融资：现状与扩大规模的路径",
+      "original_title": "Methane Abatement Finance: Current Landscape and Pathways to Scale",
+      "summary": "研究追踪2021—2023年化石燃料、农业及废弃物领域的甲烷减排融资。2023年追踪到52亿美元，公共资金占66%；化石燃料领域存在显著数据缺口。",
+      "why_it_matters": "将甲烷融资分解到行业与资金来源，有助于识别项目融资及数据披露难点。",
+      "url": "https://www.climatepolicyinitiative.org/wp-content/uploads/2020/11/Methane-Abatement-Finance-Current-Landscape-and-Pathways-to-Scale.pdf",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-ea72339b70d561",
+      "source_id": "unepfi",
+      "institute": "UNEP FI / 净零资产所有者联盟",
+      "published_at": "2026-11-05",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "净零资产所有者联盟2026年进展报告",
+      "original_title": "NZAOA 2026 Progress Report",
+      "summary": "报告称，联盟成员2025年气候解决方案投资达7,870亿美元，2023年为5,550亿美元；首个目标周期内88%的目标完全实现。统计范围限于联盟及其报告口径。",
+      "why_it_matters": "提供资产所有者目标完成及气候解决方案投资的实践数据。",
+      "url": "https://www.unepfi.org/publications/nzaoa-2026-progress-report/",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-550522bfe6f845",
+      "source_id": "msci",
+      "institute": "MSCI Institute",
+      "published_at": "2026-11-05",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "转型溢价初现：转型金融追踪器COP31版的五项发现",
+      "original_title": "The transition premium is taking shape: Five highlights from our Transition Finance Tracker, COP31 edition",
+      "summary": "MSCI分析政策压力、企业转型准备度、低碳技术成本和物理风险。按其指数样本，截至2026年9月的十年间清洁能源基础设施表现优于油气生产商；从2020年底起算则油气表现更强。",
+      "why_it_matters": "提供转型准备度与市场表现的研究视角，显示比较时期会影响结果。",
+      "url": "https://www.msci-institute.com/themes/climate/five-highlights-from-our-transition-finance-tracker-cop31-edition/",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-d0b2db0854d462",
+      "source_id": "think-grantham",
+      "institute": "Grantham Research Institute 等",
+      "published_at": "2026-11-05",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "通过共同设计推进包容性气候适应：南部非洲的证据",
+      "original_title": "Inclusive climate adaptation through intersectional co-production: gender- and disability-disaggregated evidence from southern Africa",
+      "summary": "研究结合赞比亚和莫桑比克的调查、访谈与焦点小组，考察共同设计气候信息服务的效果。参与者对信息的信任和使用有所改善，但收益不均衡：女性采取行动面临更多障碍，残障人士仍受信息可及性限制。",
+      "why_it_matters": "为气候适应项目识别不同群体需求、评估实际使用效果提供案例。",
+      "url": "https://www.lse.ac.uk/granthaminstitute/publication/inclusive-climate-adaptation-through-intersectional-co-production-gender-and-disability-disaggregated-evidence-from-southern-africa-2/",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-3b6f22cee4ec87",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-11-04",
+      "date_display": "2026-11-04（机构出版物目录；新闻稿为11月5日）",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "超过24万亿美元的气候投资机会",
+      "original_title": "The USD24tn+ Climate Investment Oppportunity",
+      "summary": "机构估算，2026—2035年可持续债务市场潜在投资项目储备超过24万亿美元，其中约16万亿美元来自按年增长5%假设推算的GSS+市场自然增长，约8万亿美元来自全球趋势带来的潜在债务供给。",
+      "why_it_matters": "提供未来可持续债务融资规模的情景参考；数字是基于假设的潜在机会。",
+      "url": "https://www.climatebonds.net/data-insights/publications/usd-24tn-climate-investment-oppportunity",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-4676b15ab3e668",
+      "source_id": "think-wri",
+      "institute": "World Resources Institute",
+      "published_at": "2026-11-02",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "土壤释放大量温室气体：背后的原因",
+      "original_title": "Soils Emit Massive Amounts of Greenhouse Gases. Here’s What’s Behind It",
+      "summary": "WRI介绍其与合作伙伴的研究：2016—2024年，受土地利用变化和扰动影响的土壤年均释放约39亿吨温室气体，其中约三分之二来自泥炭地及其他富碳有机土壤的排水和燃烧。",
+      "why_it_matters": "将土壤扰动纳入气候影响视野，有助于理解土地利用和有机土壤保护的减排意义。",
+      "url": "https://www.wri.org/insights/soil-carbon-explained",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-e5b18bda8cdc01",
+      "source_id": "think-cpi",
+      "institute": "Climate Policy Initiative",
+      "published_at": "2026-10-29",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "绿色担保如何真正撬动新兴市场投资？",
+      "original_title": "Green Guarantee Group Flagship Report 2026: From Recommendations to Implementation",
+      "summary": "报告评估绿色担保在新兴市场和发展中经济体的进展。担保可以转移特定风险、吸引私人资金；监管处理、本币融资和外汇风险、数据透明度及本地担保能力仍影响规模化应用。",
+      "why_it_matters": "绿色项目融资能否受益于担保，取决于风险分担和当地金融机构能力。",
+      "url": "https://www.climatepolicyinitiative.org/pt-br/publication/green-guarantee-group-report-2026-from-recommendations-to-implementation/",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-eecfaaaeb0e809",
+      "source_id": "think-iddri",
+      "institute": "IDDRI",
+      "published_at": "2026-10-29",
+      "date_display": "2026年10月（具体日期待核；10月29日相关博客提及该研究）",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "欧洲气候韧性的关键问题：基础设施风险由谁承担？",
+      "original_title": "Who owns the risks of climate impacts on infrastructure in Europe? Allocating responsibility in EU Member States",
+      "summary": "研究以电网和铁路为例，发现韧性决策分散于公共机构、运营商和政策文件。作者建议明确韧性水平、适应措施和投资责任，并加强协调。报告页仅标2026年10月；IDDRI于10月29日发布相关博客，具体发布日期尚未核实。",
+      "why_it_matters": "将气候物理风险分析推进到适应标准、投资与责任分配。",
+      "url": "https://www.iddri.org/en/publications-and-events/study/who-owns-risks-climate-impacts-infrastructure-europe-allocating",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "欧洲"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    }
+  ],
+  "previews": [
+    {
+      "id": "research-61cbca94a2222b",
+      "source_id": "think-iddri",
+      "institute": "IDDRI",
+      "published_at": "2026-10-29",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "多边开发金融议程转向经济安全，气候转型面临压力",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-869e7451c2d0f0",
+      "source_id": "think-cpi",
+      "institute": "Climate Policy Initiative",
+      "published_at": "2026-10-28",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "印度绿色融资增长，主要由国内资金驱动",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-b94461b840fb59",
+      "source_id": "think-wri",
+      "institute": "WRI 与 ClientEarth",
+      "published_at": "2026-10-27",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "近半数受评估欧洲城市尚未达到2030年空气质量标准",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [
+        "欧洲"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-ba25e02eddfc4e",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-27",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "COP31能否将气候承诺转为实际行动？",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-d873457acbd8aa",
+      "source_id": "think-cpi",
+      "institute": "Climate Policy Initiative",
+      "published_at": "2026-10-26",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "开发银行生物多样性融资增长，但仍远低于目标",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-439a4deff5eab7",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-23",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "E3G提出到2030年降低英国电费约20%的政策组合",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "英国"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-71e768c9bf0ded",
+      "source_id": "think-ceps",
+      "institute": "CEPS",
+      "published_at": "2026-10-23",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "《巴黎协定》的集体决策取得规则进展，但协调能力仍弱",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-26c84f6dbb8180",
+      "source_id": "think-wri",
+      "institute": "WRI",
+      "published_at": "2026-10-22",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "COP31将从新增承诺转向兑现承诺",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-8373f4d8636b76",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-22",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "气候风险以债务、财政和资产负债表问题进入发展金融",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-e1953654c0ead7",
+      "source_id": "think-iddri",
+      "institute": "IDDRI",
+      "published_at": "2026-10-22",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "法国能源危机应对转向定向援助和电气化",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-55aad189839246",
+      "source_id": "think-iddri",
+      "institute": "IDDRI",
+      "published_at": "2026-10-22",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "欧洲食品系统转型的障碍不只是证据不足",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [
+        "欧洲"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-6368bf05a254d9",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-21",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "关键矿产合作须回应资源国的产业发展诉求",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-7a9c102776cdd6",
+      "source_id": "think-csis",
+      "institute": "CSIS",
+      "published_at": "2026-10-21",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "全球南方AI合作正在多极化，但电力和治理能力仍是硬约束",
+      "themes": [
+        "AI＋可持续"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-dd5a03bb0e6e3b",
+      "source_id": "think-iddri",
+      "institute": "IDDRI",
+      "published_at": "2026-10-20",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "生物多样性融资应从国家需求出发",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-b1be2b993b29d5",
+      "source_id": "think-iddri",
+      "institute": "IDDRI等",
+      "published_at": "2026-10-20",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "CBD全球审查需要补上通往2050年的长期转型路径",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-e7559796dc6e7b",
+      "source_id": "think-odi-global",
+      "institute": "ODI Global",
+      "published_at": "2026-10-20",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "非洲城市自然解决方案受制于短期、碎片化融资",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-f4be248703c80e",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-17",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "英国北海油气开发的公共财政风险",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "英国"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-1e0d9ef3533466",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-15",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "欧洲公共金融机构需要把气候计划转化为项目管线",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [
+        "欧洲"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-2aa564c1a055d5",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-15",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "欧盟—印度清洁技术合作需超越自贸协定",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-0d1034bc970e10",
+      "source_id": "think-wri",
+      "institute": "WRI",
+      "published_at": "2026-10-15",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "渔业承诺普遍进入国家生物多样性战略，但执行基础不足",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-719f220e48f61b",
+      "source_id": "think-cpi",
+      "institute": "CPI",
+      "published_at": "2026-10-14",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "超级污染物减排仅获得极少气候资金",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-a3b1a176b46b1d",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-14",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "气候风险与适应收益被纳入低收入国家债务分析",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-a3d31820e09c5e",
+      "source_id": "think-wri",
+      "institute": "WRI",
+      "published_at": "2026-10-14",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "非洲自贸区收益可能绕过气候脆弱小农",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-2579c1f8df04b6",
+      "source_id": "think-wri",
+      "institute": "WRI",
+      "published_at": "2026-10-13",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "六座非洲城市的水韧性实施经验",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-60c3311dc00655",
+      "source_id": "think-e3g",
+      "institute": "E3G",
+      "published_at": "2026-10-13",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "E3G提出欧盟气候韧性框架的六项检验",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "欧盟"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-1e1fdb722e374c",
+      "source_id": "think-chatham-house",
+      "institute": "Chatham House",
+      "published_at": "2026-10-12",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "AI数据中心使水安全成为经济与政治议题",
+      "themes": [
+        "AI＋可持续"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    },
+    {
+      "id": "research-2dd9510bf73233",
+      "source_id": "think-chatham-house",
+      "institute": "Chatham House",
+      "published_at": "2026-10-07",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "若博尔索纳罗胜选，亚马孙面临风险，但巴西低碳经济难以逆转",
+      "themes": [
+        "可持续发展"
+      ],
+      "regions": [],
+      "industry_tags": [],
+      "related_policy_ids": []
+    }
+  ],
+  "policies": [
+    {
+      "id": "eu-waste-shipments-2024-1157",
+      "name": "欧盟废物运输条例：塑料废物出口",
+      "issuer": "欧盟",
+      "source_id": "ec",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1157/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "legal_status": "已生效，相关禁令已适用",
+      "status_as_of": "2026-11-23",
+      "effective_from": "2024-05-20",
+      "applies_from": "2026-11-21",
+      "scope": "从欧盟向非经合组织国家出口塑料废物的经营主体",
+      "obligation_channels": [
+        "塑料废物跨境运输及出口限制"
+      ],
+      "last_change": "自2026年11月21日起，欧盟向非经合组织国家出口塑料废物的禁令开始适用。",
+      "instrument_type": "欧盟条例",
+      "implementation_note": "本条聚焦塑料废物出口；条例其他条款有各自的适用与过渡安排。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "policy-eu-plastic-20261121",
+          "source_id": "ec",
+          "institute": "欧盟委员会",
+          "published_at": "2026-11-20",
+          "event_date": "2026-11-21",
+          "event_date_display": "2026-11-21 起适用",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "欧盟禁止向非经合组织国家出口塑料废物",
+          "themes": [
+            "供应链与产品"
+          ],
+          "regions": [
+            "欧盟"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "eu-waste-shipments-2024-1157"
+          ]
+        }
+      ],
+      "related_research": []
+    },
+    {
+      "id": "eu-sfdr",
+      "name": "欧盟可持续金融披露条例（SFDR）及拟议修订",
+      "issuer": "欧盟",
+      "source_id": "eu-council",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2019/2088/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "legal_status": "现行条例生效；修订达成临时协议",
+      "status_as_of": "2026-11-23",
+      "scope": "欧盟金融市场参与者、金融顾问及相关金融产品",
+      "obligation_channels": [
+        "可持续风险及金融产品信息披露"
+      ],
+      "last_change": "2026年11月19日，欧盟理事会与欧洲议会就修订达成临时协议，仍待正式批准及后续程序。",
+      "instrument_type": "欧盟条例",
+      "implementation_note": "现行SFDR仍是适用基础。拟议修订的临时协议与已生效法律分开理解，最终文本及适用安排以正式公布为准。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "policy-sfdr-deal-20261119",
+          "source_id": "eu-council",
+          "institute": "欧盟理事会",
+          "published_at": "2026-11-19",
+          "event_date": "2026-11-19",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "欧盟就修订可持续金融披露规则达成临时协议",
+          "themes": [
+            "可持续金融",
+            "披露与鉴证"
+          ],
+          "regions": [
+            "欧盟"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "eu-sfdr"
+          ]
+        }
+      ],
+      "related_research": []
+    },
+    {
+      "id": "cn-mof-basic-2024",
+      "name": "企业可持续披露准则——基本准则（试行）",
+      "issuer": "财政部等",
+      "source_id": "mof",
+      "official_url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202412/t20241216_3949745.htm",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "legal_status": "已发布；现阶段自愿实施",
+      "status_as_of": "2026-11-24",
+      "published_at": "2024-12-17",
+      "scope": "开展可持续信息披露的企业；实施范围及要求明确前自愿实施",
+      "obligation_channels": [
+        "可持续信息披露框架"
+      ],
+      "last_change": "财政部等部门印发基本准则；实施范围及实施要求作出规定前由企业自愿实施。",
+      "instrument_type": "企业披露准则（试行）",
+      "implementation_note": "在实施范围及实施要求作出规定之前，由企业自愿实施；不能据此认定所有企业已经承担强制披露义务。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "policy-mof-15plan-20261211",
+          "source_id": "mof",
+          "institute": "财政部会计司",
+          "published_at": "2026-12-11",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "财政部解读十五五可持续披露准则建设重点",
+          "themes": [
+            "披露与鉴证"
+          ],
+          "regions": [
+            "中国内地",
+            "中国香港"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "cn-mof-basic-2024",
+            "cn-mof-climate-2025"
+          ]
+        },
+        {
+          "id": "policy-mof-biodiversity-draft-20261201",
+          "source_id": "mof",
+          "institute": "财政部、生态环境部",
+          "published_at": "2026-12-01",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "企业生物多样性披露准则征求意见",
+          "themes": [
+            "披露与鉴证",
+            "自然与生物多样性"
+          ],
+          "regions": [
+            "中国内地"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "cn-mof-basic-2024"
+          ]
+        }
+      ],
+      "related_research": []
+    },
+    {
+      "id": "cn-mof-climate-2025",
+      "name": "企业可持续披露准则第1号——气候（试行）",
+      "issuer": "财政部等",
+      "source_id": "mof",
+      "official_url": "https://m.mof.gov.cn/czxw/202512/t20251225_3980202.htm",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "legal_status": "已发布；现阶段自愿实施",
+      "status_as_of": "2026-11-24",
+      "published_at": "2025-12-25",
+      "scope": "开展气候相关信息披露的企业；实施范围及要求明确前自愿实施",
+      "obligation_channels": [
+        "气候风险、机遇及指标披露"
+      ],
+      "last_change": "气候准则正式印发，实施范围和要求明确前自愿实施。",
+      "instrument_type": "企业披露准则（试行）",
+      "implementation_note": "在实施范围及实施要求作出规定之前，由企业自愿实施；不能据此认定所有企业已经承担强制披露义务。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "policy-mof-15plan-20261211",
+          "source_id": "mof",
+          "institute": "财政部会计司",
+          "published_at": "2026-12-11",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "财政部解读十五五可持续披露准则建设重点",
+          "themes": [
+            "披露与鉴证"
+          ],
+          "regions": [
+            "中国内地",
+            "中国香港"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "cn-mof-basic-2024",
+            "cn-mof-climate-2025"
+          ]
+        }
+      ],
+      "related_research": []
+    },
+    {
+      "id": "cn-sse-esg-2024",
+      "name": "上交所上市公司可持续发展报告指引（试行）",
+      "issuer": "上海证券交易所",
+      "source_id": "sse",
+      "official_url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/c_20250516_10779150.shtml",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "legal_status": "已施行；部分上市公司强制披露",
+      "status_as_of": "2026-11-24",
+      "published_at": "2024-04-12",
+      "effective_from": "2024-05-01",
+      "scope": "报告期内持续纳入上证180、科创50指数样本及境内外同时上市公司按规定披露；其他公司鼓励自愿披露",
+      "obligation_channels": [
+        "上市公司可持续发展报告",
+        "双重重要性评估"
+      ],
+      "last_change": "指引于2024年5月1日施行；规定范围公司应于2026年4月30日前披露2025年度报告。",
+      "instrument_type": "交易所自律规则",
+      "implementation_note": "强制报告范围取决于指数样本及境内外同时上市等条件，并非覆盖全部上市公司。首个强制报告年度为2025年度，披露期限为2026年4月30日。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "cn-szse-esg-2024",
+      "name": "深交所上市公司可持续发展报告指引（试行）",
+      "issuer": "深圳证券交易所",
+      "source_id": "szse",
+      "official_url": "https://www.szse.cn/lawrules/rule/stock/supervision/t20240412_606839.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "legal_status": "已施行；部分上市公司强制披露",
+      "status_as_of": "2026-11-24",
+      "published_at": "2024-04-12",
+      "effective_from": "2024-05-01",
+      "scope": "报告期内持续纳入深证100、创业板指数样本及境内外同时上市公司；其他公司鼓励自愿披露",
+      "obligation_channels": [
+        "上市公司可持续发展报告",
+        "双重重要性评估"
+      ],
+      "last_change": "指引于2024年5月1日施行；规定范围公司应于2026年4月30日前披露2025年度报告。",
+      "instrument_type": "交易所自律规则",
+      "implementation_note": "强制报告范围取决于指数样本及境内外同时上市等条件，并非覆盖全部上市公司。首个强制报告年度为2025年度，披露期限为2026年4月30日。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "cn-carbon-trading-2024",
+      "name": "碳排放权交易管理暂行条例（2026年修订）",
+      "issuer": "国务院",
+      "source_id": "mee",
+      "official_url": "https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175967.shtml",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "legal_status": "已施行；2026年修订",
+      "status_as_of": "2026-12-16",
+      "published_at": "2024-01-25",
+      "effective_from": "2024-05-01",
+      "scope": "全国碳排放权交易及相关活动中的重点排放单位、技术服务机构等",
+      "obligation_channels": [
+        "排放数据报告与核查",
+        "配额清缴"
+      ],
+      "last_change": "规范全国碳市场交易、排放数据质量、年度报告与配额清缴。现行文本根据2026年8月8日决定修订；适用对象为纳入全国碳市场的重点排放单位及相关主体。",
+      "instrument_type": "行政法规",
+      "implementation_note": "条例最初自2024年5月1日起施行；当前链接为修订后文本。行业覆盖范围与年度重点排放单位名录按配套规定确定。",
+      "milestones": [
+        {
+          "date": "2024-05-01",
+          "label": "条例最初施行"
+        },
+        {
+          "date": "2026-08-08",
+          "label": "修订决定公布"
+        }
+      ],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "hk-hkex-esg-c2",
+      "name": "港交所环境、社会及管治报告守则与气候披露要求",
+      "issuer": "香港交易所",
+      "source_id": "hkex",
+      "official_url": "https://en-rules.hkex.com.hk/rulebook/appendix-c2-environmental-social-and-governance-reporting-code-0",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "legal_status": "已生效；分主体及财年适用",
+      "status_as_of": "2026-11-24",
+      "scope": "港股主板及GEM发行人；气候条款按上市板块、指数类别及财年区分",
+      "obligation_channels": [
+        "ESG报告",
+        "温室气体排放与气候信息披露"
+      ],
+      "last_change": "自2025年起的财年，所有发行人须强制披露范围一、二排放；主板气候条款一般按不遵守就解释，大型股指数成分股自2026年起财年须强制报告相关气候条款。",
+      "instrument_type": "交易所上市规则",
+      "implementation_note": "所有发行人的范围1及范围2温室气体排放披露自2025年起财年强制适用。主板其他新增气候要求自2025年起按不遵守就解释适用；大型股发行人自2026年起财年强制适用。GEM其他气候披露为自愿。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "hk-hkma-gs1-2021",
+      "name": "金管局《监管政策手册》GS-1：气候风险管理",
+      "issuer": "香港金融管理局",
+      "source_id": "hkma",
+      "official_url": "https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/supervisory-policy-manual/GS-1.pdf",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "气候与能源",
+        "可持续金融"
+      ],
+      "legal_status": "现行监管指引",
+      "status_as_of": "2026-11-24",
+      "published_at": "2021-12-30",
+      "scope": "香港认可机构；监管按机构规模、复杂程度及气候风险适当比例实施",
+      "obligation_channels": [
+        "银行气候风险治理",
+        "风险管理及披露"
+      ],
+      "last_change": "金管局发布气候风险管理监管手册，涵盖治理、策略、风险管理与披露。",
+      "instrument_type": "非属法定监管指引",
+      "implementation_note": "GS-1是对认可机构气候风险管理的监管预期；不是适用于所有企业的气候披露法律。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "hk-hkma-gs2-2026",
+      "name": "金管局《监管政策手册》GS-2：转型规划",
+      "issuer": "香港金融管理局",
+      "source_id": "hkma",
+      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/current/20260820-5-EN",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "气候与能源",
+        "可持续金融"
+      ],
+      "legal_status": "已发布；分阶段落实",
+      "status_as_of": "2026-12-16",
+      "published_at": "2026-09-22",
+      "scope": "香港认可机构；按机构规模、性质、复杂程度及风险重要性采取相称方式",
+      "obligation_channels": [
+        "银行转型风险规划",
+        "客户沟通与数据收集"
+      ],
+      "last_change": "GS-2要求认可机构按比例原则推进转型规划，并形成转型规划文件；发布日不等于所有文件要求的完成日。",
+      "instrument_type": "非属法定监管指引",
+      "implementation_note": "转型规划文件须于2030年7月1日前就绪。过渡期内应积极落实，并在指引发布24个月后能够说明进展与准备情况。",
+      "milestones": [
+        {
+          "date": "2026-09-22",
+          "label": "GS-2发布"
+        },
+        {
+          "date": "2030-07-01",
+          "label": "转型规划文件就绪期限"
+        }
+      ],
+      "references": [
+        {
+          "label": "GS-2中文指引及实施安排",
+          "url": "https://brdr.hkma.gov.hk/chi/doc-ldg/docId/getPdf/20260820-6-TC/GS-2-TC.pdf"
+        }
+      ],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "hk-sfc-fund-climate-2021",
+      "name": "香港证监会基金经理气候风险管理及披露要求",
+      "issuer": "香港证券及期货事务监察委员会",
+      "source_id": "hksfc",
+      "official_url": "https://apps.sfc.hk/edistributionWeb/gateway/TC/circular/intermediaries/supervision/doc?refNo=21EC31",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "legal_status": "现行操守准则及监管要求",
+      "status_as_of": "2026-11-24",
+      "published_at": "2021-08-20",
+      "scope": "管理集体投资计划的基金经理；符合规模门槛的大型基金经理适用额外标准",
+      "obligation_channels": [
+        "投资与风险管理",
+        "气候风险披露"
+      ],
+      "last_change": "基金经理须按适用要求考虑气候相关风险并披露；规定自2022年起分阶段实施。",
+      "instrument_type": "基金经理操守准则及监管通函",
+      "implementation_note": "按管理资产规模区分基本与加强要求，相关过渡期已于2022年结束。须按持牌活动、基金及投资策略判断适用性。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "eu-cbam-2023",
+      "name": "欧盟碳边境调节机制（CBAM）条例",
+      "issuer": "欧盟",
+      "source_id": "ec",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "legal_status": "已生效；正式阶段自2026年适用",
+      "status_as_of": "2026-11-24",
+      "published_at": "2023-05-16",
+      "effective_from": "2023-05-17",
+      "applies_from": "2026-01-01",
+      "scope": "欧盟进口特定CBAM货物的进口商及适用的间接报关代表；中国出口商可能需向客户提供嵌入排放数据",
+      "obligation_channels": [
+        "嵌入排放数据",
+        "申报与证书履约"
+      ],
+      "last_change": "正式阶段自2026年1月1日开始；适用的2026年度首次申报和证书缴回期限为2027年9月30日。",
+      "instrument_type": "欧盟条例",
+      "implementation_note": "正式机制自2026年1月1日起适用；首个2026年度申报及证书清缴期限为2027年9月30日。直接义务主要由覆盖货物的欧盟进口相关主体承担，境外生产者可能需要提供排放数据。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "policy-cbam-eea-platform-20261210",
+          "source_id": "ec",
+          "institute": "欧盟委员会税务与关税同盟总司",
+          "published_at": "2026-12-10",
+          "event_date": "2026-12-07",
+          "change_type": "实质更新",
+          "content_type": "政策与监管",
+          "title": "挪威和冰岛加入CBAM证书平台联合采购安排",
+          "themes": [
+            "气候与能源",
+            "供应链与产品"
+          ],
+          "regions": [
+            "欧盟",
+            "挪威",
+            "冰岛"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "eu-cbam-2023"
+          ]
+        },
+        {
+          "id": "policy-eu-cbam-downstream-20261201",
+          "source_id": "eu-council",
+          "institute": "欧盟理事会",
+          "published_at": "2026-12-01",
+          "change_type": "实质更新",
+          "content_type": "政策与监管",
+          "title": "欧盟就CBAM下游扩围达成临时政治协议",
+          "themes": [
+            "气候与能源",
+            "供应链与产品"
+          ],
+          "regions": [
+            "欧盟"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "eu-cbam-2023"
+          ]
+        },
+        {
+          "id": "policy-mofcom-cbam-consultation-20261201",
+          "source_id": "mofcom",
+          "institute": "中华人民共和国商务部",
+          "published_at": "2026-12-01",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "商务部就欧盟CBAM及扩围提案对中国贸易影响征求意见",
+          "themes": [
+            "气候与能源",
+            "供应链与产品"
+          ],
+          "regions": [
+            "中国内地",
+            "欧盟"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "eu-cbam-2023"
+          ]
+        },
+        {
+          "id": "policy-cbam-eea-20261124",
+          "source_id": "ec",
+          "institute": "欧盟委员会",
+          "published_at": "2026-11-24",
+          "change_type": "实质更新",
+          "content_type": "政策与监管",
+          "title": "欧委会明确 CBAM 在欧盟、挪威和冰岛的合并门槛",
+          "themes": [
+            "气候与能源",
+            "供应链与产品"
+          ],
+          "regions": [
+            "欧盟",
+            "挪威",
+            "冰岛"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "eu-cbam-2023"
+          ]
+        }
+      ],
+      "related_research": []
+    },
+    {
+      "id": "eu-csrd-2022",
+      "name": "欧盟企业可持续发展报告指令（CSRD）",
+      "issuer": "欧盟",
+      "source_id": "ec",
+      "official_url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "legal_status": "指令已生效；适用范围及时间已修订",
+      "status_as_of": "2026-12-16",
+      "published_at": "2022-12-16",
+      "effective_from": "2023-01-05",
+      "scope": "符合欧盟现行规模条件的企业及部分第三国企业；具体适用须结合2026/470修订与成员国转化",
+      "obligation_channels": [
+        "可持续信息披露",
+        "鉴证",
+        "价值链信息"
+      ],
+      "last_change": "CSRD的适用范围与时间已由后续指令修订；欧盟企业门槛调整为同时超过1,000名员工及4.5亿欧元净营业额。企业需结合成员国转化法律判断具体义务。",
+      "instrument_type": "欧盟指令及配套报告准则",
+      "implementation_note": "2026/470号指令于2026年3月18日生效。简化版ESRS（2026/1563号授权条例）已于2026年11月10日生效，原则上适用于2027年1月1日起开始的财年，2026财年另有选择及过渡安排。",
+      "milestones": [
+        {
+          "date": "2026-03-18",
+          "label": "2026/470号修订指令生效"
+        },
+        {
+          "date": "2026-11-10",
+          "label": "简化版ESRS生效"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "简化版ESRS原则上适用的财年起点"
+        }
+      ],
+      "references": [
+        {
+          "label": "2026/470号修订指令",
+          "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+        },
+        {
+          "label": "简化版ESRS及生效、适用日期",
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj"
+        }
+      ],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "eu-batteries-2023",
+      "name": "欧盟电池与废电池条例",
+      "issuer": "欧盟",
+      "source_id": "ec",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "气候与能源"
+      ],
+      "legal_status": "已生效；分阶段适用",
+      "status_as_of": "2026-12-16",
+      "published_at": "2023-07-28",
+      "effective_from": "2023-08-17",
+      "scope": "在欧盟市场投放或投入使用电池的生产商、进口商等，具体依电池类别及条款区分",
+      "obligation_channels": [
+        "电池回收与生产者责任",
+        "电池碳足迹和供应链要求"
+      ],
+      "last_change": "电池全生命周期监管涵盖产品、信息、废电池及供应链要求。电池尽职调查义务已延期至2027年8月18日，不能将条例生效日理解为所有义务同时开始。",
+      "instrument_type": "欧盟条例",
+      "implementation_note": "各项产品、标签及信息义务设有不同日期和适用条件；下方节点仅标出已核对的尽职调查时间。",
+      "milestones": [
+        {
+          "date": "2027-08-18",
+          "label": "相关经营者电池尽职调查义务开始适用"
+        }
+      ],
+      "references": [
+        {
+          "label": "电池条例合并文本",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/"
+        },
+        {
+          "label": "理事会关于尽职调查延期的正式说明",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/07/18/simplification-council-adopts-law-to-stop-the-clock-on-due-diligence-rules-for-batteries/"
+        }
+      ],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "eu-eudr-2023",
+      "name": "欧盟零毁林产品条例（EUDR）",
+      "issuer": "欧盟",
+      "source_id": "ec",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "自然与生物多样性",
+        "供应链与产品"
+      ],
+      "legal_status": "已生效；主要义务尚未开始适用",
+      "status_as_of": "2026-12-16",
+      "published_at": "2023-06-09",
+      "effective_from": "2023-06-29",
+      "applies_from": "2026-12-30",
+      "scope": "在欧盟投放或出口相关商品及产品的经营者和贸易商；微型小型企业有不同时间及例外",
+      "obligation_channels": [
+        "供应链尽职调查",
+        "原产地及土地地理信息"
+      ],
+      "last_change": "截至2026年11月24日，主要义务预计自2026年12月30日起分主体适用；微型小型企业另有分期和例外。",
+      "instrument_type": "欧盟条例",
+      "implementation_note": "大型、中型经营者及原EUTR覆盖的小微企业自2026年12月30日起适用；其他符合条件的小微企业通常自2027年6月30日起适用。应按企业及产品范围判断。",
+      "milestones": [
+        {
+          "date": "2026-12-30",
+          "label": "大型、中型经营者及原EUTR覆盖的小微企业主要义务适用"
+        },
+        {
+          "date": "2027-06-30",
+          "label": "其他符合条件的小微企业适用"
+        }
+      ],
+      "references": [
+        {
+          "label": "欧委会实施时间与范围说明",
+          "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"
+        }
+      ],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "cn-nfra-green-finance-2022",
+      "name": "银行业保险业绿色金融指引",
+      "issuer": "原中国银保监会（现由国家金融监督管理总局承接相关监管职能）",
+      "source_id": "nfra",
+      "official_url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1054663",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-16",
+      "published_at": "2022-06-02",
+      "scope": "银行业及保险业机构；客户与被投融资企业可能因授信或投资管理间接受到信息要求。",
+      "obligation_channels": [
+        "金融机构监管要求",
+        "授信与投资管理要求"
+      ],
+      "last_change": "要求银行保险机构建立绿色金融治理体系，将环境、社会和治理风险纳入授信、投资及风险管理，明确绿色金融支持方向。",
+      "instrument_type": "监管指引",
+      "implementation_note": "银保监发〔2022〕15号，成文日期2022年6月1日，官网公布日期6月2日。指引规定自公布之日起实施，并要求一年内建立、完善相关内部管理制度和流程。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "uk-fca-anti-greenwashing-2024",
+      "name": "英国FCA反漂绿规则与FG24/3实施指引",
+      "issuer": "英国金融行为监管局（FCA）",
+      "source_id": "fca",
+      "official_url": "https://www.fca.org.uk/publications/finalised-guidance/fg24-3-finalised-non-handbook-guidance-anti-greenwashing-rule",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-16",
+      "published_at": "2024-04-23",
+      "applies_from": "2024-05-31",
+      "scope": "FCA授权机构就金融产品或服务作出的可持续性相关声明。",
+      "obligation_channels": [
+        "金融机构监管要求",
+        "金融营销与产品声明要求"
+      ],
+      "last_change": "可持续性声明应公平、清晰且不具误导性；FG24/3说明如何理解和落实反漂绿规则。",
+      "instrument_type": "金融监管规则及实施指引",
+      "implementation_note": "规则和配套指引自2024年5月31日起实施；FG24/3为非手册指引，用于解释规则，不应等同于独立成文法律。",
+      "milestones": [],
+      "references": [],
+      "events": [],
+      "related_research": []
+    },
+    {
+      "id": "cn-bse-2024",
+      "name": "北交所持续监管指引第11号 · 可持续发展报告（试行）",
+      "issuer": "北京证券交易所",
+      "official_url": "https://www.bse.cn/cxjg_list/200021393.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "instrument_type": "上市指引",
+      "legal_status": "自愿披露",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2024-05-01",
+      "scope": "北交所上市公司",
+      "last_change": "鼓励公司自愿披露可持续发展报告，披露时应遵守指引。",
+      "implementation_note": "核对重大议题、报告范围和年度报告的一致性。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-cnrule",
+      "name": "上交所自律监管指南第4号 · 可持续发展报告编制（2026年修订）",
+      "issuer": "上海证券交易所",
+      "official_url": "https://www.sse.com.cn/lawandrules/guide/stock/zbxxpljg/ssgszljg/c/c_20250117_10770284.shtml",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "编制指南",
+      "legal_status": "现行编制指南",
+      "status_as_of": "2026-12-24",
+      "scope": "编制可持续发展报告的沪市公司",
+      "last_change": "提供报告框架、气候及环境议题编制方法，配套上市公司披露指引。",
+      "implementation_note": "按议题检查能源、水资源和污染物数据的来源。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-szrule",
+      "name": "深交所自律监管指南第3号 · 可持续发展报告编制（2026年修订）",
+      "issuer": "深圳证券交易所",
+      "official_url": "https://www.szse.cn/lawrules/service/share/t20260130_618858.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "编制指南",
+      "legal_status": "现行编制指南",
+      "status_as_of": "2026-12-24",
+      "scope": "深市主板及创业板公司",
+      "last_change": "分别提供主板和创业板的报告编制参考，细化环境信息口径。",
+      "implementation_note": "先选适用板块，再按披露指引判断应报告的议题。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-xbrl",
+      "name": "上市公司可持续发展报告电子化规范（JR/T 0356—2026）",
+      "issuer": "中国证监会",
+      "official_url": "https://www.csrc.gov.cn/csrc/c101954/c7667691/content.shtml",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "instrument_type": "行业标准",
+      "legal_status": "推荐性标准，自愿采用",
+      "status_as_of": "2026-12-24",
+      "scope": "上市公司、报告编制及数据服务机构",
+      "last_change": "规范可持续发展报告的结构化表达和电子化处理。",
+      "implementation_note": "准备 XBRL 标签映射时，另查交易所报送安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-aud",
+      "name": "可持续信息鉴证业务准则第6101号 · 基本准则（试行）",
+      "issuer": "财政部",
+      "official_url": "https://kjs.mof.gov.cn/zhengcefabu/202601/t20260127_3982643.htm",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "instrument_type": "鉴证准则",
+      "legal_status": "现阶段自愿实施",
+      "status_as_of": "2026-12-24",
+      "scope": "承接可持续信息鉴证的执业人员及委托方",
+      "last_change": "为鉴证业务的承接、计划、证据获取和报告提供统一依据。",
+      "implementation_note": "委托前约定鉴证范围、标准和保证程度，保留可追溯底稿。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-env",
+      "name": "企业生态环境信息依法披露管理办法",
+      "issuer": "生态环境部",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk02/202112/t20211221_964837.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "部门规章",
+      "legal_status": "现行，2026年修正",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2022-02-08",
+      "scope": "依法纳入年度披露名单的企业",
+      "last_change": "披露污染防治、排放和环境管理等信息，一般应在每年3月15日前披露上一年度信息。",
+      "implementation_note": "核对所在地企业名单，另查触发临时披露的事项。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-eco",
+      "name": "中华人民共和国生态环境法典",
+      "issuer": "全国人大",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202604/t20260408_1148465.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "自然与生物多样性",
+        "气候与能源"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2026-08-15",
+      "scope": "涉及污染防治、生态保护或绿色低碳发展的生产经营者",
+      "last_change": "统一生态环境保护、污染防治、生态保护、绿色低碳发展和责任规则。",
+      "implementation_note": "对照项目许可、排污管理及行业配套规定更新合规清单。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-energy",
+      "name": "中华人民共和国能源法",
+      "issuer": "全国人大常委会",
+      "official_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_feade8b820274803aee1c4a5ecb31bc7.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2025-01-01",
+      "scope": "能源开发利用、生产经营及相关主体",
+      "last_change": "确立能源规划、开发利用、市场体系和供应保障等基础制度。",
+      "implementation_note": "结合当地可再生能源消纳要求检查能源采购方案。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-dual",
+      "name": "加快构建碳排放双控制度体系工作方案",
+      "issuer": "国务院办公厅",
+      "official_url": "https://www.mee.gov.cn/zcwj/gwywj/202408/t20240806_1083433.shtml",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "工作方案",
+      "legal_status": "分阶段落实",
+      "status_as_of": "2026-12-24",
+      "scope": "地方政府、重点行业和用能单位",
+      "last_change": "推动能耗双控向碳排放总量与强度双控转型，衔接地方考核、行业管控与项目评价。",
+      "implementation_note": "区分国家制度安排和地方下达的具体指标。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-ghg",
+      "name": "全国碳市场扩围工作方案 · 钢铁、水泥、铝冶炼",
+      "issuer": "生态环境部",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202503/t20250326_1104736.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源",
+        "披露与鉴证"
+      ],
+      "instrument_type": "工作方案",
+      "legal_status": "分阶段落实",
+      "status_as_of": "2026-12-24",
+      "scope": "钢铁、水泥和铝冶炼行业纳入全国碳市场的重点排放单位",
+      "last_change": "把三个行业纳入全国碳排放权交易市场，分步完善配额管理和履约安排。",
+      "implementation_note": "核对纳管名单、排放设施边界、核查报告及年度配额方案。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-ccer",
+      "name": "温室气体自愿减排交易管理办法（试行）· CCER",
+      "issuer": "生态环境部、市场监管总局",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk02/202310/t20231020_1043694.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源",
+        "可持续金融"
+      ],
+      "instrument_type": "部门规章",
+      "legal_status": "自愿参与，登记及交易受规章约束",
+      "status_as_of": "2026-12-24",
+      "scope": "减排项目业主、审定核查机构和交易主体",
+      "last_change": "规范项目登记、减排量核证、交易及注销。",
+      "implementation_note": "先确认方法学适用条件和额外性，再检查计入期及重复计算风险。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-gcert",
+      "name": "可再生能源绿色电力证书核发和交易规则",
+      "issuer": "国家能源局",
+      "official_url": "https://zfxxgk.nea.gov.cn/2024-08/26/c_1310785819.htm",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "交易规则",
+      "legal_status": "现行规则",
+      "status_as_of": "2026-12-24",
+      "scope": "可再生能源发电企业及绿证交易主体",
+      "last_change": "规定绿证核发、账户管理和交易流程，支持追踪电力环境属性。",
+      "implementation_note": "按用电期间核对绿证归属、交易记录和使用情况。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-green-power-2026",
+      "name": "可再生能源电力消纳责任权重及重点用能行业绿电比例（发改办能源〔2026〕841号）",
+      "issuer": "国家发展改革委办公厅、国家能源局综合司",
+      "official_url": "https://zfxxgk.ndrc.gov.cn/wap/iteminfo.jsp?id=20685",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "政策通知",
+      "legal_status": "分行业考核与监测",
+      "status_as_of": "2026-12-24",
+      "scope": "各省及电解铝、钢铁、水泥、多晶硅、算力等重点用能主体",
+      "last_change": "2026年新增钢铁、水泥、多晶硅和国家枢纽新建算力设施等考核对象，部分其他主体纳入监测。",
+      "implementation_note": "查附件中的省级目标，区分考核与监测，核对绿电消费凭证。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-grs",
+      "name": "关于建立碳足迹管理体系的实施方案",
+      "issuer": "生态环境部等部门",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/t20240604_1074986.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "实施方案",
+      "legal_status": "分阶段建设",
+      "status_as_of": "2026-12-24",
+      "scope": "产品生产商、供应商及碳足迹服务机构",
+      "last_change": "推进产品碳足迹核算规则、因子数据库、标识认证和国际衔接。",
+      "implementation_note": "按产品功能单位划定生命周期边界并记录因子来源。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-ccb",
+      "name": "重点产品碳足迹标准体系建设行动方案（2026—2028年）",
+      "issuer": "市场监管总局等部门",
+      "official_url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202610/88a94acc7d604d2a97a5668e2a11e28a.pdf?fileName=%E9%87%8D%E7%82%B9%E4%BA%A7%E5%93%81%E7%A2%B3%E8%B6%B3%E8%BF%B9%E6%A0%87%E5%87%86%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE%E8%A1%8C%E5%8A%A8%E6%96%B9%E6%A1%88%EF%BC%882026%E2%80%942028%E5%B9%B4%EF%BC%89",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "供应链与产品",
+        "气候与能源"
+      ],
+      "instrument_type": "行动方案",
+      "legal_status": "分阶段建设",
+      "status_as_of": "2026-12-24",
+      "scope": "重点产品产业链及标准制定参与单位",
+      "last_change": "推动重点产品碳足迹核算和配套标准建设。",
+      "implementation_note": "按产品核对已发布标准，区分标准研制计划与实际适用要求。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-clean",
+      "name": "绿色工厂梯度培育及管理暂行办法",
+      "issuer": "工业和信息化部",
+      "official_url": "https://www.miit.gov.cn/jgsj/jns/lszz/art/2024/art_2ec4f019980543808c8af6eb33685bb3.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "管理办法",
+      "legal_status": "自愿申报",
+      "status_as_of": "2026-12-24",
+      "scope": "拟申报及已入选的绿色工厂、绿色工业园区和绿色供应链管理企业",
+      "last_change": "建立分级培育、推荐和动态管理机制。",
+      "implementation_note": "核对属地申报条件和入选后的年度更新要求。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-chseg",
+      "name": "绿色金融支持项目目录（2025年版）",
+      "issuer": "中国人民银行、金融监管总局、中国证监会",
+      "official_url": "https://app.www.gov.cn/govdata/gov/202507/15/532790/article.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "instrument_type": "分类目录",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2025-10-01",
+      "scope": "金融机构、绿色项目融资方及评估机构",
+      "last_change": "为绿色金融产品支持项目的识别提供分类、技术条件及说明。",
+      "implementation_note": "按经济活动核对目录条目和技术阈值，保留达标凭证。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-cgreen",
+      "name": "中国绿色债券原则",
+      "issuer": "绿色债券标准委员会",
+      "official_url": "https://www.nafmii.org.cn/ztbd/lszqbzwyh/gzdtzt/202208/t20220823_284648.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "instrument_type": "自律原则",
+      "legal_status": "现行自律原则",
+      "status_as_of": "2026-12-24",
+      "scope": "依照该原则发行绿色债券的发行人",
+      "last_change": "要求募集资金全部用于符合规定的绿色项目，并做好项目评估、资金管理和存续期披露。",
+      "implementation_note": "将资金用途台账与环境效益指标逐项对应。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-supply",
+      "name": "保障中小企业款项支付条例（2025年修订）",
+      "issuer": "国务院",
+      "official_url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2025/art_2610a93b60554b9c81d6e37c2bc8232f.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "行政法规",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2025-06-01",
+      "scope": "向中小企业采购货物、工程或服务的机关、事业单位和大型企业",
+      "last_change": "规范付款期限、验收、结算和逾期责任，约束大型企业将第三方回款作为付款条件。",
+      "implementation_note": "识别交易时供应商规模，检查账期条款和实际付款记录。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "cn-weu",
+      "name": "对外投资合作建设项目生态环境保护指南",
+      "issuer": "生态环境部、商务部",
+      "official_url": "https://www.mee.gov.cn/ywgz/gjjlhz/gjjlyhz/202201/t20220111_966728.shtml",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "自然与生物多样性",
+        "供应链与产品"
+      ],
+      "instrument_type": "指导文件",
+      "legal_status": "现行指南",
+      "status_as_of": "2026-12-24",
+      "scope": "参与境外建设项目的中国企业",
+      "last_change": "覆盖项目选址、环评、建设、运营和退出阶段的环境风险管理。",
+      "implementation_note": "结合东道国法律检查敏感生态区域及社区影响。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "hk-hkroad",
+      "name": "香港可持续披露路线图",
+      "issuer": "香港特区政府",
+      "official_url": "https://www.info.gov.hk/gia/general/202412/10/P2024121000242p.htm",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "可持续金融"
+      ],
+      "instrument_type": "政策路线图",
+      "legal_status": "分阶段推进",
+      "status_as_of": "2026-12-24",
+      "scope": "上市公司及重要金融机构等公众责任实体",
+      "last_change": "规划香港可持续披露体系与国际可持续准则理事会 ISSB 准则衔接的路径。",
+      "implementation_note": "按上市地及所属监管机构的执行文件确认首次报告期。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "hk-hkd",
+      "name": "香港可持续披露准则 HKFRS S1 和 S2",
+      "issuer": "香港会计师公会",
+      "official_url": "https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "披露准则",
+      "legal_status": "准则已生效，分主体适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2025-08-01",
+      "scope": "采用香港可持续披露准则编制报告的实体",
+      "last_change": "S1 规定一般可持续相关财务信息披露，S2 聚焦气候风险与机遇。",
+      "implementation_note": "准则生效日与各监管机构要求采用的时间需分别核对。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "hk-social",
+      "name": "港交所《企业管治守则》及上市规则修订",
+      "issuer": "香港交易所",
+      "official_url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2024/2412192news?sc_lang=en",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "instrument_type": "上市规则",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "香港上市发行人及其董事会",
+      "last_change": "加强董事会效能、独立非执行董事任期、多元化及风险管理披露。",
+      "implementation_note": "逐项检查董事任期、兼任情况和过渡安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "hk-hks",
+      "name": "香港证监会认可 ESG 基金通函（21EC27）",
+      "issuer": "香港证监会",
+      "official_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=21EC27",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "instrument_type": "监管通函",
+      "legal_status": "分阶段实施，定期评估另有过渡安排",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2022-01-01",
+      "scope": "以 ESG 因素为主要投资重点的认可单位信托及互惠基金管理公司",
+      "last_change": "明确基金名称、发售文件、投资策略和定期评估的披露要求。",
+      "implementation_note": "核对基金对外表述与实际持仓、筛选方法及持续报告。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "hk-fund",
+      "name": "香港可持续金融分类目录 · 第二阶段 A（Phase 2A）",
+      "issuer": "香港金融管理局",
+      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260122-7-EN/Circular_Hong%20Kong%20Taxonomy%20for%20Sustainable%20Finance%20%28Phase%202A%29.pdf",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "instrument_type": "分类目录",
+      "legal_status": "自愿参考",
+      "status_as_of": "2026-12-24",
+      "scope": "识别绿色及转型活动的银行、投资者与融资方",
+      "last_change": "扩展经济活动分类和技术筛选依据，支持绿色及转型融资判断。",
+      "implementation_note": "逐项记录活动边界、技术指标和适用版本。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "hk-hkl2",
+      "name": "绿色和可持续金融资助计划（GSF Grant Scheme）",
+      "issuer": "香港金融管理局",
+      "official_url": "https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/bond-market-development/GSFGS_Guideline_%28Effective_from_20260424%29.pdf",
+      "regions": [
+        "中国香港"
+      ],
+      "themes": [
+        "可持续金融"
+      ],
+      "instrument_type": "资助计划",
+      "legal_status": "自愿申请",
+      "status_as_of": "2026-12-24",
+      "scope": "符合条件的债券发行人及贷款借款人",
+      "last_change": "为符合条件的发行费用或外部评审费用提供资助，适用条件按计划类别区分。",
+      "implementation_note": "按申请日期查阅对应版本，核对申请时限、费用及上限。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-csddd",
+      "name": "企业可持续发展尽职调查指令 CSDDD（2024/1760，2026年修订）",
+      "issuer": "欧盟",
+      "official_url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "已生效，企业义务待适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2029-07-26",
+      "scope": "符合规模、营业额等条件的欧盟和非欧盟大型企业",
+      "last_change": "要求对自身、子公司及法定活动链中的人权和环境不利影响开展风险尽调。",
+      "implementation_note": "按修订后的门槛判断范围。供应商收到问卷并不直接意味着自身属于法定义务主体。",
+      "milestones": [
+        {
+          "date": "2028-07-26",
+          "label": "成员国完成主要条款转置期限"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "eu-esrs",
+      "name": "欧洲可持续发展报告准则 ESRS（授权条例 2026/1563）",
+      "issuer": "欧盟委员会",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1563",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "披露与鉴证"
+      ],
+      "instrument_type": "授权条例",
+      "legal_status": "分阶段适用，可提前采用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2027-01-01",
+      "scope": "按 CSRD 报告并使用 ESRS 的企业",
+      "last_change": "修订后的准则适用于2027年1月1日或以后开始的财年，符合条件的2026财年可提前采用。",
+      "implementation_note": "记录所采用的准则版本，重新核对双重重要性评估与披露数据点。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-vsme",
+      "name": "价值链信息请求上限下的自愿报告标准（2026/1560，衔接 VSME）",
+      "issuer": "欧盟委员会",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32026R1560",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "供应链与产品"
+      ],
+      "instrument_type": "报告标准",
+      "legal_status": "自愿采用",
+      "status_as_of": "2026-12-24",
+      "scope": "受价值链信息请求上限保护、需回应客户问询的企业",
+      "last_change": "以相对精简的框架提供价值链相关可持续信息。",
+      "implementation_note": "与客户确认信息用途和适用范围，避免直接套用大型企业的完整报告模板。",
+      "milestones": [],
+      "references": [
+        {
+          "label": "欧委会说明",
+          "url": "https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-2026-07-03_en"
+        }
+      ]
+    },
+    {
+      "id": "eu-tax",
+      "name": "欧盟可持续投资分类法 EU Taxonomy（2020/852）",
+      "issuer": "欧盟",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2020/852/oj/eng",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "适用的报告企业及提供相关产品的金融市场参与者",
+      "last_change": "按环境目标、实质贡献、不造成重大损害和最低保障条件识别可持续经济活动。",
+      "implementation_note": "区分活动是否纳入分类与是否符合标准，并保存技术筛选证据。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-eugb",
+      "name": "欧洲绿色债券条例 EuGB（2023/2631）",
+      "issuer": "欧盟",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2023/2631/oj/eng",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "自愿使用标识，使用后受约束",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2024-12-21",
+      "scope": "使用欧洲绿色债券名称的发行人及外部评审机构",
+      "last_change": "规范募集资金配置、发行前后披露及外部评审。",
+      "implementation_note": "按项目核对分类法、配置报告和评审安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-rating",
+      "name": "ESG 评级活动透明度与诚信条例（2024/3005）",
+      "issuer": "欧盟、ESMA",
+      "official_url": "https://www.esma.europa.eu/de/node/219551",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2026-07-02",
+      "scope": "在欧盟提供属于监管范围的 ESG 评级的机构",
+      "last_change": "确立准入、治理、利益冲突管理及方法透明度要求。",
+      "implementation_note": "核对业务是否构成受管评级，再确认适用的准入或过渡安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-esb",
+      "name": "欧盟气候转型与巴黎协定一致基准 CTB / PAB（2019/2089）",
+      "issuer": "欧盟",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2019/2089/oj/eng",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "scope": "基准管理人和采用相关指数的金融机构",
+      "last_change": "规定两类气候基准的制度框架及可持续相关披露。",
+      "implementation_note": "核对指数采用的基期、减排路径、剔除标准和方法公开程度。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-espr",
+      "name": "可持续产品生态设计条例 ESPR（2024/1781）",
+      "issuer": "欧盟",
+      "official_url": "https://commission.europa.eu/news-and-media/news/new-law-make-products-eu-market-more-sustainable-2024-07-19_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "气候与能源"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "框架已生效，分产品分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "向欧盟市场投放相关实物产品的经营者",
+      "last_change": "建立耐用性、可维修性、再生材料和数字产品护照 DPP 等要求的制定框架。",
+      "implementation_note": "按产品组跟踪授权法案，确认具体数据字段与执行日期。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-flr",
+      "name": "禁止强迫劳动产品条例 FLR（2024/3015）",
+      "issuer": "欧盟",
+      "official_url": "https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation/what-forced-labour-regulation-and-how-does-it-work_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已生效，主要禁令待适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2027-12-14",
+      "scope": "在欧盟市场提供产品或从欧盟出口产品的经营者",
+      "last_change": "禁止以强迫劳动生产的产品进入或离开欧盟市场，覆盖产品生产各环节。",
+      "implementation_note": "识别高风险来源，保存用工、采购和纠正措施记录。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-ppwr",
+      "name": "包装和包装废弃物条例 PPWR（2025/40）",
+      "issuer": "欧盟",
+      "official_url": "https://environment.ec.europa.eu/news/new-eu-rules-packaging-enter-application-2026-08-11_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已开始适用，分阶段落实",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2026-08-12",
+      "scope": "包装生产商、进口商、销售商及使用包装的企业",
+      "last_change": "覆盖包装减量、可回收性、再生含量、重复使用和生产者责任。",
+      "implementation_note": "按包装用途、材质和成员国拆分义务，各指标采用各自的生效时间。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-cra",
+      "name": "关键原材料法案 CRMA（2024/1252）",
+      "issuer": "欧盟",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已生效，分主体执行",
+      "status_as_of": "2026-12-24",
+      "scope": "特定战略技术制造大企业及关键原材料产业链",
+      "last_change": "对部分使用战略原材料的企业设置供应链风险评估安排，并推动供应多元化与回收。",
+      "implementation_note": "核对成员国识别范围，定位关键原料的开采、加工来源及集中风险。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-min",
+      "name": "冲突矿产条例（2017/821）· 3TG",
+      "issuer": "欧盟",
+      "official_url": "https://policy.trade.ec.europa.eu/development-and-sustainability/conflict-minerals-regulation/regulation-explained_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "scope": "达到规定进口量的锡、钽、钨、金矿石和金属进口商",
+      "last_change": "要求建立供应链管理、风险评估、审计及披露机制。",
+      "implementation_note": "先按海关编码和年度数量核对附件，再跟踪冶炼厂及矿源。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-green",
+      "name": "赋能消费者绿色转型指令 ECGT（2024/825）",
+      "issuer": "欧盟",
+      "official_url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "成员国实施规则已进入适用期",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2026-09-27",
+      "scope": "在欧盟面向消费者宣传商品和服务的经营者",
+      "last_change": "限制缺乏依据的笼统环境声明、不合规可持续标签及特定依赖碳抵消的产品宣称。",
+      "implementation_note": "检查包装和广告，区分实测减排、未来承诺与抵消。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-ets",
+      "name": "欧盟排放交易体系 EU ETS · 监测、报告、核查与履约",
+      "issuer": "欧盟委员会",
+      "official_url": "https://climate.ec.europa.eu/areas-action/carbon-markets/eu-emissions-trading-system-eu-ets/monitoring-reporting-and-verification_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "披露与鉴证"
+      ],
+      "instrument_type": "碳市场规则",
+      "legal_status": "现行履约制度",
+      "status_as_of": "2026-12-24",
+      "scope": "纳入体系的固定设施、航空和海运经营者",
+      "last_change": "按核准的监测计划核算排放，完成年度核查并清缴相应配额。",
+      "implementation_note": "区分排放报告和配额清缴时限，按行业确认主管机关。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-eu2",
+      "name": "建筑与道路交通等燃料排放交易体系 ETS2",
+      "issuer": "欧盟委员会",
+      "official_url": "https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "碳市场规则",
+      "legal_status": "分阶段实施",
+      "status_as_of": "2026-12-24",
+      "scope": "建筑、道路运输和其他覆盖部门的受管燃料供应商",
+      "last_change": "在燃料供应上游计入排放，监测和报告先行，全面运行安排在2028年。",
+      "implementation_note": "先划分终端用途，避免与原有 EU ETS 范围重复。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-clim",
+      "name": "欧洲气候法 · 2040 与 2050 气候目标",
+      "issuer": "欧盟",
+      "official_url": "https://climate.ec.europa.eu/areas-action/climate-strategies-targets/2040-climate-target_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已确立法定目标",
+      "status_as_of": "2026-12-24",
+      "scope": "欧盟机构、成员国及开展气候情景分析的企业",
+      "last_change": "以1990年为基准设定2040年净排放削减90%的欧盟目标，衔接2050年气候中和。",
+      "implementation_note": "将总体目标用于情景分析，企业约束另查部门法规。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-red",
+      "name": "可再生能源指令 RED III（2023/2413）",
+      "issuer": "欧盟",
+      "official_url": "https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-rules-and-financing/renewable-energy-directive_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "分阶段落实",
+      "status_as_of": "2026-12-24",
+      "scope": "成员国及可再生能源、工业、交通等相关业务",
+      "last_change": "将2030年欧盟可再生能源占终端能源消费的约束性目标提高到至少42.5%。",
+      "implementation_note": "核对所在地转置规则和各部门适用的能源认证口径。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-ene2",
+      "name": "能源效率指令 EED（2023/1791）",
+      "issuer": "欧盟",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32023L1791",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "按能耗分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "达到能耗门槛的企业和相关公共部门",
+      "last_change": "根据前三年平均年能耗及能源管理体系情况，区分超过10 TJ的审计与超过85 TJ的管理体系要求。",
+      "implementation_note": "合并各能源载体计算总量，按成员国实施法核对豁免与时限。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-meth",
+      "name": "能源行业甲烷减排条例（2024/1787）",
+      "issuer": "欧盟",
+      "official_url": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段实施",
+      "status_as_of": "2026-12-24",
+      "scope": "石油、天然气、煤炭行业经营者及相关进口商",
+      "last_change": "逐步落实甲烷排放监测、报告、核查、泄漏检测与修复及进口透明度要求。",
+      "implementation_note": "区分境内设施和进口合同，明确供应方可提供的测量资料。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-chem",
+      "name": "化学品注册、评估、授权与限制条例 REACH（1907/2006）",
+      "issuer": "欧盟、ECHA",
+      "official_url": "https://echa.europa.eu/en/regulations/reach/registration",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "scope": "涉及化学物质的制造商、进口商、下游用户及物品供应商",
+      "last_change": "依照角色、用途及吨位判断注册义务，另需核对限制和高关注物质信息传递要求。",
+      "implementation_note": "按物质清单核对注册、用途覆盖与最新清单版本。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-rohs",
+      "name": "电子电气设备有害物质限制指令 RoHS（2011/65/EU）",
+      "issuer": "欧盟",
+      "official_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "scope": "向欧盟市场投放相关电子电气设备的经营者",
+      "last_change": "限制特定有害物质在均质材料中的含量，部分用途有期限明确的豁免。",
+      "implementation_note": "建立材料声明、测试报告和豁免到期清单。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-weee",
+      "name": "废弃电子电气设备指令 WEEE（2012/19/EU）",
+      "issuer": "欧盟",
+      "official_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-electrical-and-electronic-equipment-weee_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "scope": "电子电气设备生产者、进口商及相关经销商",
+      "last_change": "建立生产者责任、分类收集、处理和回收体系。",
+      "implementation_note": "按销售国核对生产者注册、数量申报与回收安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-eufuel",
+      "name": "航运燃料条例 FuelEU Maritime（2023/1805）",
+      "issuer": "欧盟",
+      "official_url": "https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "停靠欧洲相关港口且纳入范围的船舶及责任公司",
+      "last_change": "对船上使用能源的生命周期温室气体强度设置逐步收紧的限值。",
+      "implementation_note": "按航段核对适用比例、燃料凭证及核查安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-euair",
+      "name": "航空燃料条例 ReFuelEU Aviation（2023/2405）",
+      "issuer": "欧盟",
+      "official_url": "https://transport.ec.europa.eu/news-events/news/commission-brings-clarity-refueleu-aviation-implementation-2025-02-28_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "适用机场、航空燃料供应商及航空运营人",
+      "last_change": "规定可持续航空燃料最低比例、燃料加注与相关报告要求。",
+      "implementation_note": "区分供应商混配义务、机场设施与承运人加注义务。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-nz",
+      "name": "净零工业法案 NZIA（2024/1735）",
+      "issuer": "欧盟",
+      "official_url": "https://single-market-economy.ec.europa.eu/industry/sustainability/net-zero-industry-act_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段实施",
+      "status_as_of": "2026-12-24",
+      "scope": "净零技术制造项目、公共采购和可再生能源拍卖相关主体",
+      "last_change": "推动净零技术在欧制造，部分采购和拍卖引入可持续性与供应韧性要求。",
+      "implementation_note": "检查具体招标文件所列技术类别和供应来源证明。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-ies",
+      "name": "工业和畜牧业排放指令 IED 2.0（2024/1785）",
+      "issuer": "欧盟",
+      "official_url": "https://environment.ec.europa.eu/topics/industrial-emissions-and-safety/industrial-and-livestock-rearing-emissions-directive-ied-20_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "自然与生物多样性",
+        "气候与能源"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "分阶段转置与适用",
+      "status_as_of": "2026-12-24",
+      "scope": "列入范围的工业设施和规模化养殖设施",
+      "last_change": "加强排放控制、资源效率和许可管理，结合最佳可行技术设定要求。",
+      "implementation_note": "跟进所在地许可更新与设施对应的行业技术结论。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-euright",
+      "name": "促进商品维修指令 Right to Repair（2024/1799）",
+      "issuer": "欧盟",
+      "official_url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "已进入适用期",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2026-07-31",
+      "scope": "法定可维修商品的制造商及相关经营者",
+      "last_change": "对列明产品的维修服务、备件和消费者信息提出要求。",
+      "implementation_note": "先核对附件与产品组，明确当地维修责任主体。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-air",
+      "name": "含氟温室气体条例 F-gas（2024/573）",
+      "issuer": "欧盟",
+      "official_url": "https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/stakeholder-obligations/f-gases-bulk_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "含氟气体生产、进出口及相关设备经营者",
+      "last_change": "管理氢氟碳化物配额、进出口许可、用途限制和报告义务。",
+      "implementation_note": "按气体类型、设备用途及投放日期检查限制和配额。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-building",
+      "name": "建筑能效指令 EPBD（2024/1275）",
+      "issuer": "欧盟",
+      "official_url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/zero-emission-buildings_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "指令",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "成员国、建筑业主、开发商和公共机构",
+      "last_change": "分步推动新建建筑达到零排放建筑标准，公共机构拥有的新建筑先行。",
+      "implementation_note": "按建筑权属、用途和许可时间核对国家转置规则。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-euro7",
+      "name": "欧七车辆排放标准 Euro 7（2024/1257）",
+      "issuer": "欧盟",
+      "official_url": "https://www.consilium.europa.eu/en/press/press-releases/2024/04/12/euro-7-council-adopts-new-rules-on-emission-limits-for-cars-vans-and-trucks/pdf/",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "供应链与产品",
+        "气候与能源"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "按车型分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "汽车制造商、零部件企业及车辆型式批准申请人",
+      "last_change": "覆盖排气污染物、制动颗粒物、轮胎磨损及动力电池耐久性等要求。",
+      "implementation_note": "区分新车型批准和全部新车的适用时间。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-afir",
+      "name": "替代燃料基础设施条例 AFIR（2023/1804）",
+      "issuer": "欧盟",
+      "official_url": "https://transport.ec.europa.eu/transport-themes/clean-transport/alternative-fuels-sustainable-mobility-europe/alternative-fuels-infrastructure_en",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "成员国及公共充电、加氢等设施运营商",
+      "last_change": "规定交通网络基础设施部署目标和公共充电服务的支付、价格透明及数据要求。",
+      "implementation_note": "区分成员国部署任务与运营商服务义务。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "eu-countemissions",
+      "name": "运输服务温室气体排放核算条例 CountEmissionsEU（2026/1030）",
+      "issuer": "欧盟",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2026/1030/oj/eng/pdf",
+      "regions": [
+        "欧盟"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "条例",
+      "legal_status": "已生效，主要条款待适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2030-12-02",
+      "scope": "计算并对外提供相关客货运输服务排放信息的主体",
+      "last_change": "统一运输服务排放核算方法和信息表达，部分配套条款先行。",
+      "implementation_note": "核对运输链环节、活动数据和排放因子来源，区分核算规范与披露义务。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukms",
+      "name": "现代奴役法第54条 · 供应链透明度 Modern Slavery Act",
+      "issuer": "英国内政部",
+      "official_url": "https://www.gov.uk/government/publications/transparency-in-supply-chains-a-practical-guide/transparency-in-supply-chains-a-practical-guide-accessible",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-24",
+      "scope": "在英国经营、提供商品或服务且年度总营业额至少3,600万英镑的相关商业组织",
+      "last_change": "每个财年说明为防止自身业务与供应链中的奴役和人口贩运所采取的措施。",
+      "implementation_note": "核对集团营业额、董事会批准、签署及网站披露要求。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-uksdr",
+      "name": "可持续披露要求与投资标签 SDR（PS23/16）",
+      "issuer": "英国金融行为监管局 FCA",
+      "official_url": "https://www.fca.org.uk/publications/policy-statements/ps23-16-sustainability-disclosure-requirements-investment-labels",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "instrument_type": "监管规则",
+      "legal_status": "分阶段实施",
+      "status_as_of": "2026-12-24",
+      "scope": "英国资产管理人及相关投资产品分销机构",
+      "last_change": "规范可持续投资标签、产品命名、营销和消费者披露。",
+      "implementation_note": "使用标签前对照投资目标及资产标准，未使用标签也要核查营销限制。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukcl",
+      "name": "公司与有限责任合伙企业气候相关财务披露条例（2022年）",
+      "issuer": "英国政府",
+      "official_url": "https://www.gov.uk/government/publications/climate-related-financial-disclosures-for-companies-and-limited-liability-partnerships-llps",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "法规",
+      "legal_status": "已适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2022-04-06",
+      "scope": "符合上市、人数、营业额等条件的公司及有限责任合伙企业",
+      "last_change": "要求在法定报告中说明气候治理、风险、战略、情景分析和指标目标等信息。",
+      "implementation_note": "核对法人类型、集团豁免及报告位置。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-uksecr",
+      "name": "精简能源与碳报告制度 SECR",
+      "issuer": "英国政府",
+      "official_url": "https://www.gov.uk/government/publications/environmental-reporting-guidelines-including-mandatory-greenhouse-gas-emissions-reporting-guidance",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "气候与能源",
+        "披露与鉴证"
+      ],
+      "instrument_type": "报告规则",
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-24",
+      "scope": "符合条件的上市公司、大型非上市公司和有限责任合伙企业",
+      "last_change": "在年度报告中披露能源消费、温室气体排放、强度指标及节能行动。",
+      "implementation_note": "按主体类别区分全球和英国境内的报告边界。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-cbam",
+      "name": "英国碳边境调节机制 UK CBAM",
+      "issuer": "英国财政部、税务海关总署",
+      "official_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "气候与能源"
+      ],
+      "instrument_type": "碳边境制度",
+      "legal_status": "待适用",
+      "status_as_of": "2026-12-24",
+      "applies_from": "2027-01-01",
+      "scope": "进口指定铝、水泥、化肥、氢及钢铁等产品的英国责任主体",
+      "last_change": "对指定商品进口涉及的隐含排放计征碳边境费用，适用范围按商品编码确定。",
+      "implementation_note": "单独核对英国登记门槛及排放核算口径，向生产商索取可核验数据。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-uksrs",
+      "name": "英国可持续报告准则 UK SRS S1 和 S2",
+      "issuer": "英国商业贸易部",
+      "official_url": "https://www.gov.uk/government/publications/uk-sustainability-reporting-standards-uk-srs-s1-and-uk-srs-s2",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "报告准则",
+      "legal_status": "已发布，供自愿采用",
+      "status_as_of": "2026-12-24",
+      "scope": "准备按英国可持续报告准则披露的企业",
+      "last_change": "给出一般可持续相关财务信息与气候信息的披露框架。",
+      "implementation_note": "另查适用于本企业的监管及上市要求。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukpp",
+      "name": "公共采购政策说明 PPN 006 · 碳减排计划",
+      "issuer": "英国内阁办公室",
+      "official_url": "https://www.procurementpathway.civilservice.gov.uk/documents/ppn/ppn-006-taking-account-of-carbon-reduction-plans-in-the-procurement-of-major-government-contracts",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "气候与能源",
+        "供应链与产品"
+      ],
+      "instrument_type": "采购政策",
+      "legal_status": "现行采购要求",
+      "status_as_of": "2026-12-24",
+      "scope": "适用中央政府机构及参与相关重大合同的供应商",
+      "last_change": "对满足条件的采购项目，在供应商遴选中考察碳减排计划和净零承诺。",
+      "implementation_note": "按合同年均含税价值及采购文件判断范围，核对计划公开和更新情况。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukpack",
+      "name": "包装生产者延伸责任制度 EPR",
+      "issuer": "英国环境、食品与乡村事务部",
+      "official_url": "https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "生产者责任",
+      "legal_status": "分主体落实",
+      "status_as_of": "2026-12-24",
+      "scope": "供应或进口包装并达到营业额、包装吨位等门槛的组织",
+      "last_change": "按企业规模与包装活动确定数据收集、申报、费用和回收责任。",
+      "implementation_note": "区分自有品牌、进口、分销等角色，按材质和市场记录重量。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukplast",
+      "name": "塑料包装税 Plastic Packaging Tax",
+      "issuer": "英国税务海关总署",
+      "official_url": "https://www.gov.uk/guidance/work-out-which-packaging-is-subject-to-plastic-packaging-tax",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "税收制度",
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-24",
+      "scope": "在英国制造或进口塑料包装组件的主体",
+      "last_change": "达到登记门槛后，对未满足30%再生塑料含量要求且无豁免的组件计税。",
+      "implementation_note": "分别核算登记吨位与应税吨位，保存再生含量证明。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukenv",
+      "name": "节能机会计划 ESOS",
+      "issuer": "英国环境署",
+      "official_url": "https://www.gov.uk/government/publications/comply-with-the-energy-savings-opportunity-scheme-esos-phase-3",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "instrument_type": "能源评估制度",
+      "legal_status": "分阶段履行",
+      "status_as_of": "2026-12-24",
+      "scope": "符合大型企业或集团条件的英国组织",
+      "last_change": "按合规周期评估能源使用和节能机会，并按要求提交合规信息。",
+      "implementation_note": "明确集团边界、能耗覆盖和负责人签署安排。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukets",
+      "name": "英国排放交易体系 UK ETS",
+      "issuer": "英国政府",
+      "official_url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets/participating-in-the-uk-ets",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "气候与能源",
+        "披露与鉴证"
+      ],
+      "instrument_type": "碳市场规则",
+      "legal_status": "现行履约制度",
+      "status_as_of": "2026-12-24",
+      "scope": "英国受管设施及纳入体系的航空经营人等",
+      "last_change": "规定排放监测、报告、独立核查和配额清缴流程。",
+      "implementation_note": "核对许可证与登记账户，分别安排年度报告和履约。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "uk-ukg",
+      "name": "绿色声明守则 Green Claims Code",
+      "issuer": "英国竞争与市场管理局 CMA",
+      "official_url": "https://www.gov.uk/government/collections/how-to-make-environmental-claims-about-products-and-services",
+      "regions": [
+        "英国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "执法指南",
+      "legal_status": "现行指南",
+      "status_as_of": "2026-12-24",
+      "scope": "在英国作出环境声明的品牌商、零售商和供应商",
+      "last_change": "环境声明应清晰、有据、避免遗漏重要信息，并考虑完整生命周期。",
+      "implementation_note": "为每条比较性声明保留基准、适用边界和证据。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "us-uflpa",
+      "name": "维吾尔强迫劳动预防法 UFLPA（Public Law 117-78）",
+      "issuer": "美国国会、海关与边境保护局",
+      "official_url": "https://www.govinfo.gov/content/pkg/PLAW-117publ78/pdf/PLAW-117publ78.pdf",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-24",
+      "scope": "涉及新疆生产环节或法定实体清单的输美货物进口商",
+      "last_change": "对法定范围内的货物适用可反驳的禁止进口推定，涉及全部或部分生产环节。",
+      "implementation_note": "核对最新清单和生产来源，保留从原料到成品的交易、生产与运输证据。",
+      "milestones": [],
+      "references": [
+        {
+          "label": "海关执行说明",
+          "url": "https://www.help.cbp.gov/s/article/Article1842?language=en_US"
+        }
+      ]
+    },
+    {
+      "id": "us-usw",
+      "name": "关税法第307条 · 强迫劳动进口禁令与暂扣令 WRO",
+      "issuer": "美国海关与边境保护局 CBP",
+      "official_url": "https://cbpcomplaints.cbp.gov/s/article/Article-1725?language=en_US",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "进口监管",
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-24",
+      "scope": "向美国进口商品的主体及境外供应链",
+      "last_change": "禁止进口全部或部分由强迫劳动生产的货物，海关可依法采取暂扣措施。",
+      "implementation_note": "按商品、产地和制造商核对暂扣令范围，准备批次溯源文件。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "us-usa",
+      "name": "冲突矿产披露规则 Rule 13p-1 与 Form SD",
+      "issuer": "美国证券交易委员会 SEC",
+      "official_url": "https://www.sec.gov/files/formsd.pdf",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "证券披露规则",
+      "legal_status": "现行规则，部分要求有执法指引",
+      "status_as_of": "2026-12-24",
+      "scope": "产品功能或生产需要使用锡、钽、钨、金的特定申报公司",
+      "last_change": "按规则判断适用性，开展合理的原产国调查，并核对 Form SD 对应披露项目。",
+      "implementation_note": "结合 SEC 工作人员执法立场判断后续报告内容，记录冶炼厂与产地证据。",
+      "milestones": [],
+      "references": [
+        {
+          "label": "SEC 执法说明",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-updated-statement-court-decision-conflict-minerals-rule"
+        }
+      ]
+    },
+    {
+      "id": "us-ca-sb253-261",
+      "name": "加州气候披露 SB 253 与 SB 261 · 执行进展",
+      "issuer": "加州空气资源委员会 CARB",
+      "official_url": "https://ww2.arb.ca.gov/sites/default/files/2026-12/SB253_EnforcementNotice_Dec2026.pdf",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "州法与执法通知",
+      "legal_status": "分阶段执行，部分要求暂停执法",
+      "status_as_of": "2026-12-24",
+      "scope": "达到相应营收及在加州经营条件的美国企业",
+      "last_change": "按2026年12月通知，SB 253 范围一、二报告继续推进，范围三及 SB 261 暂不执法。",
+      "implementation_note": "2027年报告周期的执法宽限附有条件，核对数据留存与提交要求，持续跟踪诉讼结果。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "us-cas",
+      "name": "加州供应链透明度法 SB 657",
+      "issuer": "加州司法部",
+      "official_url": "https://oag.ca.gov/node/49163",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "州法",
+      "legal_status": "已实施",
+      "status_as_of": "2026-12-24",
+      "scope": "在加州经营、全球年总收入超过1亿美元的相关零售商和制造商",
+      "last_change": "向公众披露供应链核验、审计、供应商证明、内部问责与培训方面的反奴役措施。",
+      "implementation_note": "核对官网入口和披露内容，明确实际开展程度。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "us-usghg",
+      "name": "温室气体报告计划 GHGRP（40 CFR Part 98）",
+      "issuer": "美国环境保护署 EPA",
+      "official_url": "https://www.epa.gov/ghgreporting/rulemaking-notices-ghg-reporting",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "气候与能源",
+        "披露与鉴证"
+      ],
+      "instrument_type": "联邦报告规则",
+      "legal_status": "报告安排已调整",
+      "status_as_of": "2026-12-24",
+      "scope": "适用分部下的排放设施、供应商及其他法定报告主体",
+      "last_change": "依照所属来源类别和门槛判断报告义务，2025报告年度的截止日已调整。",
+      "implementation_note": "检查所属分部的最新生效文本，区分拟议修订和已发布规则。",
+      "milestones": [
+        {
+          "date": "2027-03-10",
+          "label": "按现行临时最终规则，2025报告年度提交期限"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "us-usgreen",
+      "name": "环境营销声明指南 FTC Green Guides",
+      "issuer": "美国联邦贸易委员会 FTC",
+      "official_url": "https://www.ftc.gov/news-events/news/press-releases/2012/10/ftc-issues-revised-green-guides",
+      "regions": [
+        "美国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "执法指南",
+      "legal_status": "现行指南",
+      "status_as_of": "2026-12-24",
+      "scope": "在美国作出环境营销声明的企业",
+      "last_change": "解释可回收、再生材料、可降解及碳抵消等表述可能产生的误导风险。",
+      "implementation_note": "核查措辞、限定条件及可靠证据，避免笼统夸大环境效益。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "de-lksg",
+      "name": "德国供应链企业尽职调查法 LkSG",
+      "issuer": "德国联邦立法机构",
+      "official_url": "https://www.gesetze-im-internet.de/lksg/__3.html",
+      "regions": [
+        "德国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "scope": "达到法定雇员门槛且在德设有相关营业机构的企业",
+      "last_change": "围绕人权和环境风险建立风险管理、定期分析、预防、补救与申诉机制。",
+      "implementation_note": "将直接供应商与间接供应商的触发条件分开核对，另查当期报告安排。",
+      "milestones": [],
+      "references": [
+        {
+          "label": "申诉机制指南",
+          "url": "https://www.bafa.de/SharedDocs/Downloads/EN/Supply_Chain_Act/guidance_complaints_procedure.pdf?__blob=publicationFile&v=5"
+        }
+      ]
+    },
+    {
+      "id": "fr-vigilance",
+      "name": "法国企业警戒义务法 · 商法典 L.225-102-1",
+      "issuer": "法国立法机构",
+      "official_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535098/2026-08-05",
+      "regions": [
+        "法国"
+      ],
+      "themes": [
+        "供应链与产品",
+        "自然与生物多样性"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "scope": "连续两个财年达到法定员工门槛的法国大型公司",
+      "last_change": "制定并有效实施警戒计划，识别和防止业务及有关供应链中的严重人权、健康安全和环境损害。",
+      "implementation_note": "核对受控公司及具有稳定商业关系的供应商，跟进风险图谱与补救机制。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "ca-supply",
+      "name": "加拿大打击供应链强迫劳动与童工法",
+      "issuer": "加拿大议会",
+      "official_url": "https://laws-lois.justice.gc.ca/eng/acts/F-10.6/page-1.html",
+      "regions": [
+        "加拿大"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "scope": "满足实体定义且开展法定货物生产、进口或控制活动的组织",
+      "last_change": "按年报告上一财年防范和减少强迫劳动与童工风险的措施，法定提交期限为每年5月31日。",
+      "implementation_note": "核对董事会批准、报告提交及公开要求。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "au-modern-slavery",
+      "name": "澳大利亚现代奴役法 Modern Slavery Act 2018",
+      "issuer": "澳大利亚总检察长部",
+      "official_url": "https://www.ag.gov.au/crime/modern-slavery/modern-slavery-act",
+      "regions": [
+        "澳大利亚"
+      ],
+      "themes": [
+        "供应链与产品",
+        "披露与鉴证"
+      ],
+      "instrument_type": "法律",
+      "legal_status": "已施行",
+      "status_as_of": "2026-12-24",
+      "scope": "符合属地条件且年合并营收至少1亿澳元的报告实体",
+      "last_change": "说明运营及供应链中的现代奴役风险、应对措施及效果评估。",
+      "implementation_note": "按合并范围核对受控实体协商、审批和声明登记程序。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "au-climate",
+      "name": "澳大利亚强制气候相关财务报告制度",
+      "issuer": "澳大利亚证券和投资委员会 ASIC",
+      "official_url": "https://www.asic.gov.au/regulatory-resources/sustainability-reporting/for-preparers-of-sustainability-reports/who-must-prepare-a-sustainability-report",
+      "regions": [
+        "澳大利亚"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "法定报告制度",
+      "legal_status": "分主体适用",
+      "status_as_of": "2026-12-24",
+      "scope": "达到规模、排放报告或资产门槛的法定报告主体",
+      "last_change": "按实体组别和财年起始日分批引入可持续报告要求。",
+      "implementation_note": "结合集团合并数据判断首次适用年度。",
+      "milestones": [
+        {
+          "date": "2027-07-01",
+          "label": "第三组实体自当日或以后开始的财年起报告"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "jp-human-rights",
+      "name": "日本负责任供应链尊重人权指南",
+      "issuer": "日本经济产业省",
+      "official_url": "https://www.meti.go.jp/policy/economy/business-jinken/domestic.html",
+      "regions": [
+        "日本"
+      ],
+      "themes": [
+        "供应链与产品"
+      ],
+      "instrument_type": "指导文件",
+      "legal_status": "自愿参考",
+      "status_as_of": "2026-12-24",
+      "scope": "在日本开展业务及涉及跨境供应链的企业",
+      "last_change": "围绕人权政策、尽职调查和受影响群体救济提出操作建议。",
+      "implementation_note": "按潜在损害严重程度安排供应商风险调查与跟进。",
+      "milestones": [],
+      "references": []
+    },
+    {
+      "id": "sg-sgx",
+      "name": "新交所可持续报告与气候披露规则（711B）",
+      "issuer": "新加坡交易所 SGX",
+      "official_url": "https://rulebook.sgx.com/rulebook/practice-notes-4",
+      "regions": [
+        "新加坡"
+      ],
+      "themes": [
+        "披露与鉴证",
+        "气候与能源"
+      ],
+      "instrument_type": "上市规则",
+      "legal_status": "分阶段适用",
+      "status_as_of": "2026-12-24",
+      "scope": "新交所上市发行人",
+      "last_change": "按财年及发行人类别推进气候相关信息披露，范围一和范围二温室气体排放先行。",
+      "implementation_note": "按所属板块、指数及规模核对其他气候信息、范围三与鉴证安排。",
+      "milestones": [],
+      "references": [
+        {
+          "label": "新交所主板规则",
+          "url": "https://rulebook.sgx.com/rulebook/mainboard-rules"
+        }
+      ]
+    }
+  ],
+  "policy_previews": []
+}

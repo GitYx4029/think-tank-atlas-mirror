@@ -1,0 +1,58 @@
+{
+  "day": "2026-11-30",
+  "items": [
+    {
+      "key": "hubei-carbon-market-legislation",
+      "category": "政策与监管",
+      "source": "湖北省自然资源厅",
+      "published": "2026-11-30",
+      "status": "已通过，待施行",
+      "title": "湖北通过碳市场建设促进条例，明确年度配额分配安排",
+      "summary": "湖北省人大常委会于 11 月 26 日通过《湖北省碳市场建设促进条例》，自 2027 年 3 月 1 日起施行。条例要求拟定年度碳排放配额分配方案。",
+      "impact": "湖北试点碳市场的纳管企业可结合年度配额方案，安排履约预算与减排技改。",
+      "original": "湖北出台全国首部碳市场建设促进条例",
+      "url": "https://zrzyt.hubei.gov.cn/fbjd/xxgkml/qtzdgknr/hygq/202611/t20261130_6137854.shtml",
+      "extra": "https://www.hppc.gov.cn/rdgz/zyfb/tzgg/2127203400570839041.html",
+      "focus": true
+    },
+    {
+      "key": "amf-esrs-early-application",
+      "category": "披露与标准",
+      "source": "法国金融市场管理局（AMF）",
+      "published": "2026-11-25",
+      "status": "监管解读",
+      "title": "法国 AMF 提醒发行人：简化版 ESRS 可从 2026 财年自愿提前采用",
+      "summary": "修订后的欧洲可持续报告准则于 11 月 10 日生效。新准则自 2027 财年起替代旧版，对应 2028 年发布的报告；企业也可提前一年采用。",
+      "impact": "适用企业需要先确定本财年采用的准则版本，再向子公司和供应商下发数据清单。",
+      "original": "Reporting de durabilité des entreprises : entrée en vigueur des nouvelles normes ESRS simplifiées",
+      "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/80335/fr/Reporting_de_durabilite_des_entreprises__entree_en_vigueur_des_nouvelles_normes_ESRS_simplifiees.pdf#page=1",
+      "focus": true
+    },
+    {
+      "key": "mee-ecological-quality-standard-explainer",
+      "category": "自然与社会",
+      "source": "生态环境部",
+      "published": "2026-11-27",
+      "status": "标准解读",
+      "title": "生态环境部解读省级生态质量评价的 8 项基本指标和 3 项可选指标",
+      "summary": "《生态质量评价标准（试行）》从多样性、稳定性和持续性三个维度评价省级行政区。生态质量指数分五个等级，原则上每年评价一次。",
+      "impact": "企业可将区域评价用作场址自然风险分析的背景，不能直接把省级指数当作企业绩效。",
+      "original": "生态环境部自然生态保护司有关负责人就《生态质量评价标准（试行）》答记者问",
+      "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzjd/202611/t20261127_1187707.shtml",
+      "focus": true
+    },
+    {
+      "key": "battery-passports-europe-ptl-contracts",
+      "category": "供应链与国际贸易",
+      "source": "Minespider",
+      "published": "2026-11-25",
+      "status": "企业签约",
+      "title": "柳工、九号等企业签约，为输欧电池实施数字护照",
+      "summary": "Minespider 与合作方 PTL 披露，签约企业涉及轻型交通工具电池、电动汽车电池和工业电池。公告确认的是实施协议，未披露全面上线时间。",
+      "impact": "出口企业可按电池类别明确由谁汇集和更新护照数据，并在供货合同中约定责任。",
+      "original": "Digital Battery Passports for Europe: Leading Chinese Manufacturers, Including Segway-Ninebot and Sunwoda Energy, Sign with Minespider and PTL",
+      "url": "https://www.minespider.com/press/digital-battery-passports-for-europe-leading-chinese-manufacturers-including-segway-ninebot-and-sunwoda-sign-with-minespider-and-ptl",
+      "focus": false
+    }
+  ]
+}

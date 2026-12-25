@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-16",
+  "items": [
+    {
+      "key": "dec26-1180-1215",
+      "category": "评级与资本市场",
+      "source": "EcoVadis",
+      "published": "2026-12-15",
+      "status": "规则调整",
+      "title": "EcoVadis 奖牌从 2027 年起按企业规模组内百分位授予",
+      "summary": "自 2027 年 1 月 1 日起，企业的奖牌将依据其在同一规模组参评企业中的百分位确定。奖牌等级体系保留。",
+      "impact": "设定奖牌目标时，应核对本企业所属规模组，并区分分数变化与参照群体变化。",
+      "original": "EcoVadis Medals to Reflect Company Size from January 2027",
+      "url": "https://resources.ecovadis.com/news-press/ecovadis-medals-to-reflect-company-size-from-january-2027",
+      "focus": true
+    },
+    {
+      "key": "dec26-1162-1215",
+      "category": "可持续金融",
+      "source": "欧盟委员会",
+      "published": "2026-12-15",
+      "status": "融资计划",
+      "title": "欧盟公布 2027 年上半年发债计划，绿债发行取决于合格支出",
+      "summary": "欧委会计划上半年发行 1,100 亿欧元欧盟债券，并按成员国申报的合格支出继续发行复苏计划绿色债券。",
+      "impact": "测算绿色债券供给时，应单独核对绿色项目支出和实际发行安排。",
+      "original": "BUDGET - Funding Plan for H1 2027",
+      "url": "https://ec.europa.eu/newsroom/budget/items/971264/en",
+      "focus": false
+    },
+    {
+      "key": "dec26-1176-1210",
+      "category": "气候与能源",
+      "source": "国际能源署",
+      "published": "2026-12-10",
+      "status": "数据更新",
+      "title": "国际能源署更新人工智能用电与数据中心装机数据库",
+      "summary": "能源与人工智能观察平台补充了各国人工智能用电需求、数据中心装机容量及人工智能在能源行业的应用案例。",
+      "impact": "规划数据中心或配套供电业务时，可在同一地区对照装机容量和实际用电需求。",
+      "original": "IEA convenes government and industry leaders to address key issues in fast-moving field of energy and AI - IEA",
+      "url": "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

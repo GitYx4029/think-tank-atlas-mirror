@@ -1,0 +1,60 @@
+{
+  "day": "2026-12-21",
+  "items": [
+    {
+      "key": "dec26-1406-1221",
+      "category": "气候与能源",
+      "source": "生态环境部",
+      "published": "2026-12-21",
+      "status": "方法学发布",
+      "title": "生态环境部发布可再生能源合成氨等 5 项 CCER 方法学",
+      "summary": "新方法学覆盖可再生能源合成氨、两类农林剩余物制甲醇路线和两类废弃油脂制生物柴油路线。",
+      "impact": "项目方可按原料和工艺筛选对应方法学，再核对适用条件、基准线及监测要求。",
+      "original": "关于发布《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》等5项方法学的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190217.html",
+      "focus": true
+    },
+    {
+      "key": "dec26-1410-1218",
+      "category": "气候与能源",
+      "source": "生态环境部、交通运输部",
+      "published": "2026-12-18",
+      "status": "方法学发布",
+      "title": "矿山运输用车电动化纳入 CCER 项目方法学",
+      "summary": "方法学编号为 CCER—08—001—V01。通知要求按规定将项目监测数据接入全国碳市场管理平台，项目业主需对材料真实性、完整性和有效性作出承诺。",
+      "impact": "矿山与设备供应商可在采购阶段约定车辆运行数据的采集、留存和交付责任。",
+      "original": "关于发布《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190159.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1414-1216",
+      "category": "气候与能源",
+      "source": "生态环境部",
+      "published": "2026-12-16",
+      "status": "方法学发布",
+      "title": "中深层地热能水热型供暖工程有了专门的 CCER 方法学",
+      "summary": "生态环境部发布 CCER—01—005—V01，明确项目监测数据联网、共享和信息公开等要求。",
+      "impact": "供暖项目开发方应在设备选型前核对计量点位、联网条件及数据管理责任。",
+      "original": "关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1457-1216",
+      "category": "自然与社会",
+      "source": "MSCI Institute",
+      "published": "2026-12-16",
+      "status": "投资研究",
+      "title": "MSCI Institute 讨论气候临界点与自然风险如何影响组合",
+      "summary": "研究以大西洋环流变化对欧洲商业地产供暖成本的影响为例，并指出组合减碳未必同步减轻对水、土地和生物多样性的压力。",
+      "impact": "开展情景分析时，可把水资源和土地依赖单列，再核查其与气候风险是否集中在同一资产。",
+      "original": "What tipping points and planetary boundaries mean for portfolios",
+      "url": "https://www.msci-institute.com/education/climate-scholars-program/what-tipping-points-and-planetary-boundaries-mean-for-portfolios-findings-from-the-msci-institutes-exeter-scholars/",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

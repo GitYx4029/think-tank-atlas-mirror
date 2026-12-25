@@ -1,0 +1,178 @@
+import {digest,backfill} from './digest.js';
+import {preferences} from './preferences.js';
+import {esc,todayCN} from './reading.js';
+import {controls,rate,voteFor} from './voices.js';
+const panel=document.querySelector('#daily');
+let days=[],editions=[],current=0,category='',mode='short',pending=false;
+const memory=preferences('daily',()=>({category}));
+function chooseEdition(index){
+  current=index;
+  const preferred=memory.read().category;
+  category=editions[index].items.some(r=>r.category===preferred)?preferred:'';
+  draw();
+}
+const dayLabel=day=>new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(new Date(day));
+const url=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+function dailyCard(r,day){
+  const id=day+':'+r.key;
+  return `<article class="dailyRow"><div class="dailyMeta">${r.kind==='watch'?`<strong class="dueDate">${esc(r.due)}${r.due<todayCN()?' · 已过期':''}</strong>`:backfill(r,day)?'<span class="lateTag">重要补录</span>':r.focus?'<strong class="focusLabel">重点</strong>':''}<b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
+    <details class="dailyDetail" ${mode==='full'?'open':''}><summary><span>${esc(r.title)}</span></summary>
+    <p class="dailyOriginal">${esc(r.original)}</p><p><b>${esc(r.status)}</b>　${esc(r.summary)}</p>
+    <p class="impact"><b>影响分析</b>　${esc(r.impact)}</p></details>
+    <div class="dayActions">${controls(id,r.title,r.url)}${r.extra?url(r.extra,'补充资料'):''}${url(r.url,'原文')}</div></article>`;
+}
+function shortCard({item:r,kind},day){
+  const watch=kind==='watch';
+  const label=r.focus?'重点':watch?'提醒':kind==='backfill'?'补录':'新增';
+  const pub=r.published.slice(0,4)===day.slice(0,4)?r.published.slice(5):r.published;
+  const date=watch?new Date(r.due+'T00:00:00Z') : null;
+  const due=watch?`${date.getUTCFullYear()}年${date.getUTCMonth()+1}月${date.getUTCDate()}日`:'';
+  const node=watch&&!r.title.includes(due)&&!r.title.includes(r.due)?due+' · ':'';
+  const prefix=r.focus&&kind==='backfill'?'补录 · ':node;
+  return `<article class="shortItem ${r.focus?'isFocus':kind}">
+    <details class="dailyDetail">
+      <summary><span class="rowTag">${label}</span><span class="rowTitle">${esc(prefix)}${esc(r.title)}${watch&&r.due<todayCN()?'<small>已过期</small>':''}</span><span class="rowCategory">${esc(r.category)}</span><time class="rowPublished" datetime="${esc(r.published)}" title="原文发布日期 ${esc(r.published)}" aria-label="原文发布日期 ${esc(r.published)}">原文 ${esc(pub)}</time></summary>
+      <div class="shortMore">
+        <div class="dailyMeta"><b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
+        <p><b>${esc(r.status)}</b>　${esc(r.summary)}</p>
+        <p class="impact"><b>影响分析</b>　${esc(r.impact)}</p>
+        <p class="dailyOriginal">${esc(r.original)}</p>
+        <div class="dayActions">${controls(day+':'+r.key,r.title,r.url)}${r.extra?url(r.extra,'补充资料'):''}${url(r.url,'原文')}</div>
+      </div>
+    </details>
+  </article>`;
+}
+function draw(){
+  const issue=editions[current],{day,items}=issue,cats=[...new Set(items.map(r=>r.category))];
+  const short=mode==='short';
+  const focusCount=items.filter(r=>r.focus).length;
+  const visible=items.filter(r=>!category||r.category===category);
+  const news=visible.filter(r=>r.kind!=='watch'&&!backfill(r,day));
+  const older=visible.filter(r=>backfill(r,day));
+  const reminders=visible.filter(r=>r.kind==='watch').sort((a,b)=>a.due.localeCompare(b.due));
+  const list=rows=>rows.map(r=>dailyCard(r,day)).join('');
+  const totalReminders=items.filter(r=>r.kind==='watch').length;
+  const vote=voteFor(day);
+  const heading=day===todayCN()?'今日简报':day!==days[0]?'往期简报':'最近一期';
+  const info=`${items.length-totalReminders} 条资讯${short&&focusCount?`（含 ${focusCount} 条重点）`:''}${totalReminders?` · ${totalReminders} 项提醒`:''}`;
+  panel.classList.toggle('shortMode',short);
+  panel.innerHTML=`<div class="dayHead"><h1>${heading}</h1>
+    <div class="dayTools"><button type="button" id="edition" aria-label="选择日报日期 ${day}" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18M8 15h3m2 0h3"/></svg>${day}</button>
+    <div class="editionMode" role="group" aria-label="简报版本"><button data-version="short" aria-pressed="${short}">简版</button><button data-version="compact" aria-pressed="${!short}">完整版</button></div></div>
+    <div class="editionMeta"><p>${dayLabel(day)} · ${info}</p>
+      ${items.length?`<div class="pulse" role="group" aria-label="本期评价，仅存本机" title="仅保存在当前浏览器"><span class="pulsePrompt">这期对你有帮助吗？</span>${[['good','很有帮助'],['some','有一点'],['none','这期没有']].map(([k,label])=>`<button data-vote="${k}" aria-pressed="${vote===k}">${label}</button>`).join('')}<span role="status"></span></div>`:''}
+    </div></div>
+    ${!items.length?'<p>本期没有值得单独推送的新进展，可切换日期回看往期。</p>':short?
+      `<div class="shortList">${digest(issue).map(row=>shortCard(row,day)).join('')}</div>`:
+      `<nav class="dailyFilters" aria-label="筛选日报">${['',...cats].map(c=>`<button data-category="${esc(c)}" aria-pressed="${c===category}">${esc(c||'全部')} ${c?items.filter(r=>r.category===c).length:items.length}</button>`).join('')}<button id="readMode">${mode==='full'?'收起全部':'展开全部'}</button></nav>
+      ${news.length?`<div class="dayList">${list(news)}</div>`:''}
+      ${older.length?`<div class="dayList backfillList">${list(older)}</div>`:''}
+      ${reminders.length?`<section class="watchList"><h3>持续关注</h3><div class="dayList">${list(reminders)}</div></section>`:''}`}`;
+  panel.querySelector('.dailyFilters')?.append(memory.button);
+  panel.querySelector('#edition').onclick=()=>openCalendar(day);
+  panel.querySelectorAll('[data-version]').forEach(b=>b.onclick=()=>{
+    if(b.getAttribute('aria-pressed')==='true')return;
+    mode=b.dataset.version;draw();
+    panel.querySelector('[data-version][aria-pressed=true]').focus({preventScroll:true});
+  });
+  const expand=panel.querySelector('#readMode');
+  if(expand)expand.onclick=()=>{mode=mode==='full'?'compact':'full';draw();panel.querySelector('#readMode').focus({preventScroll:true})};
+  panel.querySelectorAll('[data-category]').forEach(b=>b.onclick=()=>{category=b.dataset.category;memory.update();draw();panel.querySelector('[aria-pressed=true][data-category]').focus({preventScroll:true})});
+  panel.querySelectorAll('[data-vote]').forEach(b=>b.onclick=async()=>{
+    const group=b.parentElement;group.querySelectorAll('[data-vote]').forEach(el=>el.disabled=true);
+    const ok=await rate(day,b.dataset.vote);
+    group.querySelectorAll('[data-vote]').forEach(el=>{el.disabled=false;if(ok)el.setAttribute('aria-pressed',String(el===b))});
+    group.querySelector('[role=status]').textContent=ok?'已存本机':'本机无法保存';
+  });
+}
+const startDay='2026-11-27';
+function openCalendar(selected){
+  const available=days;
+  const months=[...new Set(available.map(d=>d.slice(0,7)))].sort();
+  let index=Math.max(0,months.indexOf(selected.slice(0,7)));
+  const dialog=document.createElement('dialog');
+  dialog.className='atlasCalendar';
+  dialog.setAttribute('aria-label','选择简报日期');
+  dialog.innerHTML=`<div class="monthNav"><button aria-label="上个月">‹</button><strong aria-live="polite"></strong><button aria-label="下个月">›</button></div>
+    <div class="monthGrid"></div><div class="calendarFoot"><button>最近一期</button><button>关闭</button></div>`;
+  const [prev,next,latest,close]=dialog.querySelectorAll('button');
+  function render(){
+    const month=months[index]||startDay.slice(0,7);
+    const [year,m]=month.split('-').map(Number);
+    const offset=(new Date(Date.UTC(year,m-1,1)).getUTCDay()+6)%7;
+    const count=new Date(Date.UTC(year,m,0)).getUTCDate();
+    prev.disabled=index===0;next.disabled=index>=months.length-1;
+    dialog.querySelector('strong').textContent=year+'年'+m+'月';
+    let cells=[...'一二三四五六日'].map(d=>'<span>'+d+'</span>').join('')+'<i></i>'.repeat(offset);
+    for(let n=1;n<=count;n++){
+      const day=month+'-'+String(n).padStart(2,'0');
+      cells+=`<button data-day="${day}" aria-label="${day}" ${day===selected?'aria-current="date"':''} ${available.includes(day)?'':'disabled'}>${n}</button>`;
+    }
+    dialog.querySelector('.monthGrid').innerHTML=cells;
+  }
+  const select=async day=>{
+    if(pending||!day)return;
+    dialog.close();
+    if(day===selected)return;
+    await loadDaily(day);
+    panel.querySelector('#edition')?.focus({preventScroll:true});
+  };
+  prev.onclick=()=>{index--;render()};
+  next.onclick=()=>{index++;render()};
+  latest.onclick=()=>select(available[0]);
+  close.onclick=()=>dialog.close();
+  dialog.onclick=e=>{
+    if(e.target.dataset.day)select(e.target.dataset.day);
+    if(e.target===dialog){
+      const b=dialog.getBoundingClientRect();
+      if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();
+    }
+  };
+  dialog.onclose=()=>dialog.remove();
+  render();document.body.append(dialog);dialog.showModal();
+  dialog.querySelector('[aria-current="date"]')?.focus();
+}
+export async function loadDaily(selection){
+  if(pending)return;
+  pending=true;
+  const address=new URL(location.href);
+  const target=selection||address.searchParams.get('day')||'';
+  const prior=panel.querySelector('#edition');
+  if(prior){prior.disabled=true;prior.setAttribute('aria-busy','true')}
+  else panel.textContent='正在读取简报…';
+  try{
+    const get=async path=>{
+      const res=await fetch('/data/daily/'+path+'.json',{cache:'no-store'});
+      if(!res.ok)throw Error('日报读取失败');
+      return res.json();
+    };
+    const index=await get('index');
+    const current=index.find(r=>r.day===target)||index[0];
+    if(!current||!/^\d{4}-\d\d-\d\d$/.test(current.day))throw Error();
+    const edition=await get(current.day);
+    if(edition.day!==current.day||edition.items.length!==current.count)throw Error();
+    const data={days:index.map(r=>r.day),editions:[edition]};
+    if(!data.editions.length)throw Error();
+    const issue=data.editions.find(e=>e.day===target)||data.editions[0];
+    if(selection&&issue.day!==selection)throw Error();
+    days=data.days||data.editions.map(e=>e.day);
+    if(selection||issue.day!==editions[0]?.day||!panel.querySelector('.dayHead')||panel.querySelector('.dailyError')){
+      editions=[issue];chooseEdition(0);
+    }
+    if(!data.offline&&(selection||target&&issue.day!==target)){
+      if(issue.day===days[0])address.searchParams.delete('day');
+      else address.searchParams.set('day',issue.day);
+      history.replaceState(history.state,'',address);
+    }
+    if(data.offline)panel.insertAdjacentHTML('afterbegin','<p class="dailyError">暂时无法同步最新一期，下方为存档。</p>');
+  }catch{
+    panel.querySelector('.dailyError')?.remove();
+    if(!prior)panel.innerHTML='';
+    panel.insertAdjacentHTML('afterbegin','<p class="dailyError">简报暂时无法加载。<button type="button">重新加载</button></p>');
+    panel.querySelector('.dailyError button').onclick=()=>loadDaily(selection);
+  }finally{
+    if(prior){prior.disabled=false;prior.removeAttribute('aria-busy')}
+    pending=false;
+  }
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!panel.hidden)loadDaily()});

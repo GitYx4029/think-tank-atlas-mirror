@@ -1,0 +1,46 @@
+{
+  "day": "2026-12-20",
+  "items": [
+    {
+      "key": "dec26-1384-1218",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-12-18",
+      "status": "实施解读",
+      "title": "欧委会提醒，已付碳价抵扣需在 CBAM 申报中主动办理",
+      "summary": "欧委会在问答中解释，境外实际支付的净碳价可减少应购买和清缴的证书数量，申报系统不会自动扣减。",
+      "impact": "进口商可在申报前指定责任人，核对生产商提供的付款证据和抵扣金额。",
+      "original": "CBAM: A conversation on the carbon price deduction",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-15_en",
+      "focus": true
+    },
+    {
+      "key": "dec26-1379-1216",
+      "category": "可持续金融",
+      "source": "欧盟可持续金融平台",
+      "published": "2026-12-16",
+      "status": "咨询建议",
+      "title": "欧盟可持续金融平台建议缩小分类法运营支出强制披露范围",
+      "summary": "平台建议把强制披露的运营支出指标聚焦研发支出，并允许企业自愿披露较宽口径。该建议供欧委会审查授权法案时参考。",
+      "impact": "企业可在现有运营支出中单独标记研发费用，待规则确定后再调整报表。",
+      "original": "Brief on the review of the Taxonomy Disclosures Delegated Act for non-financial and financial undertakings - European Commission",
+      "url": "https://finance.ec.europa.eu/publications/brief-review-taxonomy-disclosures-delegated-act-non-financial-and-financial-undertakings_en",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1376-1103",
+      "category": "评级与资本市场",
+      "source": "英国金融行为监管局",
+      "published": "2026-11-03",
+      "status": "最终规则",
+      "title": "英国公布 ESG 评级提供商授权时间表",
+      "summary": "申请入口计划于 2027 年 6 月 24 日开放。自 2028 年 6 月 29 日起，在英国开展相关业务的提供商原则上需获授权，适用豁免的除外。",
+      "impact": "采购评级服务时，可向供应商核实提供服务的实体、适用豁免及申请计划。",
+      "original": "PS26/22: ESG ratings: final regime",
+      "url": "https://www.fca.org.uk/publications/policy-statements/ps26-22-esg-ratings-final-regime",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "day": "2026-12-11",
+  "items": [
+    {
+      "key": "dec26-768-1207",
+      "category": "供应链与国际贸易",
+      "source": "韩国产业通商部",
+      "published": "2026-12-07",
+      "status": "监管交流",
+      "title": "韩国与欧委会面向企业说明供应链尽调指令",
+      "summary": "韩国产业通商部与欧委会司法总司于 12 月 7 日联合举办欧盟企业可持续发展尽职调查指令说明会。",
+      "impact": "对欧供货企业可将客户合同中的尽调要求与自身直接适用的法定义务分开管理。",
+      "original": "공급망 실사지침, EU에 직접 묻는다",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172507/view",
+      "kind": "backfill",
+      "focus": false
+    }
+  ]
+}

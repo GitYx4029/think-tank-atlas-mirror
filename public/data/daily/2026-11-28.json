@@ -1,0 +1,71 @@
+{
+  "day": "2026-11-28",
+  "items": [
+    {
+      "key": "cbam-platform-delegated-act",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-11-25",
+      "status": "授权法规通过",
+      "title": "欧委会细化 CBAM 证书交易平台和收费安排",
+      "summary": "授权法规列明碳边境调节机制（CBAM）证书销售、回购及统一平台管理的收费安排。按文件所列时间表，获授权申报人将从 2027 年 2 月起购买证书。",
+      "impact": "欧盟进口商可以把证书采购、平台费用和回购时点分开纳入现金流测算。",
+      "original": "C(2026) 8367 final · Commission Delegated Regulation of 25.11.2026 supplementing Regulation (EU) 2023/956 … sale and repurchase of CBAM certificates …",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf#page=1",
+      "focus": true
+    },
+    {
+      "key": "nl-wivo-council-review",
+      "category": "政策与监管",
+      "source": "荷兰政府",
+      "published": "2026-11-27",
+      "status": "草案送审",
+      "title": "荷兰将供应链尽调法案提交国务委员会征求意见",
+      "summary": "荷兰拟通过《国际负责任商业行为法》落实欧盟企业可持续发展尽职调查指令，要求适用的大型企业识别并处理供应链中的人权和环境风险。此次送审仍属立法程序。",
+      "impact": "向荷兰客户供货的企业可以提前梳理风险证明材料，具体义务仍需看最终文本。",
+      "original": "Wetsvoorstel over internationaal verantwoord ondernemen naar Raad van State",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/27/wetsvoorstel-over-internationaal-verantwoord-ondernemen-naar-raad-van-state",
+      "focus": true
+    },
+    {
+      "key": "eurobat-passport-data-webinar",
+      "category": "披露与标准",
+      "source": "EUROBAT",
+      "published": "2026-11-27",
+      "status": "行业指南解读",
+      "title": "电池护照的 71 个数据点如何填写？行业协会公开讲解材料",
+      "summary": "研讨会资料逐项解释电池护照数据的定义、格式和适用条件。这是行业实施建议，并未新增法定义务。",
+      "impact": "电池企业可用这份清单核对哪些字段来自生产系统，哪些需要上游供应商提供。",
+      "original": "Industry Guidance on Battery Passport Data Fields: Webinar Recording & Slides",
+      "url": "https://eurobat.org/resource/industry-guidance-on-battery-passport-data-fields-webinar-recording-slides/",
+      "extra": "https://eurobat.org/resource/industry-guidance-on-battery-passport-data-fields/",
+      "focus": true
+    },
+    {
+      "key": "volvo-a40-lower-thames",
+      "category": "企业与市场实践",
+      "source": "沃尔沃建筑设备",
+      "published": "2026-11-25",
+      "status": "工地应用",
+      "title": "英国下泰晤士河通道项目把电动运输车补能纳入轮班计划",
+      "summary": "项目已使用额定载重 39 吨、搭载 540 千瓦时电池的 A40 电动铰接式运输车。施工方利用工间休息和夜间充电，厂商称单次续航约六小时，具体取决于工况。",
+      "impact": "工程机械采购方评估车队效率时，可按实际班次核算补能时间和车辆出勤率。",
+      "original": "Lower Thames Crossing becomes world’s first project to deploy Volvo A40 Electric",
+      "url": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/lower-thames-crossing-becomes-worlds-first-project-to-deploy-volvo-a40-electric/",
+      "focus": false
+    },
+    {
+      "key": "data-centre-grid-queues-europe",
+      "category": "气候与能源",
+      "source": "S&P Global Energy",
+      "published": "2026-11-27",
+      "status": "行业调研",
+      "title": "欧美大型数据中心并网面临数年等待",
+      "summary": "在哥本哈根行业会议上，数据中心行业组织代表表示，欧美部分地区申请 300 至 500 兆瓦的电网接入，等待三至四年已较常见。这一估计来自与会者，并非全市场统计。",
+      "impact": "数据中心选址时，拿到可用电力的时间可能比土地交付时间更能决定投运日期。",
+      "original": "Europe's data center demand tests grid limit, drives new approaches: experts",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/112726-europes-data-center-demand-tests-grid-limit-drives-new-approaches-experts",
+      "focus": false
+    }
+  ]
+}

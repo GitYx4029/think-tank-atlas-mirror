@@ -1,0 +1,31 @@
+{
+  "day": "2026-11-29",
+  "items": [
+    {
+      "key": "bauma-china-electric-site",
+      "category": "企业与市场实践",
+      "source": "bauma CHINA",
+      "published": "2026-11-27",
+      "status": "展会观察",
+      "title": "上海工程机械展把电动设备、储能和充电放在同一工地场景展示",
+      "summary": "主办方的闭幕报告显示，电池与能源企业和整机厂同场展示配套方案，现场演示包括纯电挖掘机作业和无人矿山流程。",
+      "impact": "评估电动设备时，采购方可以要求供应商一并说明工地供电容量、充电排班与配套服务。",
+      "original": "bauma CHINA 2026: Industry Transformation Drives Largest Edition Ever",
+      "url": "https://bauma-china.com/en/trade-fair/press/press-releases/final-report-bauma-china-2026/",
+      "focus": true
+    },
+    {
+      "key": "vadodara-blue-resilience-preissuance",
+      "category": "可持续金融",
+      "source": "Climate Bonds Initiative",
+      "published": "2026-11-23",
+      "status": "发行前认证",
+      "title": "印度瓦多达拉市供水项目获蓝色韧性债券发行前认证",
+      "summary": "瓦多达拉市政公司拟通过债券支持 Nimeta 和 Rayka 等地的净水与供水设施建设，以提高饮用水供应可靠性。此次公告确认的是发行前认证。",
+      "impact": "为气候适应项目筹资的城市可以参考这一案例，用供水可靠性来说明项目的韧性效益。",
+      "original": "Vadodara Municipal Corporation to issue India's first Climate Bonds Certified Blue Resilience Bond",
+      "url": "https://www.climatebonds.net/news-events/press-room/press-releases/vadodara-municipal-corporation-issues-indias-first-climate-bonds-certified-blue-resilience-bond",
+      "focus": true
+    }
+  ]
+}

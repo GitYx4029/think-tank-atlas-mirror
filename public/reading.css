@@ -1,0 +1,125 @@
+/* Shared reading surfaces */
+.atlasHome main,.frontierHub main{max-width:1520px;margin:auto}
+.atlasHome header,.frontierHub header{height:auto;min-height:66px}
+.atlasHome header nav,.frontierHub header nav{align-items:center;flex-wrap:wrap;height:auto;gap:20px}
+.atlasHome header nav :is(button,a),.frontierHub header nav .navLink{font-size:.875rem}
+.atlasTop,.frontierHub .frontierHero{padding:1.4rem 0 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.atlasTop h1,.frontierHub .frontierHero h1{font:600 clamp(1.7rem,3vw,2.2rem)/1.3 Georgia,"Songti SC",serif;margin:0 0 6px}
+.atlasTop p,.frontierHub .frontierHero p{font-size:.875rem;color:#5a7266;margin:0;line-height:1.6}
+.atlasFind{width:min(43%,540px);display:grid;gap:5px;color:#476357;font-size:.875rem}
+.atlasFind>div{display:flex}
+.atlasFind input{width:100%;min-width:0;font-size:1rem;border:1px solid #bbcdc2;padding:11px 14px;border-radius:7px;background:white}
+.atlasFind div input{border-radius:7px 0 0 7px;border-right:0}
+.atlasFind button{background:#245644;color:white;padding:0 1rem;white-space:nowrap;border-radius:0 7px 7px 0}
+.atlasHome :focus-visible,.frontierHub a:focus-visible{outline:3px solid #619b86;outline-offset:2px}
+#readingDesk{margin:0 0 22px;padding:18px 21px;background:linear-gradient(105deg,#e7f3e9,#e4f3f5 60%,#edf0fa);border-radius:12px;border:1px solid #cfdfd9}
+.deskHead,.cardFoot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.deskHead h2,.briefGrid h2{font-size:1.25rem;line-height:1.45;margin:0}
+.deskHead a,.allRules,.official,.orgBridge>a,.cardFoot a,.hubCardMeta a,.bridgeLinks a{font-size:.875rem;font-weight:550;color:#265c4a;text-decoration:none}
+.deskHead a,.allRules{flex-shrink:0;border-bottom:1px solid #95b9ae}
+#deskNews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:14px 0;gap:24px}
+#deskNews article+article{border-left:1px solid #c6d9d5;padding-left:20px}
+#deskNews article>div,.newsMeta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;font-size:.8125rem;color:#4d6b60;line-height:1.6}
+#deskNews time,.newsMeta time{margin-left:auto;font-size:.875rem;white-space:nowrap}
+#deskNews article>a,.newsRow>a,.ruleRow>a,.dateRow>a,.hubContentCard h3 a,.hubPolicyCard h3 a{display:block;font-size:1.0625rem;line-height:1.55;margin-top:5px;font-weight:600;text-decoration:none;color:#1d4036}
+#deskNews>p{grid-column:1/-1;margin:0}
+.issueNav,.bridgeLinks{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:.875rem}
+.issueNav a,.bridgeLinks a{border-radius:20px;padding:7px 13px;border:1px solid #bfd3cb;text-decoration:none;font-weight:500;line-height:1.3}
+.issueNav a[aria-current=true]{outline:2px solid #366a57;outline-offset:1px;font-weight:650}
+.orgBridge{margin:12px 0 4px;display:flex;gap:7px 14px;flex-wrap:wrap;align-items:center}
+.orgBridge>div{width:100%;font-size:1rem;line-height:1.55}
+.orgBridge time{font-size:.8125rem;color:#618071}
+.orgBridge div a,.readerLink a,.policyLead a{color:#21584d;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#abcac0}
+.atlasHome .card{display:flex;flex-direction:column;justify-content:start}
+.atlasHome .card .actions{margin-top:auto;padding-top:14px}
+.atlasHome .card>button{text-align:left;padding:0}
+.atlasHome .card small,.atlasHome .card h4,.atlasHome .card .tag,.atlasHome .card .stance,.atlasHome .card .actions,.atlasHome .filters label,.atlasHome .filters h3,.atlasHome .head button,.atlasHome #regions button,.atlasHome #resultCount{font-size:.8125rem}
+.atlasHome .card .tag{font-size:.75rem}
+.atlasHome .card .actions :is(a,button),.atlasHome .head,.atlasHome .filters select{font-size:.875rem}
+.atlasHome .card .tags{max-height:none}
+.atlasHome .card .orgFocus{font-size:.9rem;line-height:1.65;color:#465f56;margin:10px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.atlasHome .results>.head{flex-wrap:wrap;gap:8px;height:auto}
+.atlasHome #readable,.jumpRules{padding:6px 10px;border:1px solid #b8d2c7;border-radius:20px;color:#245644}
+.atlasHome #readable[aria-pressed=true]{color:white;background:#245644}
+.jumpRules{display:none}
+.briefGrid>aside{scroll-margin-top:96px}
+.briefGrid:not(:has(aside)){grid-template-columns:minmax(0,1fr)}
+.atlasHome .filters select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='m2 2 5 5 5-5' fill='none' stroke='%23547561' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 9px center;padding-right:25px}
+
+.frontierHub .hubTabs{padding-bottom:14px;margin:0 0 17px}
+.frontierHub .hubTabs a,.frontierHub .hubTabs a:nth-child(2){min-width:0;font-size:.875rem;padding:10px 18px;gap:8px}
+.frontierHub .hubTabs a:nth-child(2){background:white}
+.frontierHub .hubTabs a span{font-size:.8125rem}
+.briefGrid{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:32px;align-items:start;margin:22px 0}
+.briefGrid>section:only-child{grid-column:1/-1}
+.briefGrid .intro,.newsRow p,.dateRow p,.ruleRow p{font-size:1rem;line-height:1.65;color:#4f665b;margin:6px 0 0}
+.briefGrid aside{background:linear-gradient(150deg,#eaf3f6,#eef2fa);border:1px solid #d2dfe8;border-radius:10px;padding:18px 20px}
+.newsRows{margin:12px 0}
+.newsRow,.dateRow,.ruleRow{border-top:1px solid #d6e1db;padding:14px 0}
+.newsRow p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.newsRow>a{font-size:1.125rem}
+.newsMeta b{font-size:.8125rem;border-radius:4px;padding:2px 7px;background:#dbeddf;color:#265642}
+.newsMeta .kind-policies{background:#dfeaf8;color:#345875}
+.newsMeta .kind-finance{background:#f0e3f2;color:#754e6a}
+.dateRow:first-of-type,.ruleRow:first-of-type{margin-top:12px}
+.dateRow,.ruleRow{border-color:#cddce2}
+.dateRow time,.dateRow p,.ruleRow p{font-size:.875rem;color:#415f75}
+.dateRow time{font-weight:650;font-variant-numeric:tabular-nums}
+.allRules{display:inline-block;margin:5px 0}
+#policies .deskHead{margin-bottom:12px}
+.frontierHub #policies .hubRecentPolicies{margin:10px 0;padding:11px 14px;background:#e5eef4;border-radius:6px}
+#updatesTitle{font-size:1rem;line-height:1.65;color:#2d5872}
+#policyList .hubPolicyCard h3 a,.hubContentCard h3 a{font-size:1.18rem}
+#policyList .hubPolicyCard>p{line-height:1.65;margin:9px 0}
+#policyList .hubPolicyStatus{font-size:.875rem;box-decoration-break:clone}
+.policyLead{font-size:1rem;line-height:1.55;padding:7px 0}
+.policyLead b{display:block;font-size:.875rem;color:#3e6278;margin-bottom:3px}
+.cardFoot{margin-top:12px;padding-top:10px;border-top:1px solid #d2dfe5}
+#reader{max-height:86dvh;width:min(740px,94vw);padding:24px 30px;overscroll-behavior:contain;background:#fff}
+#reader .close{position:sticky;top:0;border-radius:50%;width:36px;height:36px;background:#e7f1ec;margin-left:10px}
+#reader h2{font-size:1.5rem;line-height:1.5;margin:12px 0}
+#reader h3{font-size:1rem;margin:18px 0 5px}
+#reader p,.readerLink{font-size:1rem;line-height:1.8;margin:6px 0 12px}
+#reader .originalName,#reader .statusLine,#reader .readerLink{font-size:.875rem;color:#547162}
+.readerLink a{display:block;font-size:1rem}
+#reader .official{display:inline-block;background:#e6f1eb;padding:8px 12px;border-radius:5px;margin:4px 6px 4px 0}
+#reader .official:first-of-type{color:white;background:#295947}
+.bridgeLinks:not(:empty){margin:12px 0}
+.frontierHub a:hover,.atlasHome a:hover{color:#087056;text-decoration:underline;text-underline-offset:3px}
+.frontierHub .hubTabs a[aria-selected=true]:hover{color:white}
+body:has(dialog[open]){overflow:hidden}
+.hubContentCard:has(.hubEntryDetails[open])>.hubCardSummary{display:none}
+@media(max-width:960px){
+ #deskNews{gap:12px}#deskNews article+article{padding-left:12px}
+ .atlasHome header,.frontierHub header{gap:14px}
+ .briefGrid{gap:15px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+}
+@media(max-width:760px){
+ .atlasHome header,.frontierHub header{padding:10px 4%;flex-wrap:wrap;gap:8px;justify-content:space-between}
+ .atlasHome header nav,.frontierHub header nav{flex-wrap:wrap;gap:10px;margin:0;order:0;width:auto}
+ .atlasHome header nav :is(button,a),.frontierHub header nav .navLink{font-size:.8125rem;padding:2px 0}
+ .atlasTop,.frontierHub .frontierHero{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 0}
+ .atlasFind{width:100%}
+ #readingDesk{padding:14px;margin-bottom:14px}
+ #deskNews{grid-template-columns:1fr;padding:10px 0}
+ #deskNews article+article{border-left:none;padding:8px 0 0;border-top:1px solid #ccddd8}
+ #deskNews article>a{font-size:1rem;margin-top:2px}
+ .issueNav{gap:7px}.issueNav a{padding:6px 10px}.issueNav span{display:none}
+ .atlasHome #list .actions,.atlasHome #list .card .tags{display:none}
+ .atlasHome .card .orgBridge{margin-top:auto;padding-top:8px}
+ .atlasHome .card .orgBridge>div{display:block;font-size:.9rem}
+ .jumpRules{display:block;margin-top:12px}
+ .frontierHub .hubTabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .frontierHub .hubTabs a,.frontierHub .hubTabs a:nth-child(2){padding:8px 4px;font-size:.875rem}
+ .briefGrid{grid-template-columns:1fr;margin:16px 0}
+ .briefGrid>aside{grid-row:1;padding:12px 14px}
+ .briefGrid>aside:has(.ruleRow){grid-row:auto}
+ .dateRow{padding:8px 0}.dateRow time,.dateRow a{display:inline;font-size:.875rem;margin-right:6px}
+ .dateRow:nth-of-type(n+3){display:none}
+ .dateRow p{margin:0}
+ .deskHead h2,.briefGrid h2{font-size:1.125rem}
+ #reader{padding:16px 18px}
+ #reader h2{font-size:1.25rem}
+ .frontierHub .hubToolbar label,.frontierHub .hubToolbar>label:not(.hubSearch){min-width:0;max-width:100%}
+ .frontierHub .hubToolbar>label:not(.hubSearch){flex:1 1 120px}
+}

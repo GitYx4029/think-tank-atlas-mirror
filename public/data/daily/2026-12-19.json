@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-19",
+  "items": [
+    {
+      "key": "dec26-1338-1218",
+      "category": "可持续金融",
+      "source": "法国央行",
+      "published": "2026-12-18",
+      "status": "工作论文",
+      "title": "欧洲住房贷款证券研究发现，能效信息更透明与较低风险溢价相关",
+      "summary": "法国央行工作论文逐笔分析欧洲住宅抵押贷款支持证券的数据，发现能效诊断披露更充分的样本对应较低风险溢价。",
+      "impact": "银行可将房产能效数据覆盖率作为评估资产池信息质量的一项指标。",
+      "original": "Risque de transition et valorisation des titres adossés à des prêts immobiliers résidentiels",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/risque-de-transition-et-valorisation-des-titres-adosses-des-prets-immobiliers-residentiels",
+      "focus": true
+    },
+    {
+      "key": "dec26-1332-1216",
+      "category": "可持续金融",
+      "source": "气候债券倡议组织",
+      "published": "2026-12-16",
+      "status": "季度统计",
+      "title": "第三季度符合气候债券倡议组织口径的绿债发行额同比增长 30%",
+      "summary": "2026 年第三季度，符合该机构筛选口径的绿色债券发行额为 1,998 亿美元，占同期合格 GSS+ 债务发行额的 81%。",
+      "impact": "发行人比较市场份额时，应统一认证筛选范围、债务品种和统计期间。",
+      "original": "Sustainable Debt Global State of the Market Q3 2026",
+      "url": "https://www.climatebonds.net/data-insights/publications/sustainable-debt-global-state-market-q3-2026",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "dec26-1453-1217",
+      "category": "披露与标准",
+      "source": "标普全球",
+      "published": "2026-12-17",
+      "status": "采用进展",
+      "title": "标普全球统计已有 35 个司法辖区采用 ISSB 准则",
+      "summary": "截至 12 月 4 日，该统计覆盖自愿及强制采用的 35 个司法辖区，另有 13 个计划采用。",
+      "impact": "跨国企业仍需按子公司所在地核实适用范围、首个报告期及过渡安排。",
+      "original": "December 2026 – Where does the world stand on ISSB adoption?",
+      "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports/issb-q4-2026",
+      "focus": false
+    }
+  ]
+}
