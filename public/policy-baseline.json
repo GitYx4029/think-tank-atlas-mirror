@@ -75,12 +75,19 @@
     ],
     "instrument_type": "行业标准",
     "legal_status": "推荐性标准，自愿采用",
-    "status_as_of": "2026-12-24",
-    "scope": "上市公司、报告编制及数据服务机构",
-    "last_change": "规范可持续发展报告的结构化表达和电子化处理。",
-    "implementation_note": "准备 XBRL 标签映射时，另查交易所报送安排。",
+    "status_as_of": "2026-12-25",
+    "scope": "标准适用范围明确为信息咨询、证券投资机构及其他上市公司信息需求者获取、采集和使用可持续报告数据的过程；也为报告编制及电子文档生成提供描述规范。",
+    "last_change": "证监会公告〔2026〕13号发布金融行业推荐性标准JR/T 0356—2026，自公布起施行。包括GH公告编码、XBRL分类标准及基本信息/环境/社会/治理四类元素清单、电子化流程。",
+    "implementation_note": "推荐性技术标准不等于新增强制披露点或全体上市公司必须提交XBRL；独立核对交易所申报安排。可用附录A元素编码建立指标映射、数据类型、单位与口径溯源。",
     "milestones": [],
-    "references": []
+    "references": [
+      {
+        "label": "正式标准PDF（含附录A元素清单）",
+        "url": "https://www.csrc.gov.cn/csrc/c101954/c7667691/7667691/files/%E9%99%84%E4%BB%B61%EF%BC%9A%E3%80%8A%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E6%8A%A5%E5%91%8A%E7%94%B5%E5%AD%90%E5%8C%96%E8%A7%84%E8%8C%83%E3%80%8B.pdf"
+      }
+    ],
+    "published_at": "2026-10-26",
+    "effective_from": "2026-10-26"
   },
   {
     "id": "cn-aud",
@@ -605,15 +612,19 @@
     ],
     "instrument_type": "报告标准",
     "legal_status": "自愿采用",
-    "status_as_of": "2026-12-24",
+    "status_as_of": "2026-12-25",
     "scope": "受价值链信息请求上限保护、需回应客户问询的企业",
     "last_change": "以相对精简的框架提供价值链相关可持续信息。",
-    "implementation_note": "与客户确认信息用途和适用范围，避免直接套用大型企业的完整报告模板。",
+    "implementation_note": "与客户确认用途和适用范围。EFRAG于2026年11月4日发布对应VS的数字模板、XBRL分类标准和转换工具，可导入上期对比、使用结构化Excel转换为iXBRL；属于自愿实施支持，不是新增强制标记义务。",
     "milestones": [],
     "references": [
       {
         "label": "欧委会说明",
         "url": "https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-2026-07-03_en"
+      },
+      {
+        "label": "EFRAG VS数字模板与XBRL转换工具（2026-11-04）",
+        "url": "https://www.efrag.org/en/news-and-calendar/news/efrag-releases-the-voluntary-standard-digital-template-and-xbrl-converter"
       }
     ]
   },
@@ -1794,6 +1805,127 @@
       {
         "label": "新交所主板规则",
         "url": "https://rulebook.sgx.com/rulebook/mainboard-rules"
+      }
+    ]
+  },
+  {
+    "id": "eu-csrd-digital-29d",
+    "name": "CSRD/ESEF 可持续发展报告电子化与数字标记（会计指令第29d条）",
+    "issuer": "欧盟",
+    "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02013L0034-20260318",
+    "regions": [
+      "欧盟"
+    ],
+    "themes": [
+      "披露与鉴证"
+    ],
+    "instrument_type": "欧盟指令",
+    "legal_status": "法律框架已确立；可持续报告标记尚未适用",
+    "status_as_of": "2026-12-25",
+    "scope": "受欧盟会计指令第19a或29a条可持续报告义务约束的企业及母公司；另行核对成员国转置和豁免",
+    "last_change": "第29d条确立管理报告电子格式与可持续信息数字标记框架，覆盖ESRS及欧盟分类法第8条披露。欧委会2024年解释第36–38问明确，在可持续数字分类标准获采用前，无须因第29d条新增标记或XHTML格式。",
+    "implementation_note": "区分已实施的上市发行人财务年报ESEF义务与待实施的可持续信息标记；先建立报告数据点、范围、期间、单位及证据映射，不预设强制报送年度。",
+    "milestones": [],
+    "references": [
+      {
+        "label": "欧委会解释第36–38问",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=OJ:C_202406792"
+      },
+      {
+        "label": "EFRAG数字报告工作页",
+        "url": "https://www.efrag.org/en/sustainability-reporting/esrs-workstreams/digital-reporting-with-xbrl"
+      }
+    ]
+  },
+  {
+    "id": "eu-esma-esef-sustainability-rts",
+    "name": "ESMA 可持续报告 ESEF / iXBRL 标记技术标准（RTS）",
+    "issuer": "欧洲证券及市场管理局（ESMA）",
+    "official_url": "https://www.esma.europa.eu/press-news/consultations/consultation-esef-rts-sustainability-reporting-and-amendments-eeap-rts",
+    "regions": [
+      "欧盟"
+    ],
+    "themes": [
+      "披露与鉴证"
+    ],
+    "instrument_type": "监管技术标准征求意见稿",
+    "legal_status": "征求意见已结束；尚未适用",
+    "status_as_of": "2026-12-25",
+    "published_at": "2024-12-13",
+    "scope": "受CSRD可持续报告义务约束的企业、适用ESEF的发行人及报告软件提供方",
+    "last_change": "2024年征询曾提出ESRS分阶段标记及分类法第8条完整标记方案；ESMA 2026年5月报告表示可持续数字要求开发暂缓，并评估修订ESRS影响。截至核验日未查到欧委会采纳相关最终标记规则。",
+    "implementation_note": "曾提出的分阶段方案不是已生效的时间表；待ESMA最终技术标准及欧委会修改ESEF授权条例后核对实施日期。财务XBRL分类标准更新不等于ESG标记生效。",
+    "milestones": [],
+    "references": [
+      {
+        "label": "ESMA 2025执法报告（2026年发布，见PDF第38页）",
+        "url": "https://www.esma.europa.eu/sites/default/files/2026-05/ESMA32-2064178921-9413_Report_on_2025_Corporate_reporting_enforcement_and_regulatory_activities.pdf#page=38"
+      },
+      {
+        "label": "ESMA电子申报主页",
+        "url": "https://www.esma.europa.eu/issuer-disclosure/electronic-reporting"
+      }
+    ]
+  },
+  {
+    "id": "eu-efrag-esrs-xbrl-2026",
+    "name": "EFRAG 修订 ESRS XBRL 数字分类标准（2026年草案）",
+    "issuer": "欧洲财务报告咨询组（EFRAG）",
+    "official_url": "https://www.efrag.org/en/news-and-calendar/news/efrag-releases-draft-esrs-xbrl-taxonomy-for-the-revised-esrs-and-launches-public-consultation",
+    "regions": [
+      "欧盟"
+    ],
+    "themes": [
+      "披露与鉴证"
+    ],
+    "instrument_type": "技术分类标准草案",
+    "legal_status": "征求意见已结束；尚未适用",
+    "status_as_of": "2026-12-25",
+    "published_at": "2026-09-17",
+    "scope": "ESRS报告编制者、数据服务和软件开发人员",
+    "last_change": "草案依据2026年修订ESRS和相应数据点清单更新2024版技术分类；11月11日意见征询结束，EFRAG计划年底向ESMA及欧委会提交最终技术建议，核验时尚未找到最终交付公告。",
+    "implementation_note": "用于预研概念标签、数据类型和维度；不是具有法律效力的标记分类标准，也不能据此确定2026或2027财年强制数字报送。",
+    "milestones": [],
+    "references": [
+      {
+        "label": "EFRAG分类标准项目及草案资料下载",
+        "url": "https://www.efrag.org/en/projects/esrs-xbrl-taxonomy/exposure-draft-consultation"
+      },
+      {
+        "label": "XBRL数字报告总览（含分类法第8条）",
+        "url": "https://www.efrag.org/en/sustainability-reporting/esrs-workstreams/digital-reporting-with-xbrl"
+      }
+    ]
+  },
+  {
+    "id": "eu-esap-reporting-33a",
+    "name": "欧盟单一访问点 ESAP：可持续报告公开数据交送（第33a条）",
+    "issuer": "欧盟",
+    "official_url": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+    "regions": [
+      "欧盟"
+    ],
+    "themes": [
+      "披露与鉴证",
+      "可持续金融"
+    ],
+    "instrument_type": "欧盟指令",
+    "legal_status": "已生效；待适用",
+    "status_as_of": "2026-12-25",
+    "published_at": "2023-12-20",
+    "applies_from": "2028-01-10",
+    "scope": "会计指令第19a、29a及40a条涵盖的相关报告主体；核对成员国落实和具体主体适用",
+    "last_change": "从2028年1月10日起，相关报告公开时同步向指定收集机构提交供ESAP集中访问，原则上可提取数据格式；法律要求时采用机器可读格式，并附规定的元数据。",
+    "implementation_note": "ESAP是公开信息汇聚和交送渠道，不是新的ESG指标体系，也不是2028年全体企业必须实施ESRS XBRL的结论。需关注收集机构及元数据实施措施。",
+    "milestones": [],
+    "references": [
+      {
+        "label": "会计指令最新合订本第33a条",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02013L0034-20260318#page=66"
+      },
+      {
+        "label": "ESAP设立条例（EU）2023/2859",
+        "url": "https://eur-lex.europa.eu/eli/reg/2023/2859/oj"
       }
     ]
   }
