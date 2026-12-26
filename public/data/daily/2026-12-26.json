@@ -1,0 +1,85 @@
+{
+  "day": "2026-12-26",
+  "items": [
+    {
+      "key": "gz-hydrogen-trailer-awards-2026",
+      "category": "气候与能源",
+      "source": "广州市人民政府办公厅",
+      "published": "2026-12-25",
+      "status": "政策已印发施行",
+      "title": "广州对新购氢气长管拖车分档奖励，每台最高70万元",
+      "summary": "广州公布氢能应用支持措施，适用于在当地投资实施的氢能产业相关项目，自印发之日起施行，有效期5年。运输企业新购氢气长管拖车，压力等级达到30兆帕且低于50兆帕的，每台奖励50万元，达到50兆帕及以上的每台奖励70万元。广州还提出，到2030年力争将包括燃料电池汽车在内的新能源重卡渗透率提高到40%。",
+      "impact": "运输企业可结合单次运氢量和采购价差，测算两档车型获得奖励后的运输成本。",
+      "original": "广州市人民政府办公厅关于印发支持氢能场景建设若干措施的通知",
+      "url": "https://www.gz.gov.cn/gzzcwjk/gzdata/content/post_11172420.html",
+      "focus": true
+    },
+    {
+      "key": "jp-waste-export-inspection-dec-2026",
+      "category": "供应链与国际贸易",
+      "source": "日本环境省",
+      "published": "2026-12-25",
+      "status": "公布专项检查结果，涉嫌违规待核查",
+      "title": "日本重点检查废金属出口，发现22起涉嫌违规申报案例",
+      "summary": "日本环境部门与海关于11月9日至27日开展专项检查，重点检查以废金属名义申报的货物。22起涉嫌未履行必要出口手续的案例中，18起涉及《巴塞尔法》，4起涉及《废弃物处理法》，其中有货物申报为废铝却混有废电路板等电子废弃物。地方环境部门将听取企业说明后采取必要的行政指导等措施。",
+      "impact": "从日本采购再生金属的企业可要求供方装运前分拣电子废弃物，并留存验货记录。",
+      "original": "廃棄物等の不法輸出入貨物監視強化期間の結果について",
+      "url": "https://www.env.go.jp/press/press_06029.html",
+      "focus": true
+    },
+    {
+      "key": "jp-ld-tech-fy2026-applications",
+      "category": "企业与市场实践",
+      "source": "日本环境省",
+      "published": "2026-12-25",
+      "status": "公布技术清单并启动认证申请",
+      "title": "日本启动低碳设备认证申请，2027年1月29日截止",
+      "summary": "日本环境省公布2026年度LD-Tech技术清单和性能标准，申请截至2027年1月29日17时（日本时间）。申请主体为制造或销售相关设备的日本法人，产品须在日本制造或销售，且已上市或计划于2027年3月31日前上市。列入领跑者制度的相关设备及型号无需制造商等另行申请。",
+      "impact": "设备供应商可先核对型号是否免申，再由日本法人准备性能证明。",
+      "original": "「2026年度環境省LD-Techリスト・水準表」の公表及び同水準表に基づく製品情報の募集について",
+      "url": "https://www.env.go.jp/press/press_05992.html",
+      "focus": false
+    },
+    {
+      "key": "jp-ccs-storage-implementation-guidelines-2026",
+      "category": "政策与监管",
+      "source": "日本经济产业省、环境省",
+      "published": "2026-12-25",
+      "status": "发布实施指南",
+      "title": "日本发布二氧化碳封存指南，细化许可和资金保障程序",
+      "summary": "日本《二氧化碳封存业务法》已于2026年5月全面施行。两部门此次发布的指南解释了业务许可、实施计划审批、业务终止和资金保障程序，也列明与农渔业等行业协调及向当地居民提供信息的事项。",
+      "impact": "封存项目开发商可在编制预算时核对退出阶段的资金安排，并提前规划社区沟通。",
+      "original": "「二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン」の公表について",
+      "url": "https://www.env.go.jp/press/press_05995.html",
+      "focus": false
+    },
+    {
+      "key": "cn-mee-medical-sludge-transition-clarification",
+      "category": "政策与监管",
+      "source": "生态环境部办公厅",
+      "published": "2026-12-25",
+      "status": "公开复函，明确过渡期安排",
+      "title": "生态环境部明确医疗机构可提前执行含污泥管理在内的整套新规",
+      "summary": "生态环境部12月25日公开复函，明确具备条件的医疗机构在过渡期可提前执行《医疗机构水污染物排放标准》修改单的全部内容，包括污泥管理要求。新建、扩建及改建医疗机构已于2026年9月1日起执行，现有医疗机构自2028年9月1日起执行。",
+      "impact": "拟提前执行的医院应同时核查污水处理设施和污泥管理流程能否满足全部要求。",
+      "original": "关于医疗机构污泥管理有关问题的复函",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261225_1192163.html",
+      "focus": false
+    },
+    {
+      "key": "eba-esg-risks-snci-watch-20270111",
+      "category": "可持续金融",
+      "source": "欧洲银行管理局（EBA）",
+      "published": "2025-01-08",
+      "status": "分阶段适用",
+      "title": "欧盟小型非复杂机构最迟于2027年1月11日适用ESG风险指南",
+      "summary": "EBA指南涵盖ESG风险的识别、计量、管理和监测。其他适用机构已自2026年1月11日起执行，小型且非复杂的机构最迟自2027年1月11日起适用。",
+      "impact": "相关银行应确认当地主管机关的适用日期，检查授信流程能否识别和跟踪客户的ESG风险。",
+      "original": "Final Report – Guidelines on the management of environmental, social and governance (ESG) risks",
+      "url": "https://eba.europa.eu/sites/default/files/2025-01/fb22982a-d69d-42cc-9d62-1023497ad58a/Final%20Guidelines%20on%20the%20management%20of%20ESG%20risks.pdf#page=3",
+      "kind": "watch",
+      "due": "2027-01-11",
+      "focus": false
+    }
+  ]
+}
