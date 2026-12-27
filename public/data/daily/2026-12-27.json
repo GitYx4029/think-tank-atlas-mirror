@@ -1,0 +1,87 @@
+{
+  "day": "2026-12-27",
+  "items": [
+    {
+      "key": "ca-fpr-2027-2029-notice-intent",
+      "category": "披露与标准",
+      "source": "加拿大环境与气候变化部",
+      "published": "2026-12-26",
+      "status": "征求意见",
+      "title": "加拿大拟为多类塑料申报设年超10吨门槛，征询至2月9日",
+      "summary": "加拿大就2027至2029年联邦塑料登记申报方案征求意见，截止日为2027年2月9日。按草案，列明的初级形态塑料制造商和首次进口商、特定塑料制品生产者及回收服务商等，分别按相关类别判断年数量是否超过10吨。2027年数据拟最迟于2028年9月29日提交，计算和计量依据须自规定提交日起保存3年。",
+      "impact": "对加供货企业可按产品和包装类别整理塑料重量，供当地申报方核对门槛。",
+      "original": "Notice of intent to issue a notice with respect to reporting of plastics in primary forms and certain plastic products for the Federal Plastics Registry for 2027, 2028 and 2029",
+      "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-26/html/sup1-eng.html",
+      "extra": "https://www.canada.ca/en/environment-climate-change/corporate/transparency/consultations/federal-plastics-registry-notice-2027-2028-2029.html",
+      "focus": true
+    },
+    {
+      "key": "miit-2027-battery-digital-id-work-agenda",
+      "category": "政策与监管",
+      "source": "工业和信息化部",
+      "published": "2026-12-26",
+      "status": "年度工作部署",
+      "title": "工信部将动力电池数字身份证管理列入2027年重点工作",
+      "summary": "全国工业和信息化工作会议提出，2027年实施新能源汽车动力电池数字身份证管理，构建工信领域碳排放双控工作体系，建设一批零碳工厂和零碳算力设施。会议通报未列明电池信息报送字段或具体实施日期。",
+      "impact": "电池厂、整车厂与回收企业可先核对电池编码能否贯通生产、装车和回收记录。",
+      "original": "全国工业和信息化工作会议在京召开",
+      "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+      "focus": true
+    },
+    {
+      "key": "ca-saskatchewan-coal-equivalency-2027-consultation",
+      "category": "气候与能源",
+      "source": "加拿大环境部",
+      "published": "2026-12-26",
+      "status": "协议草案公开征询",
+      "title": "加拿大就萨斯喀彻温省燃煤发电排放监管等效协议征求意见",
+      "summary": "加拿大公布联邦与萨斯喀彻温省的监管等效协议草案，公众可在公告发布后60天内提出意见或异议。按草案，双方签署后还须登记一项宣布联邦燃煤发电排放规定在该省不适用的命令，协议才会生效，预定于2029年12月31日终止。",
+      "impact": "当地发电企业应跟踪命令登记情况，再确定机组适用的排放要求。",
+      "original": "Notice with respect to the availability of an equivalency agreement",
+      "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-26/html/notice-avis-eng.html",
+      "extra": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/agreements/equivalency/canada-saskatchewan-greenhouse-gas-electricity-producers-2027.html",
+      "focus": false
+    },
+    {
+      "key": "jp-industrial-waste-fy2025-survey",
+      "category": "自然与社会",
+      "source": "日本环境省",
+      "published": "2026-12-25",
+      "status": "公布年度调查结果",
+      "title": "日本新发现的工业废弃物不当处理量升至23.7万吨",
+      "summary": "日本环境省调查显示，2025财年新发现的工业废弃物不当处理案件由上财年的113起增至123起，涉及废弃物由6万吨增至23.7万吨。另行统计的非法倾倒案件由106起降至82起，涉及数量由1.4万吨升至2万吨。",
+      "impact": "在日制造企业筛查废物承包商时，可同时核对违规涉及吨数和最终处置凭证。",
+      "original": "産業廃棄物の不法投棄等の状況（令和７年度）について",
+      "url": "https://www.env.go.jp/press/110443_00005.html",
+      "focus": false
+    },
+    {
+      "key": "shenzhen-deep-near-zero-carbon-pilots-batch2-confirmed",
+      "category": "气候与能源",
+      "source": "深圳市生态环境局",
+      "published": "2026-12-25",
+      "status": "试点名单确定",
+      "title": "深圳确定第二批深化近零碳排放区试点，共21个项目",
+      "summary": "深圳市生态环境局公布经申报、审查、评审和公示后确定的21个试点项目，包括垦拓园区。入选单位须组织开展试点建设，市生态环境局将会同有关部门跟踪评价。",
+      "impact": "入选单位对外披露时应区分试点资格与实际减排成效，保留基准期用能记录。",
+      "original": "深圳市生态环境局关于确定深圳市深化近零碳排放区第二批试点项目名单的通知",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13129344.html",
+      "focus": false
+    },
+    {
+      "key": "gri-102-103-publication-date-watch-20270101",
+      "category": "披露与标准",
+      "source": "全球报告倡议组织（GRI）",
+      "published": "2025-06-26",
+      "status": "准则即将生效",
+      "title": "GRI气候和能源新准则适用于2027年1月1日起发布的报告",
+      "summary": "GRI 102《气候变化》和GRI 103《能源》按报告或其他材料的发布日期确定生效范围。按照GRI准则编报的组织，如将气候变化或能源确定为重要议题，须采用对应的新准则。",
+      "impact": "计划在2027年发布2026年度报告的企业，应按新版要求核对转型影响和能源消耗数据。",
+      "original": "New Climate Standards can unlock actionable and streamlined reporting on impacts",
+      "url": "https://www.globalreporting.org/news/news-center/new-climate-standards-can-unlock-actionable-and-streamlined-reporting-on-impacts/",
+      "kind": "watch",
+      "due": "2027-01-01",
+      "focus": false
+    }
+  ]
+}
