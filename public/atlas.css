@@ -43,7 +43,11 @@ footer.legalBar .footerActions :is(a,button):hover{text-decoration:underline}
  #siteHeader #ideaLight{padding:0 9px;font-size:.875rem;gap:3px}
  footer.legalBar{justify-content:center;text-align:center}
 }
-@media(max-width:420px){#siteHeader #ideaLight span{display:none}#siteHeader #ideaLight{width:38px;padding:0}}
+#siteHeader #ideaLight{min-height:42px;font-weight:620;color:#725011;background:#fff5d8;border-color:#e7cd8d}
+#siteHeader #ideaLight svg,#siteHeader #lightSlot{flex:none}
+@media(max-width:420px){#siteHeader{gap:7px;padding-inline:3.5%}#siteHeader #ideaLight{padding:0 9px;gap:4px}#siteHeader .menuToggle{font-size:.875rem}}
+@media(max-width:360px){#siteHeader .atlasBrand span{display:none}#siteHeader .atlasBrand{font-size:1rem;gap:3px}}
+@media(max-width:320px){#siteHeader .atlasBrand svg{width:24px}#siteHeader #ideaLight{padding-inline:6px}}
 @media(max-width:350px){#siteHeader .atlasBrand span{display:none}}
 /* Public front door */
 body.landing{margin:0;display:flex;min-height:100vh;min-height:100svh;flex-direction:column;background:#f8fcfa;color:#103e34}

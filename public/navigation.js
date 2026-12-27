@@ -1,7 +1,7 @@
 const header=document.querySelector('#siteHeader');
 const front=!!document.querySelector('#daily');
 const directory=document.body.classList.contains('atlasHome');
-const sections=[['brief','前沿速览'],['research','智库研究'],['finance','可持续金融'],['policies','政策追踪'],['daily','每日推送']];
+const sections=[['daily','每日推送'],['brief','前沿速览'],['research','智库研究'],['finance','可持续金融'],['policies','政策追踪']];
 const paper='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 21h14a2 2 0 0 0 2-2V4H7v15a2 2 0 0 1-4 0V9h4M11 8h6M11 12h6M11 16h3"/></svg>';
 const links=sections.map(([id,label])=>{
   const attrs=front?'role="tab" aria-selected="false" tabindex="-1" aria-controls="'+id+'" id="'+id+'Tab"':'';

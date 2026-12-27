@@ -9,7 +9,7 @@ const types=['研究与数据','方法与工具','市场实践'];
 const regions=['中国内地','中国香港','欧盟','英国','美国','欧洲','其他地区','跨区域','未标注'];
 const themes=['气候与能源','可持续发展','可持续金融','AI＋可持续','披露与鉴证','供应链与产品','自然与生物多样性'];
 const themeTone={'全部':'all','气候与能源':'climate','可持续发展':'sustainability','可持续金融':'finance','AI＋可持续':'ai','披露与鉴证':'disclosure','供应链与产品':'supply','自然与生物多样性':'nature'};
-const tabs=['brief','research','finance','policies','daily'];
+const tabs=['daily','brief','research','finance','policies'];
 const emptyFeed=()=>({q:'',type:'全部',theme:'全部',region:'全部',period:'all',source:'全部',shown:6});
 const feeds={research:emptyFeed(),finance:emptyFeed()};
 let policy={q:'',theme:'全部',region:'全部',status:'全部'},financeSourceType='全部';
