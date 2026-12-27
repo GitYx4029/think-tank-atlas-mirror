@@ -17,18 +17,28 @@ export function shareData(issue,href){
     '你工作中更需要政策到期提醒，还是按行业整理的行动清单？','经纬 Atlas · 仅供研究参考','#ESG #可持续发展'].join('\n\n');
   return {picks,note,link:link.href};
 }
+// Keep dates, numbers and short English terms together. Attach punctuation
+// to its neighbour before measuring so a closing mark cannot start a line.
+export function wrapText(text,width,measure){
+  const parts=String(text).match(/[（《“「【(]*(?:[0-9]+(?:[./:-][0-9]+)*(?:年|月|日|吨|万|亿|%|％)?|[a-zA-Z]+(?:-[a-zA-Z]+)*|.)[。！：；，、？）】」”》…,.!?%)：]*/gu)||[];
+  const lines=[];
+  let line='';
+  for(const part of parts){
+    for(const word of measure(part)>width?[...part]:[part]){
+      if(line&&measure(line+word)>width){lines.push(line);line=''}
+      line+=word;
+    }
+  }
+  if(line)lines.push(line);
+  return lines;
+}
 function poster(day,picks,n){
   const c=document.createElement('canvas'); c.width=1080;c.height=1440;
   const ctx=c.getContext('2d');
   const box=(x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(x,y,w,h)};
   function flow(text,y,size,color,weight=500,width=934,x=73,paint=true){
     ctx.font=weight+' '+size+'px '+font;ctx.fillStyle=color;ctx.textBaseline='top';
-    const lines=[];let line='';
-    for(const char of String(text)){
-      if(line&&ctx.measureText(line+char).width>width){lines.push(line);line=''}
-      line+=char;
-    }
-    if(line)lines.push(line);
+    const lines=wrapText(text,width,t=>ctx.measureText(t).width);
     for(const l of lines){if(paint)ctx.fillText(l,x,y);y+=Math.ceil(size*1.44)}
     return y;
   }
