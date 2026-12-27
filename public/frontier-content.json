@@ -2,18 +2,66 @@
   "schema_version": 1,
   "public_limit": 12,
   "totals": {
-    "records": 59,
-    "policies": 105,
+    "records": 61,
+    "policies": 107,
     "sources": 38,
     "by_type": {
-      "政策与监管": 10,
+      "政策与监管": 12,
       "研究与数据": 43,
       "方法与工具": 3,
       "市场实践": 3
     }
   },
-  "last_content_date": "2026-12-11",
+  "last_content_date": "2026-12-18",
   "items": [
+    {
+      "id": "cn-ccer-mine-ev-2026-event",
+      "source_id": "mee",
+      "institute": "生态环境部办公厅、交通运输部办公厅",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "温室气体自愿减排项目方法学：矿山运输用车电动化",
+      "original_title": "关于发布《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》的通知",
+      "summary": "生态环境部、交通运输部发布矿山运输用车电动化自愿减排方法学，覆盖符合条件的矿山内部非公路及外部固定线路公路运输纯电动车辆。项目须满足车辆定位、充换电电量单独计量、项目权属和数据联网等条件，减排量按方法学核算与核查。",
+      "why_it_matters": "为矿山运营方及装备、运输企业评估电动化项目参与自愿减排市场提供依据；应先核对车辆、运营边界和监测条件。",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190159.html",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "中国内地"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "cn-ccer-mine-ev-2026"
+      ]
+    },
+    {
+      "id": "cn-ccer-geothermal-2026-event",
+      "source_id": "mee",
+      "institute": "生态环境部办公厅、国家能源局综合司",
+      "published_at": "2026-12-16",
+      "event_date": "2026-12-16",
+      "change_type": "新增内容",
+      "content_type": "政策与监管",
+      "title": "温室气体自愿减排项目方法学：中深层地热能水热型供暖技术应用工程",
+      "original_title": "关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知",
+      "summary": "生态环境部、国家能源局发布中深层地热能水热型供暖工程自愿减排方法学。项目须满足供暖计价、取水许可、取水及回灌计量、项目权属与数据联网等要求；以其他能源向地热井补热的情形不适用。",
+      "why_it_matters": "为地热供暖项目评估参与自愿减排市场提供核算依据，项目开发前需核实资源、水许可和独立监测条件。",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html",
+      "themes": [
+        "气候与能源"
+      ],
+      "regions": [
+        "中国内地"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [
+        "cn-ccer-geothermal-2026"
+      ]
+    },
     {
       "id": "policy-mof-15plan-20261211",
       "source_id": "mof",
@@ -1125,6 +1173,104 @@
     }
   ],
   "policies": [
+    {
+      "id": "cn-ccer-geothermal-2026",
+      "name": "温室气体自愿减排项目方法学：中深层地热能水热型供暖技术应用工程",
+      "issuer": "生态环境部办公厅、国家能源局综合司",
+      "source_id": "mee",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "legal_status": "已发布，自印发之日起施行",
+      "status_as_of": "2026-12-23",
+      "published_at": "2026-12-16",
+      "effective_from": "2026-11-27",
+      "scope": "符合条件的中深层地热能水热型供暖技术应用工程",
+      "obligation_channels": [
+        "自愿参与项目的方法学及监测要求"
+      ],
+      "last_change": "生态环境部、国家能源局发布中深层地热能水热型供暖工程自愿减排方法学。项目须满足供暖计价、取水许可、取水及回灌计量、项目权属与数据联网等要求；以其他能源向地热井补热的情形不适用。",
+      "instrument_type": "部门方法学通知",
+      "implementation_note": "官网列示日期2026-12-16；通知落款2026-11-27，自印发之日起施行。参加项目应同时满足方法学全部适用条件。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "cn-ccer-geothermal-2026-event",
+          "source_id": "mee",
+          "institute": "生态环境部办公厅、国家能源局综合司",
+          "published_at": "2026-12-16",
+          "event_date": "2026-12-16",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "温室气体自愿减排项目方法学：中深层地热能水热型供暖技术应用工程",
+          "themes": [
+            "气候与能源"
+          ],
+          "regions": [
+            "中国内地"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "cn-ccer-geothermal-2026"
+          ]
+        }
+      ],
+      "related_research": []
+    },
+    {
+      "id": "cn-ccer-mine-ev-2026",
+      "name": "温室气体自愿减排项目方法学：矿山运输用车电动化",
+      "issuer": "生态环境部办公厅、交通运输部办公厅",
+      "source_id": "mee",
+      "official_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190159.html",
+      "regions": [
+        "中国内地"
+      ],
+      "themes": [
+        "气候与能源"
+      ],
+      "legal_status": "已发布，自印发之日起施行",
+      "status_as_of": "2026-12-23",
+      "published_at": "2026-12-18",
+      "effective_from": "2026-12-11",
+      "scope": "符合条件的矿山内部非公路运输及外部固定线路公路货运车辆电动化项目",
+      "obligation_channels": [
+        "自愿参与项目的方法学及监测要求"
+      ],
+      "last_change": "生态环境部、交通运输部发布矿山运输用车电动化自愿减排方法学，覆盖符合条件的矿山内部非公路及外部固定线路公路运输纯电动车辆。项目须满足车辆定位、充换电电量单独计量、项目权属和数据联网等条件，减排量按方法学核算与核查。",
+      "instrument_type": "部门方法学通知",
+      "implementation_note": "官网列示日期2026-12-18；通知落款2026-12-11，自印发之日起施行。参加项目应同时满足方法学全部适用条件。",
+      "milestones": [],
+      "references": [],
+      "events": [
+        {
+          "id": "cn-ccer-mine-ev-2026-event",
+          "source_id": "mee",
+          "institute": "生态环境部办公厅、交通运输部办公厅",
+          "published_at": "2026-12-18",
+          "event_date": "2026-12-18",
+          "change_type": "新增内容",
+          "content_type": "政策与监管",
+          "title": "温室气体自愿减排项目方法学：矿山运输用车电动化",
+          "themes": [
+            "气候与能源"
+          ],
+          "regions": [
+            "中国内地"
+          ],
+          "industry_tags": [],
+          "related_policy_ids": [
+            "cn-ccer-mine-ev-2026"
+          ]
+        }
+      ],
+      "related_research": []
+    },
     {
       "id": "eu-waste-shipments-2024-1157",
       "name": "欧盟废物运输条例：塑料废物出口",
