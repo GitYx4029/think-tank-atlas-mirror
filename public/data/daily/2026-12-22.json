@@ -43,6 +43,34 @@
       "kind": "watch",
       "due": "2026-12-30",
       "focus": false
+    },
+    {
+      "key": "dg-fisma-esrs-fy2026-e1-11-transition-assets-qa",
+      "category": "披露与标准",
+      "source": "欧委会金融稳定、金融服务与资本市场联盟总司",
+      "published": "2026-12-22",
+      "status": "主管司局问答",
+      "title": "欧委会主管司局澄清：2026财年提前采用修订ESRS，可考虑省略两项重大转型风险资产披露",
+      "summary": "欧委会主管司局在问答中表示，已受可持续披露要求约束且选择在2026财年提前采用修订ESRS的企业，应可省略E1-11第40(a)–(b)项重大转型风险资产信息。该问答仅针对这一财年和这两项披露，属于解释性指引。",
+      "impact": "先确认主体和准则版本，再决定是否测算搁浅资产，仍需单独核对物理风险资产披露。",
+      "original": "Q&A on the disclosure of assets at material transition risk for financial year 2026 under the revised European Sustainability Reporting Standards (ESRS)",
+      "url": "https://finance.ec.europa.eu/document/download/1c0fc4f2-6c42-486b-aa45-3df2098f9929_en?filename=261222-esrs-guidance-questions-answers_en.pdf#page=3",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "cn-samr-pcf-labelling-certification-second-batch",
+      "category": "供应链与国际贸易",
+      "source": "市场监管总局",
+      "published": "2026-12-22",
+      "status": "试点核发证书",
+      "title": "23家企业获第二批产品碳足迹认证，覆盖7类31种产品",
+      "summary": "市场监管总局公布第二批产品碳足迹标识认证试点结果，覆盖锂电池、钢铁、纺织品等7类31种产品。截至公告日，全国累计29家企业获38张证书。认证通过现场检查和碳足迹核查等方式评估量化结果及其一致性。",
+      "impact": "试点行业的采购方可核对证书覆盖的产品，并按产品专用规则准备追溯资料。",
+      "original": "我国产品碳标识认证制度建设取得重要进展 23家企业获第二批产品碳足迹标识认证证书",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_0cbbf5260a7a45b0b43722459fb5a289.html",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

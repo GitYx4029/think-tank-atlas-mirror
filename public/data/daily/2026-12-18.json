@@ -41,6 +41,48 @@
       "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
       "kind": "backfill",
       "focus": false
+    },
+    {
+      "key": "cn-samr-energy-metering-review-2026",
+      "category": "披露与标准",
+      "source": "市场监管总局",
+      "published": "2026-12-18",
+      "status": "规范发布",
+      "title": "重点用能单位能源计量审查新增分级和数据质量评价",
+      "summary": "市场监管总局发布《重点用能单位能源计量审查规范》，将能源利用效率纳入审查，并引入计量能力分级。评价涵盖计量数据的可获取性、及时性、准确性及应用性。",
+      "impact": "重点用能单位可先核对电、热、燃料计量的数据链路和原始记录，再对照规范自查。",
+      "original": "市场监管总局发布能源计量审查新规",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_c4814e308c8d42d1859fd6396df2e76f.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "us-epa-heavy-duty-highway-engines-final-2027",
+      "category": "政策与监管",
+      "source": "美国环境保护署",
+      "published": "2026-12-18",
+      "status": "最终规则公布",
+      "title": "美国调整重型公路发动机排放规则，延后延长耐用期要求",
+      "summary": "美国环保署公布最终规则，修订2027及以后车型年重型公路发动机和车辆的部分排放要求。规则保留较短的排放质保期，将延长排放合规耐用期的要求推迟至2031车型年，并对部分重型发动机设立不合规罚款制度。",
+      "impact": "出口厂商可按车型年复核耐用期、质保承诺和排放认证计划。",
+      "original": "Trump EPA Finalizes $18 Billion in Savings for American Truckers Through Commonsense Reforms to Biden-era Rule, Rounding Out Historic Year of Deregulation",
+      "url": "https://www.epa.gov/newsreleases/trump-epa-finalizes-18-billion-savings-american-truckers-through-commonsense-reforms?type=content",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "iea-cop28-renewables-tripling-2026-update",
+      "category": "气候与能源",
+      "source": "国际能源署",
+      "published": "2026-12-18",
+      "status": "评估发布",
+      "title": "国际能源署预计2030年全球可再生电力装机接近9700吉瓦",
+      "summary": "国际能源署评估显示，各国现有目标和计划对应2030年约8300吉瓦可再生电力装机。按其预测，全球装机同期接近9700吉瓦，较上述目标和计划汇总值高约17%，仍低于COP28全球装机增至三倍的目标。",
+      "impact": "投资者可将各国规划与装机预测分别用于基准情景和扩张情景，并核对并网约束。",
+      "original": "Renewable power is growing faster than national ambitions, but stronger action is needed to meet COP28 tripling goal",
+      "url": "https://www.iea.org/news/renewable-power-is-growing-faster-than-national-ambitions-but-stronger-action-is-needed-to-meet-cop28-tripling-goal",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

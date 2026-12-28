@@ -40,6 +40,21 @@
       "original": "December 2026 – Where does the world stand on ISSB adoption?",
       "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports/issb-q4-2026",
       "focus": false
+    },
+    {
+      "key": "ca-eccc-lithium-water-quality-draft-2026",
+      "category": "政策与监管",
+      "source": "加拿大环境与气候变化部",
+      "published": "2026-12-19",
+      "status": "公布草案并征询",
+      "title": "加拿大拟设锂的淡水和海水水质指引，公开征询60天",
+      "summary": "加拿大在12月19日公报公布联邦锂环境质量指引草案并启动60天征询。草案拟将淡水长期指引值定为62微克每升，海水长期指引值定为450微克每升，均按总锂浓度计算。除非纳入许可或其他监管工具，联邦环境质量指引以自愿使用为原则。",
+      "impact": "矿业和电池项目可检查受纳水体的总锂监测数据，评估取样与排污许可是否需调整。",
+      "original": "Draft Federal Environmental Quality Guidelines for lithium",
+      "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-19/html/notice-avis-eng.html",
+      "extra": "https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/federal-environmental-quality-guidelines-lithium.html",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

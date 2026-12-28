@@ -144,6 +144,34 @@
       "original": "EIB supports with c. €150 million construction of large-scale energy storage by Poland’s largest utility PGE",
       "url": "https://www.eib.org/de/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge",
       "focus": false
+    },
+    {
+      "key": "cn-guangdong-metal-cutlery-transition-finance-standard",
+      "category": "可持续金融",
+      "source": "广东省委金融委员会办公室",
+      "published": "2026-12-24",
+      "status": "团体标准发布实施",
+      "title": "广东发布五金刀剪转型金融团体标准，细化技改项目认定",
+      "summary": "广东金融管理部门12月24日披露，《五金制品（刀剪）行业转型金融实施指南》团体标准于12月23日发布实施。指南按新建项目和存量技改项目分类，设置分级碳排放强度参考值，对转型主体提出分阶段减排目标和排放核算要求。",
+      "impact": "银行可按项目类别核对热处理和表面处理技改的排放强度，判断是否适用转型融资。",
+      "original": "广东发布全国首份五金制品行业转型金融标准",
+      "url": "https://www.gdjr.gov.cn/gdjr/jrzx/dfjr/content/post_49461.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "cn-mee-petrochemical-pharma-water-standards-review",
+      "category": "政策与监管",
+      "source": "生态环境部",
+      "published": "2026-12-24",
+      "status": "部常务会议原则通过",
+      "title": "生态环境部原则通过石化和制药行业9项水污染物排放标准",
+      "summary": "生态环境部12月24日召开部常务会议，审议并原则通过石油炼制等3项石化行业及发酵类制药等6项制药行业水污染物排放标准。会议同时原则通过关于加强一般工业固体废物污染防治监管的实施意见。",
+      "impact": "相关企业可先梳理现有排污许可、工艺与监测数据，待正式标准公布后核对限值和实施安排。",
+      "original": "生态环境部召开部常务会议",
+      "url": "https://www.mee.gov.cn/xxgk/hjyw/202612/t20261225_1192102.shtml",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

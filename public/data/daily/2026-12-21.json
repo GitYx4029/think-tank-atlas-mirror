@@ -55,6 +55,48 @@
       "url": "https://www.msci-institute.com/education/climate-scholars-program/what-tipping-points-and-planetary-boundaries-mean-for-portfolios-findings-from-the-msci-institutes-exeter-scholars/",
       "kind": "backfill",
       "focus": false
+    },
+    {
+      "key": "eba-its-2026-05-pillar3-esg-resubmission",
+      "category": "披露与标准",
+      "source": "欧洲银行管理局",
+      "published": "2026-12-21",
+      "status": "最终草案重新提交",
+      "title": "EBA重提第三支柱ESG披露草案，按机构类型分三年实施",
+      "summary": "EBA重新提交第三支柱披露技术标准最终草案。拟定首个公开披露基准日分别为大型上市机构2027年末、大型非上市机构等2028年末、小型非复杂机构2029年末。符合披露要求且可清楚识别、便于查阅的ESRS定性信息，可拟通过引用纳入第三支柱披露。",
+      "impact": "银行可分别管理面向市场的披露模板与向监管机构报送的数据表，并核对可复用的ESRS证据。",
+      "original": "Revised draft ITS on Pillar 3 disclosures",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/e6f652b3-3ff7-435b-bcb1-82067a411c03/EBA%20ITS%202026%2005%20%28Final%20report%20-%20Resubmission%20of%20the%20ITS%20on%20Pillar%203%29.pdf",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "eib-findomestic-ii-household-green-guarantee",
+      "category": "可持续金融",
+      "source": "欧洲投资银行",
+      "published": "2026-12-21",
+      "status": "已签署并公开",
+      "title": "欧洲投资银行公布约8673万欧元意大利家庭绿色融资担保",
+      "summary": "欧洲投资银行在12月21日公布项目资料，签约日期为12月15日，金额约8673万欧元。银行为Findomestic消费贷款组合合成证券化的夹层提供担保，拟释放资本以支持意大利家庭能效改造和可再生能源设备贷款。",
+      "impact": "银行设计家庭绿色信贷时，可分别评估担保释放的资本和实际新增贷款的规模。",
+      "original": "FINDOMESTIC ENHANCED GREEN ENERGY LOANS II",
+      "url": "https://www.eib.org/en/projects/all/20260212",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "cn-mee-enforcement-old-or-lighter-4-cases",
+      "category": "政策与监管",
+      "source": "生态环境部",
+      "published": "2026-12-21",
+      "status": "公布典型案例",
+      "title": "生态环境部发布4个案例，说明新旧规定如何择轻适用",
+      "summary": "生态环境部公布4个适用从旧兼从轻原则的执法案例。其中银川一起污染治理设施未正常运行案，违法行为发生在生态环境法典实施前，处罚决定作出时新法已经施行，执法机关比较法律责任后适用了较轻的原有规定。",
+      "impact": "遇到跨越新旧规则的案件时，企业可保留违法行为与处罚时点的证据，并逐项比对罚则。",
+      "original": "生态环境部公布第二十五批生态环境执法典型案例（适用“从旧兼从轻”原则领域）",
+      "url": "https://www.mee.gov.cn/ywgz/sthjzf/zfzdyxzcf/202612/t20261221_1191356.shtml",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }
