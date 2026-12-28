@@ -40,6 +40,20 @@
       "url": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=4gGuElEKviA=",
       "kind": "backfill",
       "focus": false
+    },
+    {
+      "key": "eu-state-aid-esaf-de-lu-at-approved",
+      "category": "气候与能源",
+      "source": "欧盟委员会",
+      "published": "2026-12-03",
+      "status": "国家援助获批",
+      "title": "欧委会批准德卢奥三国21亿欧元合成航空燃料援助计划",
+      "summary": "欧委会批准德国、卢森堡和奥地利共同提出的21亿欧元方案，支持欧洲经济区内的合成航空燃料生产。按计划，生产支持将通过竞争性招标分配，招标预计于2027年完成。",
+      "impact": "燃料供应商可提前测算投标价格及所需承购量，航空公司可跟踪获选项目的供货期。",
+      "original": "Commission approves €2.1 billion State aid from Germany, Luxembourg and Austria for synthetic aviation fuel",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2644/IP_26_2644_EN.pdf",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

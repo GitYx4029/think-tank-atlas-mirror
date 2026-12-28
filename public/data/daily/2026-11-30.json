@@ -53,6 +53,20 @@
       "original": "Digital Battery Passports for Europe: Leading Chinese Manufacturers, Including Segway-Ninebot and Sunwoda Energy, Sign with Minespider and PTL",
       "url": "https://www.minespider.com/press/digital-battery-passports-for-europe-leading-chinese-manufacturers-including-segway-ninebot-and-sunwoda-sign-with-minespider-and-ptl",
       "focus": false
+    },
+    {
+      "key": "adb-vanuatu-financial-inclusion-phase-two",
+      "category": "可持续金融",
+      "source": "亚洲开发银行",
+      "published": "2026-11-30",
+      "status": "赠款获批",
+      "title": "亚行批准1000万美元赠款，支持瓦努阿图扩大金融服务覆盖",
+      "summary": "亚行批准向瓦努阿图提供1000万美元赠款，用于金融部门强化计划第二阶段。改革涵盖移动支付服务规则、消费者保护和信用报告，当地正规账户持有率从2016年的47%升至2024年的56%。",
+      "impact": "评估小岛经济体普惠金融项目时，可分别跟踪账户覆盖、信贷可得性和灾后支付连续性。",
+      "original": "ADB Increases Vanuatu Support as Earthquake Recovery, Middle East Impacts Converge",
+      "url": "https://www.adb.org/news/adb-increases-vanuatu-support-earthquake-recovery-middle-east-impacts-converge",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

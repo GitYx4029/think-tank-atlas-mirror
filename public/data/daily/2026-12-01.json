@@ -69,6 +69,34 @@
       "url": "https://www.esma.europa.eu/sites/default/files/2026-11/ESMA50-481369926-34335_Fund_manager_reactions_to_portfolio-based_exclusions_Evidence_from_ESMA_s_2024_guidelines_on_fund_names_-_working_paper.pdf",
       "kind": "backfill",
       "focus": false
+    },
+    {
+      "key": "cn-gbt47635-47617-cement-footprint-effective",
+      "category": "披露与标准",
+      "source": "市场监管总局",
+      "published": "2026-12-01",
+      "status": "推荐性国标实施",
+      "title": "水泥产品碳足迹量化和节能降碳技术评价两项国标实施",
+      "summary": "12月1日起，GB/T 47635—2026规定水泥产品碳足迹的量化范围、清单分析、可比性和报告等要求。同期实施的GB/T 47617—2026规定水泥行业节能降碳技术的评价流程、指标计算和评分方法。",
+      "impact": "建筑企业比较不同供应商的水泥碳足迹时，可先核对核算边界和清单口径。",
+      "original": "12月1日起，一批国家标准将实施",
+      "url": "https://www.sac.gov.cn/xw/bzhdt/art/2026/art_76ce39b8939040eeab631a863c8a90dd.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "msci-pab-2026-november-review-implementation",
+      "category": "评级与资本市场",
+      "source": "MSCI",
+      "published": "2026-09-23",
+      "status": "指数调整实施安排",
+      "title": "MSCI巴黎对齐指数调整，11月评审单向换手预算放宽至20%",
+      "summary": "MSCI公布的实施方案将巴黎对齐指数调整列入11月评审，生效日为12月1日。本次评审单向换手预算由通常的5%临时放宽至20%，温室气体强度年均最低降幅要求从本次评审起由10%调至7%。",
+      "impact": "跟踪基金应区分过渡期换手安排与持续适用的减排门槛，分别评估交易成本和组合偏离。",
+      "original": "IMPLEMENTATION OF CHANGES RESULTING FROM THE MSCI CLIMATE PARIS ALIGNED PAB INDEXES CONSULTATION AT THE NOVEMBER 2026 INDEX REVIEW",
+      "url": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=Cnw33dZ2iuA%3D",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

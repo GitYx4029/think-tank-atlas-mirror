@@ -66,6 +66,48 @@
       "original": "Europe's data center demand tests grid limit, drives new approaches: experts",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/112726-europes-data-center-demand-tests-grid-limit-drives-new-approaches-experts",
       "focus": false
+    },
+    {
+      "key": "cn-csrc-jrt0356-2026-digital-reporting",
+      "category": "披露与标准",
+      "source": "中国证监会",
+      "published": "2026-10-26",
+      "status": "推荐性行业标准施行",
+      "title": "证监会发布上市公司可持续发展报告电子化规范",
+      "summary": "证监会公布金融行业推荐性标准《上市公司可持续发展报告电子化规范》（JR/T 0356—2026），自公布之日起施行。标准规定了报告的分类编码规则、分类标准和电子化过程。",
+      "impact": "上市公司可按标准核对采集表中的指标编码、单位和数据来源，减少报送前的返工。",
+      "original": "【第13号公告】《〈上市公司可持续发展报告电子化规范〉等3项行业标准》",
+      "url": "https://www.csrc.gov.cn/csrc/c101954/c7667691/content.shtml",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "eu-sfdr-revision-political-agreement-2026",
+      "category": "可持续金融",
+      "source": "欧盟委员会",
+      "published": "2026-11-20",
+      "status": "达成政治协议",
+      "title": "欧盟就修订SFDR达成政治协议，拟将相关金融产品分三类",
+      "summary": "11月19日，欧洲议会与欧盟理事会就修订《可持续金融披露条例》达成政治协议。拟议框架将提出可持续性声明的金融产品分为可持续、转型和ESG基础三类。",
+      "impact": "资管机构可先按三类产品梳理投资目标和支持营销声明的证据，跟踪最终法律文本。",
+      "original": "Commission welcomes political agreement to simplify transparency rules for sustainable financial products",
+      "url": "https://finance.ec.europa.eu/news/commission-welcomes-political-agreement-simplify-transparency-rules-sustainable-financial-products-2026-11-20_en",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "eu-csrd-limited-assurance-consultation-2026",
+      "category": "披露与标准",
+      "source": "欧盟委员会",
+      "published": "2026-11-12",
+      "status": "定向征询",
+      "title": "欧盟就可持续报告有限鉴证标准征询意见，至2027年1月18日",
+      "summary": "欧盟委员会就可持续报告有限鉴证标准草案征集意见，涉及欧洲审计监管机构委员会的技术建议及对国际标准的拟议调整。编报企业、鉴证机构、投资者等均可参与。",
+      "impact": "企业可与鉴证机构逐项核对合并边界、估算依据和证据留存，梳理执行难点。",
+      "original": "Commission seeks feedback on limited assurance standards for sustainability reporting",
+      "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-limited-assurance-standards-sustainability-reporting-2026-11-12_en",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

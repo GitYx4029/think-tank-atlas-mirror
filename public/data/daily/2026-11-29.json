@@ -26,6 +26,34 @@
       "original": "Vadodara Municipal Corporation to issue India's first Climate Bonds Certified Blue Resilience Bond",
       "url": "https://www.climatebonds.net/news-events/press-room/press-releases/vadodara-municipal-corporation-issues-indias-first-climate-bonds-certified-blue-resilience-bond",
       "focus": true
+    },
+    {
+      "key": "nea-2026-energy-transition-48-countries",
+      "category": "气候与能源",
+      "source": "国家能源局",
+      "published": "2026-11-29",
+      "status": "研究报告发布",
+      "title": "发展中国家贡献过去五年全球能源需求增量的84.6%",
+      "summary": "《发展中国家能源绿色低碳转型与安全韧性蓝皮书》显示，2025年发展中国家一次能源需求占全球的63.3%，其新增发电装机中可再生能源占比超过70%。报告从安全、韧性、转型和经济可行性四个维度对48个发展中国家开展量化分析。",
+      "impact": "能源投资者筛选市场时，可同时比较当地新增需求、电网韧性和项目可负担性。",
+      "original": "第四届“一带一路”能源部长会议发布《发展中国家能源绿色低碳转型与安全韧性蓝皮书》",
+      "url": "https://www.nea.gov.cn/20261129/1c3cba884ccf4fdbbc987cfc9e92490c/c.html",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "eu-dpp-registry-integration-technical-docs",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会",
+      "published": "2026-11-16",
+      "status": "技术文件发布",
+      "title": "欧盟公布数字产品护照注册库接口和电池数据校验规则",
+      "summary": "欧委会发布数字产品护照注册库技术文件，涵盖注册接口、服务账户、自托管认证和数据校验。电池护照相关资源包括机器可读的字段定义与校验规则。",
+      "impact": "电池供应商和出口商可用同一套字段定义测试数据交换，提前发现缺项和格式冲突。",
+      "original": "Commission publishes technical guidance to support implementation of the Digital Product Passport Registry",
+      "url": "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-technical-guidance-available-2026-11-16_en",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

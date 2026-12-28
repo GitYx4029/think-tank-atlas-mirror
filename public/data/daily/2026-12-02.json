@@ -26,6 +26,20 @@
       "original": "Iberdrola issues €1bn “green” hybrid bond",
       "url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-issues-1bn-green-hybrid-bond",
       "focus": false
+    },
+    {
+      "key": "beijing-green-industry-plan-2026-2030",
+      "category": "政策与监管",
+      "source": "北京市经济和信息化局、北京市发展改革委",
+      "published": "2026-12-02",
+      "status": "实施方案公布",
+      "title": "北京提出到2030年培育300家绿色低碳领域专精特新企业",
+      "summary": "北京发布绿色低碳产业发展实施方案，提出到2030年新培育300家专精特新企业，绿色低碳产业总规模达到万亿级。方案将碳足迹核算核查与认证、ESG咨询认证列入专业服务能力建设方向。",
+      "impact": "低碳技术企业可结合重点应用场景安排试点，采购方可据此梳理核算和认证服务需求。",
+      "original": "北京市经济和信息化局 北京市发展和改革委员会关于印发《北京市绿色低碳产业发展实施方案（2026—2030年）》的通知",
+      "url": "https://www.beijing.gov.cn/zhengce/gfxwj/202612/t20261202_4963314.html",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }

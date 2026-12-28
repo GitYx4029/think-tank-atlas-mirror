@@ -39,6 +39,20 @@
       "original": "AI and energy: Rising demand, new opportunities - ITU",
       "url": "https://www.itu.int/hub/2026/12/ai-and-energy-rising-demand-new-opportunities/",
       "focus": false
+    },
+    {
+      "key": "nl-zeevonk-one-eib-ppa-fid",
+      "category": "可持续金融",
+      "source": "欧洲投资银行",
+      "published": "2026-12-04",
+      "status": "最终投资决定",
+      "title": "荷兰海上风电项目无直接运营补贴，15年购电协议支撑收入预期",
+      "summary": "荷兰Zeevonk一期约1吉瓦海上风电项目在没有政府直接运营补贴的情况下作出最终投资决定，预计一份15年期企业购电协议将提供长期收入保障。欧洲投资银行提供2.1亿欧元融资，属于项目股东CIP为其50%份额筹集的12亿欧元债务融资。",
+      "impact": "评估无补贴风电项目时，贷款人可重点检验购电协议期限与偿债期是否匹配。",
+      "original": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
+      "url": "https://www.eib.org/fr/press/news/news-eib-backs-subsidy-free-zeevonk-phase-1-offshore-wind-project-in-the-netherlands-with-eur210-million-financing",
+      "kind": "backfill",
+      "focus": false
     }
   ]
 }
