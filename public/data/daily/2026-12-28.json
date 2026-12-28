@@ -1,0 +1,76 @@
+{
+  "day": "2026-12-28",
+  "items": [
+    {
+      "key": "cn-tianying-liaoyuan-emethanol-first-dispatch",
+      "category": "企业与市场实践",
+      "source": "新华网",
+      "published": "2026-12-27",
+      "status": "首批启运",
+      "title": "中国天楹首批1000吨绿色电制甲醇启运，拟出口欧洲",
+      "summary": "12月26日，中国天楹吉林辽源项目发出首批1000吨绿色电制甲醇，计划出口欧洲。该项目以绿氢和二氧化碳合成甲醇，11月30日投产，一期17万吨项目仍在推进达产。",
+      "impact": "欧洲采购商可对照合同交期和后续批次的实际到货量，评估持续供货能力。",
+      "original": "吉林辽源1000吨绿色电制甲醇将出口欧洲",
+      "url": "https://www.news.cn/photo/20261227/1c1321a694384ff3802a7e8b69aef8f9/c.html",
+      "extra": "https://www.jl.gov.cn/yaowen/202612/t20261226_3697998.html",
+      "focus": true
+    },
+    {
+      "key": "cn-nbs-2026-jan-nov-coal-power-profits",
+      "category": "气候与能源",
+      "source": "国家统计局",
+      "published": "2026-12-27",
+      "status": "行业数据公布",
+      "title": "前11个月煤炭开采洗选业利润增61%，电力热力行业降21.7%",
+      "summary": "2026年1至11月，中国规模以上煤炭开采和洗选业企业利润总额为4808.3亿元，同比增长61.0%。同期，规模以上电力、热力生产和供应业企业利润总额为5419.5亿元，同比下降21.7%，营业收入增长0.3%，营业成本增长2.2%。",
+      "impact": "投资者评估电企能否自筹资金建设新能源项目时，可按电源结构核对经营现金流。",
+      "original": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "focus": false
+    },
+    {
+      "key": "eu-espr-apparel-textiles-consultation-open-2026",
+      "category": "供应链与国际贸易",
+      "source": "欧盟委员会环境总司",
+      "published": "2026-12-15",
+      "status": "公开征询",
+      "title": "欧盟就服装纺织品生态设计要求征求意见，2027年3月9日截止",
+      "summary": "欧盟委员会正就《可持续产品生态设计法规》下的纺织品授权法案征集证据和公众意见，优先考虑服装类纺织品。征询持续至2027年3月9日，具体要求尚未敲定。",
+      "impact": "对欧出口服装的企业可在截止前提交耐用性测试数据及相应成本估算。",
+      "original": "Commission starts feedback process for a more circular textile sector",
+      "url": "https://environment.ec.europa.eu/news/commission-seeks-input-build-more-circular-textile-sector-2026-12-15_en",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "adb-india-au-sfb-solar-msme-loan-signed-2026",
+      "category": "可持续金融",
+      "source": "亚洲开发银行",
+      "published": "2026-12-15",
+      "status": "贷款协议签署",
+      "title": "亚行签署2亿美元贷款协议，支持印度光伏和中小微企业",
+      "summary": "亚洲开发银行与印度AU Small Finance Bank签约，安排5000万美元支持农业光伏，另有两只基金合计提供最多5000万美元支持分布式光伏融资。其余1亿美元用于中小微企业贷款，其中至少75%将支持经济相对落后邦的企业。",
+      "impact": "跟踪绿色信贷投向时，应单独核实光伏贷款的实际发放额，避免把整笔授信计入。",
+      "original": "ADB Signs $200 Million Loan with AU Small Finance Bank to Advance Solar Energy for Farmers and Financial Inclusion for Businesses",
+      "url": "https://www.adb.org/news/adb-signs-200-million-loan-au-small-finance-bank-advance-solar-energy-farmers-and-financial",
+      "kind": "backfill",
+      "focus": false
+    },
+    {
+      "key": "eu-ets-offshore-5000gt-20270101-watch",
+      "category": "政策与监管",
+      "source": "欧盟委员会",
+      "published": "2024-12-27",
+      "status": "即将纳入碳市场",
+      "title": "2027年1月1日起欧盟碳市场纳入5000总吨及以上海工船",
+      "summary": "自2027年报告期起，5000总吨及以上海上作业船舶在欧盟海运碳市场覆盖范围内的排放将纳入排放交易体系。此类船舶自2025年起已适用排放监测、报告与核查要求。",
+      "impact": "航运公司应按船舶用途、总吨位和航线核定适用范围，把配额成本纳入新年度报价。",
+      "original": "Commission Delegated Regulation (EU) 2024/3214 of 16 October 2024 amending Regulation (EU) 2015/757 of the European Parliament and of the Council as regards the rules for the monitoring of greenhouse gas emissions from offshore ships and the zero-rating of sustainable fuels",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2024/3214/oj/eng/pdf",
+      "extra": "https://climate.ec.europa.eu/areas-action/transport-decarbonisation/reducing-emissions-shipping-sector/faq-maritime-transport-eu-emissions-trading-system-ets_en",
+      "kind": "watch",
+      "due": "2027-01-01",
+      "focus": false
+    }
+  ]
+}
