@@ -33,51 +33,28 @@ export function wrapText(text,width,measure){
   if(line)lines.push(line);
   return lines;
 }
-// Longitude lines, halftone light and two satellite tracks, drawn locally so
-// a shared PNG never depends on an image server or a cross-origin font.
-function globe(g,x,y,r){
+// Flat graticule with a charted route. Keep the title area clear at all sizes.
+function atlasMark(g,detail){
   g.save();
-  g.translate(x,y);g.scale(r/220,r/220);g.rotate(-.36);
-  const circle=(x,y,r,fill)=>{g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=fill;g.fill()};
-  const glow=g.createRadialGradient(-60,-66,30,0,0,350);
-  glow.addColorStop(0,'#41ffbb90');glow.addColorStop(1,'#00b99c00');
-  circle(0,0,350,glow);
-  const light=g.createRadialGradient(-52,-124,4,-52,-124,315);
-  ['#e2ff75','#48ec96','#00b8a7','#096484','#043743'].forEach((c,i)=>light.addColorStop([0,.33,.61,.84,1][i],c));
-  const ring=(a,b,rot,color,w,from=0,to=2*Math.PI)=>{
-    g.beginPath();g.ellipse(0,0,a,b,rot,from,to);g.lineWidth=w;g.strokeStyle=color;g.stroke();
-  };
-  ring(325,80,-.12,'#94ffdf7a',2);
-  ring(306,111,.49,'#89fddd80',2);
-  circle(0,0,220,light);
+  g.translate(detail?965:940,detail?76:194);
+  const scale=detail ? .53 : 1;
+  g.scale(scale,scale);
+  g.rotate(-.30);
+  g.beginPath();g.arc(0,0,171,0,2*Math.PI);
+  g.fillStyle='#075552';g.fill();
+  g.lineWidth=3;g.strokeStyle='#49d5bd';g.stroke();
   g.save();g.clip();
-  for(let i=-9;i<=9;i++){
-    const t=i*Math.PI/20,ry=Math.cos(t)*220,cy=205*Math.sin(t);
-    g.beginPath();g.ellipse(0,cy,ry,ry*.36,0,0,Math.PI);
-    g.strokeStyle='#dbfff955';g.lineWidth=1.3;g.stroke();
-  }
-  for(let i=-6;i<6;i++){
-    const t=i*Math.PI/12;
-    g.beginPath();
-    for(let j=0;j<=80;j++){
-      const u=j*Math.PI/80;
-      g.lineTo(220*Math.sin(u)*Math.sin(t),-205*Math.cos(u)+79*Math.sin(u)*Math.cos(t));
-    }
-    g.stroke();
-  }
-  for(let i=-210;i<=210;i+=7)for(let j=-210;j<=210;j+=7){
-    const z=1-(i*i+j*j)/48400;
-    if(z<=0)continue;
-    const a=.8+.7*Math.sin(.027*i+.022*j+Math.sqrt(z)*10);
-    circle(i,j,a+.4,'#cefff394');
+  g.lineWidth=2;g.strokeStyle='#38a997';
+  for(let x=-150;x<=150;x+=50){
+    g.beginPath();g.moveTo(x,-180);g.lineTo(x,180);g.stroke();
+    g.beginPath();g.moveTo(-180,x);g.lineTo(180,x);g.stroke();
   }
   g.restore();
-  ring(220,220,0,'#d2ffe299',2);
-  ring(325,80,-.12,'#dcff8e',3,0,Math.PI);
-  ring(306,111,.49,'#80fff5',2,0,Math.PI);
-  for(const [a,b,rot,t,col] of [[325,80,-.12,2.37,'#d8ff64'],[306,111,.49,1.9,'#fff']]){
-    g.save();g.rotate(rot);const px=a*Math.cos(t),py=b*Math.sin(t);
-    circle(px,py,20,col+'38');circle(px,py,9,col);g.restore();
+  g.beginPath();g.moveTo(-222,22);g.lineTo(-79,22);g.lineTo(22,-79);g.lineTo(200,-79);
+  g.strokeStyle=accents[0];g.lineWidth=6;g.stroke();
+  for(const [x,y,color] of [[-166,22,accents[0]],[-79,22,accents[2]],[22,-79,accents[0]],[120,-79,accents[1]]]){
+    g.beginPath();g.arc(x,y,12,0,2*Math.PI);g.fillStyle=color;g.fill();
+    g.strokeStyle=ink;g.lineWidth=4;g.stroke();
   }
   g.restore();
 }
@@ -99,11 +76,7 @@ function poster(day,picks,n,total){
   const backdrop=g.createLinearGradient(0,0,650,1440);
   backdrop.addColorStop(0,'#063F41');backdrop.addColorStop(.42,'#04212B');backdrop.addColorStop(1,'#082F36');
   rect(0,0,1080,1440,backdrop);
-  globe(g,952,r?79:205,r?156:215);
-  g.save();g.beginPath();g.rect(0,0,1080,r?335:440);g.clip();
-  const fade=g.createLinearGradient(0,0,0,r?225:440);
-  fade.addColorStop(0,'#05272e00');fade.addColorStop(.46,r?'#04232c99':'#04232c24');fade.addColorStop(1,'#04232c');
-  rect(0,0,1080,440,fade);g.restore();
+  atlasMark(g,!!r);
   // The header and footer stay in the same position on every slide.
   g.save();g.translate(90,76);g.rotate(-.4);g.strokeStyle=accent;g.lineWidth=3;
   for(const rad of [26,12]){g.beginPath();g.ellipse(0,0,rad,26,0,0,2*Math.PI);g.stroke()}
