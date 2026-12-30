@@ -225,6 +225,51 @@
   ],
   "items": [
     {
+      "id": "research-iigf-20261223",
+      "source_id": "iigf",
+      "institute": "中央财经大学绿色金融国际研究院",
+      "published_at": "2026-12-23",
+      "change_type": "补录",
+      "content_type": "研究与数据",
+      "title": "渔业转型融资如何搭配贷款、保险和融资租赁",
+      "original_title": "全球支持可持续渔业的金融实践",
+      "summary": "报告比较可持续海洋渔业的信贷、债券、保险、基金与融资租赁案例。信贷条款可与生态表现挂钩，债券适合养殖设施升级等中长期投入。不同地区的认证需求、公共资金和监测条件会影响融资模式能否复制。",
+      "why_it_matters": "评估蓝色金融项目时，可先明确生态绩效如何核验，再匹配资金期限和风险分担方式。",
+      "url": "https://iigf.cufe.edu.cn/info/1014/12278.htm",
+      "themes": [
+        "可持续金融",
+        "自然与生物多样性"
+      ],
+      "regions": [
+        "全球"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-climate-bonds-20261216",
+      "source_id": "climate-bonds",
+      "institute": "Climate Bonds Initiative",
+      "published_at": "2026-12-16",
+      "change_type": "补录",
+      "content_type": "研究与数据",
+      "title": "三季度绿债发行同比增30%，占符合标准的可持续债券发行额81%",
+      "original_title": "Sustainable Debt Global State of the Market Q3 2026",
+      "summary": "气候债券倡议组织统计，2026年第三季度符合其标准的绿色、社会、可持续发展及可持续发展挂钩债券合计发行2457亿美元，与上年同期大致持平。其中绿债发行1998亿美元，同比增长30%，占比81%。",
+      "why_it_matters": "总量平稳时仍需比较券种结构。发行人可分开评估绿债和其他可持续债券的市场容量。",
+      "url": "https://www.climatebonds.net/data-insights/publications/sustainable-debt-global-state-market-q3-2026",
+      "themes": [
+        "可持续金融"
+      ],
+      "regions": [
+        "全球"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
       "id": "market-unepfi-asia-adaptation-20261211",
       "source_id": "unepfi",
       "institute": "联合国环境规划署金融倡议（UNEP FI）",
@@ -248,6 +293,29 @@
       "theme": "可持续金融"
     },
     {
+      "id": "research-spglobal-20261207",
+      "source_id": "spglobal",
+      "institute": "S&P Global Sustainable1",
+      "published_at": "2026-12-07",
+      "change_type": "补录",
+      "content_type": "研究与数据",
+      "title": "124家工业企业的贴标债券发行额相当于绿色资本开支计划的15%",
+      "original_title": "Underfunded green capex in carbon-intensive sectors",
+      "summary": "标普全球与Arctal的数据覆盖约2.5万家企业，其中685家既披露绿色资本开支计划又发行过贴标债券。该子样本内124家工业企业的未来绿色资本开支计划合计5370亿美元，自2021年以来累计发行贴标债券790亿美元。",
+      "why_it_matters": "历史发债与未来支出的时间口径不同。评估融资缺口还需核对自有资金、贷款等其他资金来源。",
+      "url": "https://www.spglobal.com/sustainable1/en/insights/blogs/the-capital-behind-the-transition-3",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "全球"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
       "id": "method-cbi-equivalence-20261203",
       "source_id": "climate-bonds",
       "institute": "Climate Bonds Initiative",
@@ -264,6 +332,29 @@
       ],
       "regions": [
         "澳大利亚"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-msci-20261201",
+      "source_id": "msci",
+      "institute": "MSCI",
+      "published_at": "2026-12-01",
+      "change_type": "补录",
+      "content_type": "研究与数据",
+      "title": "同样的碳信用预算，计入减排兑现风险后能买到多少减排量？",
+      "original_title": "What Could USD 915 Million Buy in Carbon Credits?",
+      "summary": "MSCI以9.15亿美元作假设预算，比较森林保护类REDD+与直接空气捕集信用。按文中价格，前者名义吨数约为后者的136倍。按额外性、量化和持久性折算并假设直接空气捕集全额兑现后，估算倍数降至54倍。",
+      "why_it_matters": "采购方可同时比较名义单价与预期减排成本，另行核对项目质量和减排、移除用途的区别。",
+      "url": "https://www.msci.com/research-and-insights/quick-take/what-could-usd-915-million-buy-in-carbon-credits",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "全球"
       ],
       "industry_tags": [],
       "related_policy_ids": [],
@@ -393,7 +484,9 @@
       "industry_tags": [],
       "related_policy_ids": [],
       "theme": "可持续金融"
-    },
+    }
+  ],
+  "previews": [
     {
       "id": "research-550522bfe6f845",
       "source_id": "msci",
@@ -402,10 +495,6 @@
       "change_type": "新增内容",
       "content_type": "研究与数据",
       "title": "转型溢价初现：转型金融追踪器COP31版的五项发现",
-      "original_title": "The transition premium is taking shape: Five highlights from our Transition Finance Tracker, COP31 edition",
-      "summary": "MSCI分析政策压力、企业转型准备度、低碳技术成本和物理风险。按其指数样本，截至2026年9月的十年间清洁能源基础设施表现优于油气生产商；从2020年底起算则油气表现更强。",
-      "why_it_matters": "提供转型准备度与市场表现的研究视角，显示比较时期会影响结果。",
-      "url": "https://www.msci-institute.com/themes/climate/five-highlights-from-our-transition-finance-tracker-cop31-edition/",
       "themes": [
         "可持续金融"
       ],
@@ -423,10 +512,6 @@
       "change_type": "新增内容",
       "content_type": "研究与数据",
       "title": "超过24万亿美元的气候投资机会",
-      "original_title": "The USD24tn+ Climate Investment Oppportunity",
-      "summary": "机构估算，2026—2035年可持续债务市场潜在投资项目储备超过24万亿美元，其中约16万亿美元来自按年增长5%假设推算的GSS+市场自然增长，约8万亿美元来自全球趋势带来的潜在债务供给。",
-      "why_it_matters": "提供未来可持续债务融资规模的情景参考；数字是基于假设的潜在机会。",
-      "url": "https://www.climatebonds.net/data-insights/publications/usd-24tn-climate-investment-oppportunity",
       "themes": [
         "可持续金融"
       ],
@@ -435,6 +520,5 @@
       "related_policy_ids": [],
       "theme": "可持续金融"
     }
-  ],
-  "previews": []
+  ]
 }

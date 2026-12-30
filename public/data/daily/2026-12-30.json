@@ -13,7 +13,11 @@
       "original": "国家能源局有关负责同志就《电力领域新业态并网技术经济规范（暂行）》答记者问",
       "url": "https://www.nea.gov.cn/20261229/6c3afb18d7144fb7b97a7cdd3b617334/c.html",
       "extra": "https://www.nea.gov.cn/20261229/4c941f60ab1f4720beb66e31763ef719/c.html",
-      "focus": true
+      "grade": "A",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "跨地区绿电项目的并网责任与论证安排影响选址和合同。",
+      "focus": false
     },
     {
       "key": "cn-ndrc-mof-2027-equipment-renewal-trade-in",
@@ -27,7 +31,11 @@
       "original": "关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
       "extra": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf",
-      "focus": true
+      "grade": "A",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "补助方案影响个人购车预算和回收流程。",
+      "focus": false
     },
     {
       "key": "tw-sustainability-awards-labels-greenwashing-guidance",
@@ -40,7 +48,11 @@
       "impact": "年报和品牌团队可逐项核对获奖主体、产品及有效期，避免把局部成果写成集团表现。",
       "original": "讓永續有行動、有實績、有信任－環境部舉辦「企業使用永續獎項與永續標章反漂綠指引」發布記者會",
       "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14778",
-      "focus": true
+      "grade": "A",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "适用于使用永续奖项及标章的机构，关系到对外声明边界。",
+      "focus": false
     },
     {
       "key": "cn-equipment-renewal-interest-subsidy-extension-2027",
@@ -54,7 +66,11 @@
       "original": "关于延续并优化实施财政金融协同促内需政策有关工作的通知",
       "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
       "extra": "https://gs.mof.gov.cn/xxgk/zhengcefagui/202606/t20260601_3990940.htm",
-      "focus": false
+      "grade": "A",
+      "reach": 2,
+      "signal": "规则变化",
+      "rationale": "四类贴息政策延长，企业可据此调整设备改造融资时点。",
+      "focus": true
     },
     {
       "key": "tw-six-added-chemicals-of-concern-2027",
@@ -67,6 +83,10 @@
       "impact": "采购和进口团队应核查替代材料中的双酚成分及浓度，并确认供应商适用的过渡期。",
       "original": "防範化學物質潛在風險、預防不當使用，環境部公告新增6種關注化學物質",
       "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14792",
+      "grade": "A",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "影响相关化学品采购和进口的浓度核查。",
       "focus": false
     },
     {
@@ -80,6 +100,10 @@
       "impact": "工厂可先梳理计量点位和数据来源，避免将研制中的文件写入强制验收条件。",
       "original": "市场监管总局2026年发布 国家计量技术规范222项",
       "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_dea141b7a00e415aab04edc966acff82.html",
+      "grade": "B",
+      "reach": 1,
+      "signal": "一般动态",
+      "rationale": "仍处于计划研制阶段，可提前准备计量点位。",
       "focus": false
     },
     {
@@ -93,6 +117,10 @@
       "impact": "研究机构比较矿产融资增速前，应按同一分类重算历史数据，避免把口径变化算作新增融资。",
       "original": "EPE atualiza dados do Financiamento para a Transição Energética",
       "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-atualiza-dados-do-financiamento-para-a-transicao-energetica",
+      "grade": "B",
+      "reach": 1,
+      "signal": "一般动态",
+      "rationale": "新分类改变统计口径，暂不能认定资金流向发生逆转。",
       "focus": false
     },
     {
@@ -106,6 +134,10 @@
       "impact": "公共建筑业主测算回收期时，应区分已实现节费和全寿命期预测，并计入运维支出。",
       "original": "Great British Energy solar panels cut bills for NHS",
       "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+      "grade": "C",
+      "reach": 1,
+      "signal": "市场实践",
+      "rationale": "当地公共设施项目可供节费测算参考。",
       "focus": false
     },
     {
@@ -119,6 +151,10 @@
       "impact": "跨州车队应另查州级执行安排，不能据此推断其他州同步取消排放检测。",
       "original": "After Expedited Process, EPA Approves NH Petition to Withdraw from Ozone Transport Region and Removes State's Vehicle I/M Program",
       "url": "https://www.epa.gov/newsreleases/after-expedited-process-epa-approves-nh-petition-withdraw-ozone-transport-region-and-0",
+      "grade": "C",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "美国单一州的车检调整，适用地域有限。",
       "focus": false
     },
     {
@@ -132,6 +168,10 @@
       "impact": "数据中心选址团队可尽早申报负荷和接入点，仍需单独确认实际接入容量。",
       "original": "EPE anuncia início do cadastramento da 1ª Chamada Pública da PNAST",
       "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-anuncia-inicio-do-cadastramento-da-1-chamada-publica-da-pnast",
+      "grade": "A",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "接入登记直接影响有巴西新增用电需求的项目方。",
       "focus": false
     },
     {
@@ -145,6 +185,10 @@
       "impact": "油气运营商可将退役工程记录、环境修复凭证和申报数据逐项关联，便于远程核查。",
       "original": "ANP aprova planos de fiscalização do setor regulado para 2027",
       "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-planos-de-fiscalizacao-do-setor-regulado-para-2027",
+      "grade": "B",
+      "reach": 1,
+      "signal": "一般动态",
+      "rationale": "当地油气经营者可据此核对检查准备工作。",
       "focus": false
     },
     {
@@ -158,6 +202,10 @@
       "impact": "工程业主可将出土量、运输记录与最终接收凭证逐车核对，识别异常去向。",
       "original": "土方新制上路一年 非法棄置案件大幅下降 明年推動土方新制源頭減量、健全再利用體系",
       "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14791",
+      "grade": "C",
+      "reach": 0,
+      "signal": "一般动态",
+      "rationale": "单一地区执法数据不足以外推整体趋势。",
       "focus": false
     },
     {
@@ -173,6 +221,10 @@
       "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en",
       "extra": "https://taxation-customs.ec.europa.eu/document/download/ca5f1711-6118-49b4-beaa-a5973e14a76b_en?filename=User-manual-for-the-operator-emissions-report-V1.0.pdf#page=1",
       "kind": "backfill",
+      "grade": "A",
+      "reach": 2,
+      "signal": "规则变化",
+      "rationale": "欧盟进口商品使用实际排放值时需匹配核查所用的运营商数据。",
       "focus": false
     },
     {
@@ -187,6 +239,10 @@
       "original": "Commission opens new EUDR repositories to help companies prepare for enforcement",
       "url": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en",
       "kind": "backfill",
+      "grade": "B",
+      "reach": 1,
+      "signal": "市场实践",
+      "rationale": "生产国法律和认证信息有助于组织采购尽调。",
       "focus": false
     },
     {
@@ -201,6 +257,10 @@
       "original": "ADB, Kashf Foundation Sign Deal to Strengthen Women’s Financial Inclusion and Resilience in Pakistan",
       "url": "https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan",
       "kind": "backfill",
+      "grade": "B",
+      "reach": 1,
+      "signal": "市场实践",
+      "rationale": "小额信贷配套保险为农业风险管理提供案例。",
       "focus": false
     },
     {
@@ -216,7 +276,11 @@
       "url": "https://www.iaasb.org/news-events/2025-05/iaasb-announces-withdrawal-isae-3410-assurance-engagements-greenhouse-gas-statements",
       "extra": "https://www.iaasb.org/consultations-projects/assurance-greenhouse-gas-statement",
       "kind": "backfill",
-      "focus": false
+      "grade": "S",
+      "reach": 1,
+      "signal": "规则变化",
+      "rationale": "温室气体声明鉴证准则切换，影响鉴证机构和企业如何约定适用准则及期间。",
+      "focus": true
     },
     {
       "key": "msci-world-momentum-eu-pab-dec-2026-exception-watch",
@@ -231,6 +295,10 @@
       "url": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=t6LVV5uHkbc%3D",
       "kind": "watch",
       "due": "2027-01-01",
+      "grade": "B",
+      "reach": 1,
+      "signal": "一般动态",
+      "rationale": "一项特定指数的单次调整仅作日期提醒。",
       "focus": false
     },
     {
@@ -246,7 +314,11 @@
       "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007550.htm",
       "extra": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007483.htm",
       "kind": "backfill",
-      "focus": false
+      "grade": "S",
+      "reach": 2,
+      "signal": "规则变化",
+      "rationale": "正式指南细化九个行业的气候披露口径，集团需要判断适用业务和取数范围。",
+      "focus": true
     }
   ]
 }

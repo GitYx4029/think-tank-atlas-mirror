@@ -16,15 +16,16 @@ const dayLabel=day=>new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',ye
 const url=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function dailyCard(r,day){
   const id=day+':'+r.key;
-  return `<article class="dailyRow"><div class="dailyMeta">${r.kind==='watch'?`<strong class="dueDate">${esc(r.due)}${r.due<todayCN()?' · 已过期':''}</strong>`:backfill(r,day)?'<span class="lateTag">重要补录</span>':r.focus?'<strong class="focusLabel">重点</strong>':''}<b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
+  return `<article class="dailyRow"><div class="dailyMeta">${r.kind==='watch'?`<strong class="dueDate">${esc(r.due)}${r.due<todayCN()?' · 已过期':''}</strong>`:(r.focus?'<strong class="focusLabel">重点</strong>':'')+(backfill(r,day)?'<span class="lateTag">补录</span>':'')}<b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
     <details class="dailyDetail" ${mode==='full'?'open':''}><summary><span>${esc(r.title)}</span></summary>
     <p class="dailyOriginal">${esc(r.original)}</p><p><b>${esc(r.status)}</b>　${esc(r.summary)}</p>
+    ${r.focus&&r.rationale?`<p><b>入选理由</b>　${esc(r.rationale)}</p>`:''}
     <p class="impact"><b>影响分析</b>　${esc(r.impact)}</p></details>
     <div class="dayActions">${controls(id,r.title,r.url)}${r.extra?url(r.extra,'补充资料'):''}${url(r.url,'原文')}</div></article>`;
 }
 function shortCard({item:r,kind},day){
   const watch=kind==='watch';
-  const label=watch?'提醒':kind==='backfill'?'补录':r.focus?'重点':'';
+  const label=watch?'提醒':r.focus?(kind==='backfill'?'重点 · 补录':'重点'):kind==='backfill'?'补录':'';
   const stamp=watch?r.due+(r.due<todayCN()?' · 已过期':''):(r.published.slice(0,4)===day.slice(0,4)?r.published.slice(5):r.published);
   return `<article class="shortItem ${r.focus?'isFocus':kind}">
     <details class="dailyDetail">
@@ -36,6 +37,7 @@ function shortCard({item:r,kind},day){
       <div class="shortMore">
         <div class="dailyMeta"><b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
         <p><b>${esc(r.status)}</b>　${esc(r.summary)}</p>
+        ${r.focus&&r.rationale?`<p><b>入选理由</b>　${esc(r.rationale)}</p>`:''}
         ${r.focus?'':`<p class="impact"><b>影响分析</b>　${esc(r.impact)}</p>`}
         <p class="dailyOriginal">${esc(r.original)}</p>
         <div class="dayActions">${controls(day+':'+r.key,r.title,r.url)}${r.extra?url(r.extra,'补充资料'):''}${url(r.url,'原文')}</div>
@@ -44,12 +46,11 @@ function shortCard({item:r,kind},day){
   </article>`;
 }
 function draw(){
-  const issue=editions[current],{day,items}=issue,cats=[...new Set(items.map(r=>r.category))];
+  const issue=editions[current],{day}=issue,sorted=digest(issue),items=sorted.map(x=>x.item),cats=[...new Set(items.map(r=>r.category))];
   const short=mode==='short';
   const focusCount=items.filter(r=>r.focus).length;
   const visible=items.filter(r=>!category||r.category===category);
-  const news=visible.filter(r=>r.kind!=='watch'&&!backfill(r,day));
-  const older=visible.filter(r=>backfill(r,day));
+  const news=visible.filter(r=>r.kind!=='watch');
   const reminders=visible.filter(r=>r.kind==='watch').sort((a,b)=>a.due.localeCompare(b.due));
   const list=rows=>rows.map(r=>dailyCard(r,day)).join('');
   const totalReminders=items.filter(r=>r.kind==='watch').length;
@@ -58,7 +59,6 @@ function draw(){
   const info=[(items.length-totalReminders)+' 条资讯'+(focusCount?'（重点 '+focusCount+' 条）':''),totalReminders?totalReminders+' 项提醒':''].filter(Boolean).join(' · ');
   panel.classList.toggle('shortMode',short);
   panel.dataset.day=day;
-  const sorted=digest(issue);
   const group=(rows,name,cls)=>rows.length?`<section class="briefGroup ${cls}">${name?`<h2>${name}</h2>`:''}<div class="shortList">${rows.map(row=>shortCard(row,day)).join('')}</div></section>`:'';
   panel.innerHTML=`<div class="dayHead"><div class="dayTitle"><h1>${heading}</h1>
     ${items.length?'<button type="button" id="shareIssue" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2"/></svg>分享本期</button>':''}</div>
@@ -71,7 +71,6 @@ function draw(){
       group(sorted.filter(x=>!x.item.focus&&x.kind==='watch'),'日期提醒','reminderGroup'):
       `<nav class="dailyFilters" aria-label="筛选日报">${['',...cats].map(c=>`<button data-category="${esc(c)}" aria-pressed="${c===category}">${esc(c||'全部')} ${c?items.filter(r=>r.category===c).length:items.length}</button>`).join('')}<button id="readMode">${mode==='full'?'收起全部':'展开全部'}</button></nav>
       ${news.length?`<div class="dayList">${list(news)}</div>`:''}
-      ${older.length?`<div class="dayList backfillList">${list(older)}</div>`:''}
       ${reminders.length?`<section class="watchList"><h3>持续关注</h3><div class="dayList">${list(reminders)}</div></section>`:''}`}`;
   if(items.length){
     panel.querySelector('#shareIssue').onclick=()=>openShare(issue,()=>track('share',day,'daily'));

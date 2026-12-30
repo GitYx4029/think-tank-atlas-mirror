@@ -5,14 +5,15 @@ const font='"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';
 const accents=['#C4FC54','#51EAD8','#FFAB7B'];
 const ink='#07292E',ivory='#F6FBF5';
 function tag(r){
-  return r.kind==='watch'?r.due+(r.due<todayCN()?' · 已过期':' · 提醒'):r.category+' · '+r.status;
+  return r.kind==='watch'?r.due+(r.due<todayCN()?' · 已过期':' · 提醒'):(r.kind==='backfill'?'补录 · ':'')+r.category+' · '+r.status;
 }
 export function shareData(issue,href){
   const link=new URL(href);
   link.search='?day='+issue.day+'&src=share';
   link.hash='daily';
   const rows=digest(issue).map(x=>x.item);
-  const picks=rows.slice(0,3);
+  const leads=rows.filter(r=>r.focus);
+  const picks=(leads.length?leads:rows).slice(0,3);
   const note=['ESG 简报｜'+issue.day,...picks.map((r,i)=>
     (i+1)+'｜'+r.title+'\n'+tag(r)+'\n'+r.impact+'\n来源 · '+r.source+'（'+r.published+'）'),
     '你工作中更需要政策到期提醒，还是按行业整理的行动清单？','经纬 Atlas · 仅供研究参考','#ESG #可持续发展'].join('\n\n');
@@ -101,7 +102,7 @@ function poster(day,picks,n,total){
   }
   if(!r){
     text('ESG',60,227,114,accent,800);text('每日简报',327,224,92,'white',700);
-    text('本期精选 '+picks.length+' 条',pad,348,38,'#fff');
+    text((picks[0].focus?'本期重点 ':'本期速览 ')+picks.length+' 条',pad,348,38,'#fff');
     text('／  全刊 '+total+' 条',322,349,34,'#b0d7ce',400);
     const rows=scale=>picks.map((item,i)=>{
       const compact=picks.length===3,main=layout(item.title,Math.round((compact?53:62)*scale),700,816,1.3);
@@ -166,7 +167,7 @@ export function openShare(issue,onAction){
   function show(i){
     index=i;
     prev.disabled=!i;next.disabled=i===picks.length;
-    $('.posterNav span').textContent=(i?'精选 '+i:'封面')+'  ·  '+(i+1)+' / '+(picks.length+1);
+    $('.posterNav span').textContent=(i?(picks[0].focus?'重点 ':'速览 ')+i:'封面')+'  ·  '+(i+1)+' / '+(picks.length+1);
     $('textarea').hidden=true;
     img.alt=i?picks[i-1].title:'ESG 每日简报 · '+issue.day;
     save.download='Atlas-'+issue.day+'-0'+(i+1)+'.png';
