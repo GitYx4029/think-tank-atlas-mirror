@@ -143,7 +143,7 @@ body button.rememberFilters[aria-pressed=true],#daily .dailyFilters .rememberFil
 #daily .dayTools{grid-area:2 / 1;justify-content:flex-start;gap:16px}
 #daily .editionMeta{grid-area:2 / 1;justify-self:end;pointer-events:none}
 #daily #shareIssue,.nextAsk button,.shareTools button,.shareTools a,.posterNav button,.posterHead button,#ideas .ideaClose{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #c8dcd1;background:white;color:#175141;min-height:42px;border-radius:10px;padding:7px 13px;line-height:1.45;font-family:inherit;font-size:.9rem;font-weight:600;text-decoration:none}
-#daily #shareIssue,.shareTools .saveArt{background:#125c49;color:white;border-color:#125c49}
+#daily #shareIssue,.shareTools .saveArt{background:linear-gradient(118deg,#005843,#007668);color:white;border-color:#00665a;box-shadow:0 3px 9px #00705c25}
 #daily .briefGroup{margin:0 0 24px}
 #daily .briefGroup h2{font:inherit;font-size:1.04rem;font-weight:650;margin:0 0 4px;color:#214c40}
 #daily .shortList{background:white;border-block:1px solid #dce7e1}
@@ -189,11 +189,13 @@ body button.rememberFilters[aria-pressed=true],#daily .dailyFilters .rememberFil
 #ideas input[type=checkbox]{width:17px;height:17px;vertical-align:middle;accent-color:#145d47}
 #ideas a{color:#125a49}
 #shareBox,#shareBox *{box-sizing:border-box}
-#shareBox{margin:auto;max-height:94dvh;overflow:auto;width:min(94vw,462px);padding:16px 19px;border:0;border-radius:18px;background:#fff;color:#133e32}
-#shareBox::backdrop{background:#0b291fc0}
+#shareBox{margin:auto;max-height:94dvh;overflow:auto;width:min(94vw,462px);padding:12px 17px 14px;border:0;border-radius:22px;background:linear-gradient(155deg,#fafff6,#eaf8f5 60%,#fff);color:#133e32;box-shadow:0 16px 64px #041b2455}
+#shareBox::backdrop{background:#031c27ba;backdrop-filter:blur(6px)}
 .posterHead h2{margin:0;font-size:1.1rem;color:#173f35}
-#shareBox img{display:block;width:min(100%,39dvh);border-radius:10px;margin:10px auto;box-shadow:0 3px 16px #0e3e3118}
-.posterNav{font-size:.875rem;justify-content:center;gap:20px}
+#shareBox img{display:block;width:min(100%,max(182px,calc(70dvh - 195px)));border-radius:13px;margin:10px auto 14px;box-shadow:0 6px 20px #032c3528;touch-action:pan-y pinch-zoom}
+.posterNav{font-size:.875rem;justify-content:center;gap:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.posterNav span{min-width:6.8em;text-align:center}
+.posterNav button{padding-inline:10px}
 .posterNav button:disabled{opacity:.45}
 .shareTools{display:grid;grid-template-columns:1fr 1fr;margin-top:12px}
 #shareBox p{font-size:.84rem;color:#50695f;line-height:1.6;margin:8px 0 0;text-align:center}

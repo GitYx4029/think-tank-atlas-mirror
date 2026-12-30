@@ -2,7 +2,8 @@ import {digest} from './digest.js';
 import {todayCN} from './reading.js';
 
 const font='"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';
-const green='#103f34',mint='#d1f1da',gold='#f8ce78';
+const accents=['#C4FC54','#51EAD8','#FFAB7B'];
+const ink='#07292E',ivory='#F6FBF5';
 function tag(r){
   return r.kind==='watch'?r.due+(r.due<todayCN()?' · 已过期':' · 提醒'):r.category+' · '+r.status;
 }
@@ -32,62 +33,156 @@ export function wrapText(text,width,measure){
   if(line)lines.push(line);
   return lines;
 }
-function poster(day,picks,n){
-  const c=document.createElement('canvas'); c.width=1080;c.height=1440;
-  const ctx=c.getContext('2d');
-  const box=(x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(x,y,w,h)};
-  function flow(text,y,size,color,weight=500,width=934,x=73,paint=true){
-    ctx.font=weight+' '+size+'px '+font;ctx.fillStyle=color;ctx.textBaseline='top';
-    const lines=wrapText(text,width,t=>ctx.measureText(t).width);
-    for(const l of lines){if(paint)ctx.fillText(l,x,y);y+=Math.ceil(size*1.44)}
-    return y;
+// Longitude lines, halftone light and two satellite tracks, drawn locally so
+// a shared PNG never depends on an image server or a cross-origin font.
+function globe(g,x,y,r){
+  g.save();
+  g.translate(x,y);g.scale(r/220,r/220);g.rotate(-.36);
+  const circle=(x,y,r,fill)=>{g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=fill;g.fill()};
+  const glow=g.createRadialGradient(-60,-66,30,0,0,350);
+  glow.addColorStop(0,'#41ffbb90');glow.addColorStop(1,'#00b99c00');
+  circle(0,0,350,glow);
+  const light=g.createRadialGradient(-52,-124,4,-52,-124,315);
+  ['#e2ff75','#48ec96','#00b8a7','#096484','#043743'].forEach((c,i)=>light.addColorStop([0,.33,.61,.84,1][i],c));
+  const ring=(a,b,rot,color,w,from=0,to=2*Math.PI)=>{
+    g.beginPath();g.ellipse(0,0,a,b,rot,from,to);g.lineWidth=w;g.strokeStyle=color;g.stroke();
+  };
+  ring(325,80,-.12,'#94ffdf7a',2);
+  ring(306,111,.49,'#89fddd80',2);
+  circle(0,0,220,light);
+  g.save();g.clip();
+  for(let i=-9;i<=9;i++){
+    const t=i*Math.PI/20,ry=Math.cos(t)*220,cy=205*Math.sin(t);
+    g.beginPath();g.ellipse(0,cy,ry,ry*.36,0,0,Math.PI);
+    g.strokeStyle='#dbfff955';g.lineWidth=1.3;g.stroke();
   }
-  box(0,0,1080,1440,n?'#f4f8f5':green);
-  const ink=n?green:'#fff',sub=n?'#426958':mint;
-  ctx.save();ctx.translate(927,107);ctx.rotate(-.39);ctx.strokeStyle=n?'#c7e2d5':'#306453';ctx.lineWidth=3;
-  for(const w of [225,160,70]){ctx.beginPath();ctx.ellipse(0,0,w,225,0,0,Math.PI*2);ctx.stroke()}
-  for(const y of [-136,-70,0,70,136]){const x=Math.sqrt(225**2-y**2);ctx.beginPath();ctx.moveTo(-x,y);ctx.lineTo(x,y);ctx.stroke()}
-  ctx.restore();
-  flow('经纬   ATLAS     /     '+day.replaceAll('-','.'),74,34,sub,600);
-  const r=picks[n-1];
-  function render(scale,paint){
-    let y=185;
-    const line=(text,size,col,bold=500,gap=14)=>{
-      y=flow(text,y,Math.floor(size*scale),col,bold,934,73,paint)+gap*scale;
-    };
-    if(!n){
-      line('ESG 每日简报',88,ink,700,24);
-      line('本期精选   /   '+picks.length+' 条动态',35,gold,600,60);
-      for(const [i,item] of picks.entries()){
-        if(paint)box(73,y,934,2,'#477263');
-        y+=31*scale;
-        line('0'+(i+1)+'    '+tag(item),34,gold,600,14);
-        line(item.title,52,ink,700,44);
-      }
-    }else{
-      line(tag(r),36,'#246c53',600,25);
-      line(r.title,59,ink,700,39);
-      if(paint)box(73,y,934,2,'#c0d9cd');
-      y+=36*scale;
-      line(r.summary,39,'#27483f',400,37);
-      line('工作提示',35,'#136647',700,10);
-      line(r.impact,42,ink,600,44);
-      line('来源  /  '+r.source+'  ·  '+r.published,31,sub,500,0);
+  for(let i=-6;i<6;i++){
+    const t=i*Math.PI/12;
+    g.beginPath();
+    for(let j=0;j<=80;j++){
+      const u=j*Math.PI/80;
+      g.lineTo(220*Math.sin(u)*Math.sin(t),-205*Math.cos(u)+79*Math.sin(u)*Math.cos(t));
     }
-    return y;
+    g.stroke();
   }
-  let scale=1;
-  while(render(scale,false)>1280&&scale>.4)scale-=.025;
-  render(scale,true);
-  box(73,1312,934,2,n?'#c0d9cd':'#477263');
-  flow('仅供研究参考，政策以原文为准',1345,29,sub);
-  flow((n+1)+' / '+(picks.length+1),1340,33,ink,600,160,897);
-  return c.toDataURL('image/png');
+  for(let i=-210;i<=210;i+=7)for(let j=-210;j<=210;j+=7){
+    const z=1-(i*i+j*j)/48400;
+    if(z<=0)continue;
+    const a=.8+.7*Math.sin(.027*i+.022*j+Math.sqrt(z)*10);
+    circle(i,j,a+.4,'#cefff394');
+  }
+  g.restore();
+  ring(220,220,0,'#d2ffe299',2);
+  ring(325,80,-.12,'#dcff8e',3,0,Math.PI);
+  ring(306,111,.49,'#80fff5',2,0,Math.PI);
+  for(const [a,b,rot,t,col] of [[325,80,-.12,2.37,'#d8ff64'],[306,111,.49,1.9,'#fff']]){
+    g.save();g.rotate(rot);const px=a*Math.cos(t),py=b*Math.sin(t);
+    circle(px,py,20,col+'38');circle(px,py,9,col);g.restore();
+  }
+  g.restore();
+}
+function poster(day,picks,n,total){
+  const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1440;
+  const g=canvas.getContext('2d'),r=picks[n-1],accent=accents[n?n-1:0];
+  const pad=64,w=952;
+  function rect(x,y,width,height,color,radius=0){
+    g.fillStyle=color;
+    if(!radius){g.fillRect(x,y,width,height);return}
+    g.beginPath();
+    if(g.roundRect)g.roundRect(x,y,width,height,radius);else g.rect(x,y,width,height);
+    g.fill();
+  }
+  const setFont=(size,bold)=>{g.font=bold+' '+size+'px Arial,'+font;g.textBaseline='middle'};
+  const text=(str,x,y,size,color,bold=600)=>{
+    setFont(size,bold);g.fillStyle=color;g.fillText(str,x,y);
+  };
+  const backdrop=g.createLinearGradient(0,0,650,1440);
+  backdrop.addColorStop(0,'#063F41');backdrop.addColorStop(.42,'#04212B');backdrop.addColorStop(1,'#082F36');
+  rect(0,0,1080,1440,backdrop);
+  globe(g,952,r?79:205,r?156:215);
+  g.save();g.beginPath();g.rect(0,0,1080,r?335:440);g.clip();
+  const fade=g.createLinearGradient(0,0,0,r?225:440);
+  fade.addColorStop(0,'#05272e00');fade.addColorStop(.46,r?'#04232c99':'#04232c24');fade.addColorStop(1,'#04232c');
+  rect(0,0,1080,440,fade);g.restore();
+  // The header and footer stay in the same position on every slide.
+  g.save();g.translate(90,76);g.rotate(-.4);g.strokeStyle=accent;g.lineWidth=3;
+  for(const rad of [26,12]){g.beginPath();g.ellipse(0,0,rad,26,0,0,2*Math.PI);g.stroke()}
+  g.beginPath();g.moveTo(-26,0);g.lineTo(26,0);g.stroke();g.restore();
+  text('经纬 Atlas',132,76,40,'#ffffff',700);
+  text(day.replaceAll('-','.'),384,78,35,'#c5e7dc',500);
+  const measure=t=>g.measureText(t).width;
+  function layout(str,size,weight,width,lead=1.36){
+    setFont(size,weight);
+    let lines=wrapText(str,width,measure);
+    if(lines.length>1&&measure(lines.at(-1))<width*.27){
+      for(let k=.94;k>=.68;k-=.06){
+        const next=wrapText(str,width*k,measure);
+        if(next.length!==lines.length)break;
+        lines=next;
+      }
+    }
+    const h=Math.ceil(size*lead);
+    return {height:h*lines.length,draw(x,y,color){
+      lines.forEach((s,j)=>text(s.trim(),x,y+h*(j+.5),size,color,weight));
+    }};
+  }
+  if(!r){
+    text('ESG',60,227,114,accent,800);text('每日简报',327,224,92,'white',700);
+    text('本期精选 '+picks.length+' 条',pad,348,38,'#fff');
+    text('／  全刊 '+total+' 条',322,349,34,'#b0d7ce',400);
+    const rows=scale=>picks.map((item,i)=>{
+      const compact=picks.length===3,main=layout(item.title,Math.round((compact?53:62)*scale),700,816,1.3);
+      const meta=layout(tag(item),Math.round(33*scale),600,816);
+      const note=compact?null:layout(item.impact,Math.round(38*scale),400,816,1.45);
+      return {meta,main,note,height:meta.height+16+main.height+(note?note.height+22:0)};
+    });
+    let scale=1,blocks=rows(scale);
+    const height=()=>blocks.reduce((s,b)=>s+b.height,0);
+    while(height()+52*blocks.length>898&&scale>.38){scale-=.02;blocks=rows(scale)}
+    const gap=(898-height())/blocks.length;
+    let y=418;
+    blocks.forEach(({meta,main,note,height},i)=>{
+      rect(pad,y,w,2,'#396067');y+=gap/2;
+      text('0'+(i+1),pad-3,y+meta.height*.5+9,69,accents[i],700);
+      meta.draw(200,y,accents[i]);main.draw(200,y+meta.height+16,ivory);
+      if(note)note.draw(200,y+meta.height+main.height+38,'#bfdfdb');
+      y+=height+gap/2;
+    });
+  }else{
+    function detail(scale){
+      const block=(s,size,bold,width=w,leading)=>layout(s,Math.round(size*scale),bold,width,leading);
+      const meta=block(tag(r),35,600,665),title=block(r.title,65,700,w,1.28);
+      const body=block(r.summary,42,400,w,1.57),impact=block(r.impact,44,700,w-80,1.39);
+      const source=block('来源 · '+r.source+'   /   '+r.published,31,500);
+      const split=164+meta.height+25+title.height+56;
+      const card=impact.height+126;
+      return {meta,title,body,impact,source,split,card,end:split+54+body.height+46+card+42+source.height};
+    }
+    let scale=1,b=detail(scale);
+    while(b.end>1294&&scale>.34){scale-=.02;b=detail(scale)}
+    const {meta,title,body,impact,source,split,card}=b;
+    meta.draw(pad,164,accent);
+    title.draw(pad,189+meta.height,'white');
+    rect(0,split,1080,1500-split,ivory,42);
+    body.draw(pad,split+54,ink);
+    const y=split+54+body.height+Math.min(90,46+(1294-b.end)*.3);
+    rect(pad,y,w,card,accent,28);
+    text('工作提示',pad+40,y+53,34,ink,700);
+    impact.draw(pad+40,y+86,ink);
+    source.draw(pad,Math.min(1294-source.height,y+card+62),'#34565b');
+  }
+  const muted=r?'#416465':'#b1cfc9';
+  rect(pad,1316,w,2,r?'#bfdbd0':'#396067');
+  text('仅供研究参考，政策以原文为准',pad,1374,30,muted,500);
+  const count=picks.length+1;
+  for(let j=0;j<count;j++)rect(678+j*54,1369,44,9,j===n?(r?'#00675e':accent):(r?'#bfd6d1':'#396067'),4);
+  text((n+1)+' / '+count,927,1374,35,r?ink:'white',700);
+  return canvas.toDataURL('image/png');
 }
 export function openShare(issue,onAction){
   const {link,picks,note}=shareData(issue,location.href);
   const el=document.createElement('dialog');el.id='shareBox';el.setAttribute('aria-labelledby','posterTitle');
-  el.innerHTML=`<div class="posterHead"><h2 id="posterTitle">分享本期简报</h2><button aria-label="关闭分享">×</button></div>
+  el.innerHTML=`<div class="posterHead"><h2 id="posterTitle">分享简报</h2><button aria-label="关闭分享">×</button></div>
     <img alt="本期简报封面"><div class="posterNav"><button>上一张</button><span aria-live="polite"></span><button>下一张</button></div>
     <div class="shareTools"><a class="saveArt">保存本张</a><button data-copy="note">复制配文</button><button data-copy="link">复制本期链接</button><button id="nativeShare">分享链接</button></div>
     <p role="status">长按图片也可保存。配文含来源，链接固定到本期。</p><textarea hidden readonly aria-label="手动复制"></textarea>`;
@@ -98,16 +193,30 @@ export function openShare(issue,onAction){
   function show(i){
     index=i;
     prev.disabled=!i;next.disabled=i===picks.length;
-    $('.posterNav span').textContent=(i+1)+' / '+(picks.length+1);
+    $('.posterNav span').textContent=(i?'精选 '+i:'封面')+'  ·  '+(i+1)+' / '+(picks.length+1);
     $('textarea').hidden=true;
     img.alt=i?picks[i-1].title:'ESG 每日简报 · '+issue.day;
     save.download='Atlas-'+issue.day+'-0'+(i+1)+'.png';
-    try{save.href=img.src=poster(issue.day,picks,i);status.textContent='长按图片也可保存。配文含来源，链接固定到本期。'}
+    try{save.href=img.src=poster(issue.day,picks,i,issue.items.length);status.textContent='长按图片也可保存。配文含来源，链接固定到本期。'}
     catch{save.removeAttribute('href');img.removeAttribute('src');status.textContent='当前浏览器无法生成图片，可复制配文或链接。'}
   }
   $('.posterHead button').onclick=()=>el.close();
   el.onclose=()=>el.remove();
   prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
+  let touch;
+  img.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+  img.addEventListener('touchend',e=>{
+    if(!touch)return;
+    const end=e.changedTouches[0],dx=end.clientX-touch.clientX,dy=end.clientY-touch.clientY;
+    touch=null;
+    const to=index-Math.sign(dx);
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.6&&to>=0&&to<=picks.length)show(to);
+  },{passive:true});
+  el.addEventListener('keydown',e=>{
+    if(e.target.tagName==='TEXTAREA')return;
+    if(e.key==='ArrowLeft'&&index)show(index-1);
+    if(e.key==='ArrowRight'&&index<picks.length)show(index+1);
+  });
   save.onclick=()=>{if(save.hasAttribute('href'))onAction()};
   for(const b of el.querySelectorAll('[data-copy]'))b.onclick=async()=>{
     const str=b.dataset.copy==='link'?link:note;
