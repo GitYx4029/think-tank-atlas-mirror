@@ -5,7 +5,7 @@ const font='"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';
 const accents=['#C4FC54','#51EAD8','#FFAB7B'];
 const ink='#07292E',ivory='#F6FBF5';
 function tag(r){
-  return r.kind==='watch'?r.due+(r.due<todayCN()?' · 已过期':' · 提醒'):(r.kind==='backfill'?'补录 · ':'')+r.category+' · '+r.status;
+  return r.kind==='watch'?r.due+(r.due<todayCN()?' · 已过期':' · 提醒'):r.category+' · '+r.status;
 }
 export function shareData(issue,href){
   const link=new URL(href);

@@ -81,7 +81,6 @@ body button.rememberFilters[aria-pressed=true],#daily .dailyFilters .rememberFil
 #guideBody dl>div{display:grid;grid-template-columns:7em minmax(0,1fr);padding:13px 0;border-top:1px solid #dae6df;gap:4px 12px}
 #guideBody dt{font-weight:650;color:#205947}
 #guideBody dd{margin:0;color:#334e45;max-width:52em}
-#daily .lateTag{color:#795113;background:#fff1d6;border-radius:5px;padding:1px 7px;font-weight:600}
 #daily .watchList{margin:22px 0 10px;padding:14px 18px 4px;border-radius:10px;background:#f0f6fa}
 #daily .watchList h3{font-size:1.08rem;margin:0;color:#234863}
 #daily .dueDate{font-variant-numeric:tabular-nums;color:#22557b}

@@ -1,4 +1,4 @@
-import {digest,backfill} from './digest.js';
+import {digest} from './digest.js';
 import {preferences} from './preferences.js';
 import {esc,todayCN} from './reading.js';
 import {openShare} from './brief-share.js';
@@ -16,7 +16,7 @@ const dayLabel=day=>new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',ye
 const url=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function dailyCard(r,day){
   const id=day+':'+r.key;
-  return `<article class="dailyRow"><div class="dailyMeta">${r.kind==='watch'?`<strong class="dueDate">${esc(r.due)}${r.due<todayCN()?' · 已过期':''}</strong>`:(r.focus?'<strong class="focusLabel">重点</strong>':'')+(backfill(r,day)?'<span class="lateTag">补录</span>':'')}<b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
+  return `<article class="dailyRow"><div class="dailyMeta">${r.kind==='watch'?`<strong class="dueDate">${esc(r.due)}${r.due<todayCN()?' · 已过期':''}</strong>`:(r.focus?'<strong class="focusLabel">重点</strong>':'')}<b>${esc(r.category)}</b><span>${esc(r.source)}</span><time>原文 ${esc(r.published)}</time></div>
     <details class="dailyDetail" ${mode==='full'?'open':''}><summary><span>${esc(r.title)}</span></summary>
     <p class="dailyOriginal">${esc(r.original)}</p><p><b>${esc(r.status)}</b>　${esc(r.summary)}</p>
     ${r.focus&&r.rationale?`<p><b>入选理由</b>　${esc(r.rationale)}</p>`:''}
@@ -25,7 +25,7 @@ function dailyCard(r,day){
 }
 function shortCard({item:r,kind},day){
   const watch=kind==='watch';
-  const label=watch?'提醒':r.focus?(kind==='backfill'?'重点 · 补录':'重点'):kind==='backfill'?'补录':'';
+  const label=watch?'提醒':r.focus?'重点':'';
   const stamp=watch?r.due+(r.due<todayCN()?' · 已过期':''):(r.published.slice(0,4)===day.slice(0,4)?r.published.slice(5):r.published);
   return `<article class="shortItem ${r.focus?'isFocus':kind}">
     <details class="dailyDetail">

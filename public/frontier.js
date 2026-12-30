@@ -158,7 +158,7 @@ function wireReading(){
 function options(id,values,allLabel='全部'){$(id).innerHTML=`<option value="全部">${esc(allLabel)}</option>`+uniq(values).map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}
 function typeClass(r){const tone=themeTone[r.themes?.[0]]||'sustainability';return r.content_type==='政策与监管'?'policy':tone==='ai'?'tech':tone}
 function tags(r){return [r.content_type,...(r.themes||[])].map(t=>`<span>${esc(t)}</span>`).join('')}
-function displayDate(r){const updated=r.change_type==='实质更新';return `${updated?'更新':'发布'} ${esc(updated?(r.event_date_display||r.event_date||r.published_at):(r.date_display||r.published_at))}${r.change_type==='补录'?' · 补录':''}`}
+function displayDate(r){const updated=r.change_type==='实质更新';return `${updated?'更新':'发布'} ${esc(updated?(r.event_date_display||r.event_date||r.published_at):(r.date_display||r.published_at))}`}
 function contentCard(r){
   const related=readingLinks(r);
   return `<article id="entry-${esc(r.id)}" class="hubContentCard hub-${typeClass(r)}" tabindex="-1"><div class="hubCardMeta"><a href="#source/${encodeURIComponent(r.source_id)}">${esc(r.institute)}</a><span>${displayDate(r)}</span></div><div class="hubTags">${tags(r)}</div><h3>${storyLink(r)}</h3><p class="hubCardSummary">${esc(r.summary)}</p><details class="hubEntryDetails"><summary>展开简介</summary><p class="hubOriginal">原文标题：${esc(r.original_title)}</p><p>${esc(r.summary)}</p>${r.why_it_matters?`<p class="hubWhy"><b>为何值得关注</b>${esc(r.why_it_matters)}</p>`:''}${related?`<div class="hubRelated">${related}</div>`:''}</details><a class="hubOriginalLink" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">官方原文</a>${controls(r.id,r.title,r.url)}</article>`;
