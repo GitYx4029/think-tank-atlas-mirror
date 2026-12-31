@@ -1,3 +1,6 @@
+import {createDailyReader} from './daily-feed.js';
+const readDaily=createDailyReader();
+let archiveView=false;
 import {digest} from './digest.js';
 import {preferences} from './preferences.js';
 import {esc,todayCN} from './reading.js';
@@ -55,7 +58,7 @@ function draw(){
   const list=rows=>rows.map(r=>dailyCard(r,day)).join('');
   const totalReminders=items.filter(r=>r.kind==='watch').length;
   const vote=voteFor(day);
-  const heading=day===todayCN()?'今日简报':day!==days[0]?'往期简报':'最近一期';
+  const heading=archiveView?'简报存档':day===todayCN()?'今日简报':day!==days[0]?'往期简报':'最近一期';
   const info=[(items.length-totalReminders)+' 条资讯'+(focusCount?'（重点 '+focusCount+' 条）':''),totalReminders?totalReminders+' 项提醒':''].filter(Boolean).join(' · ');
   panel.classList.toggle('shortMode',short);
   panel.dataset.day=day;
@@ -72,6 +75,10 @@ function draw(){
       `<nav class="dailyFilters" aria-label="筛选日报">${['',...cats].map(c=>`<button data-category="${esc(c)}" aria-pressed="${c===category}">${esc(c||'全部')} ${c?items.filter(r=>r.category===c).length:items.length}</button>`).join('')}<button id="readMode">${mode==='full'?'收起全部':'展开全部'}</button></nav>
       ${news.length?`<div class="dayList">${list(news)}</div>`:''}
       ${reminders.length?`<section class="watchList"><h3>持续关注</h3><div class="dayList">${list(reminders)}</div></section>`:''}`}`;
+  if(archiveView){
+    panel.insertAdjacentHTML('afterbegin','<p role="status" class="dailyError">实时数据暂不可用，显示 '+day+' 存档，可能缺少后续更新。<button type="button">重试</button></p>');
+    panel.querySelector('.dailyError button').onclick=()=>loadDaily();
+  }
   if(items.length){
     panel.querySelector('#shareIssue').onclick=()=>openShare(issue,()=>track('share',day,'daily'));
     panel.insertAdjacentHTML('beforeend',`<aside class="readerAsk">
@@ -154,36 +161,38 @@ export async function loadDaily(selection){
   if(prior){prior.disabled=true;prior.setAttribute('aria-busy','true')}
   else panel.textContent='正在读取简报…';
   try{
-    const get=async path=>{
-      const res=await fetch('/data/daily/'+path+'.json',{cache:'no-store'});
-      if(!res.ok)throw Error('日报读取失败');
-      return res.json();
-    };
-    const index=await get('index');
-    const current=index.find(r=>r.day===target)||index[0];
-    if(!current||!/^\d{4}-\d\d-\d\d$/.test(current.day))throw Error();
-    const edition=await get(current.day);
-    if(edition.day!==current.day||edition.items.length!==current.count)throw Error();
-    const data={days:index.map(r=>r.day),editions:[edition]};
+    const data=await readDaily(target);
     if(!data.editions.length)throw Error();
     const issue=data.editions.find(e=>e.day===target)||data.editions[0];
     if(selection&&issue.day!==selection)throw Error();
+    const changed=archiveView!==data.offline;
+    archiveView=data.offline;
     days=data.days||data.editions.map(e=>e.day);
-    if(selection||JSON.stringify(issue)!==JSON.stringify(editions[0])||!panel.querySelector('.dayHead')||panel.querySelector('.dailyError')){
+    if(changed||selection||JSON.stringify(issue)!==JSON.stringify(editions[0])||!panel.querySelector('.dayHead')||panel.querySelector('.dailyError')){
       editions=[issue];chooseEdition(0);
       document.dispatchEvent(new CustomEvent('atlas-edition'));
     }
-    if(!data.offline&&(selection||target&&issue.day!==target)){
-      if(issue.day===days[0])address.searchParams.delete('day');
+    if(selection){
+      if(!data.offline&&issue.day===days[0])address.searchParams.delete('day');
       else address.searchParams.set('day',issue.day);
       history.replaceState(history.state,'',address);
     }
-    if(data.offline)panel.insertAdjacentHTML('afterbegin','<p class="dailyError">暂时无法同步最新一期，下方为存档。</p>');
+
   }catch{
     panel.querySelector('.dailyError')?.remove();
     if(!prior)panel.innerHTML='';
     panel.insertAdjacentHTML('afterbegin','<p class="dailyError">简报暂时无法加载。<button type="button">重新加载</button></p>');
     panel.querySelector('.dailyError button').onclick=()=>loadDaily(selection);
+    if(target&&!prior){
+      const latest=document.createElement('button');
+      latest.textContent='查看最近一期';
+      latest.onclick=()=>{
+        address.searchParams.delete('day');
+        history.replaceState(history.state,'',address);
+        loadDaily();
+      };
+      panel.querySelector('.dailyError').append(latest);
+    }
   }finally{
     if(prior){prior.disabled=false;prior.removeAttribute('aria-busy')}
     pending=false;
