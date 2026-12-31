@@ -1,23 +1,66 @@
-import {digest} from './digest.js';
-import {todayCN} from './reading.js';
-
 const font='"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';
 const accents=['#C4FC54','#51EAD8','#FFAB7B'];
 const ink='#07292E',ivory='#F6FBF5';
-function tag(r){
-  return r.kind==='watch'?r.due+(r.due<todayCN()?' · 已过期':' · 提醒'):r.category+' · '+r.status;
+
+// A story's jurisdiction takes precedence over the publisher's location.
+// Ambiguous or global items stay available in the optional international section.
+export function regionOf(item){
+  const title=item.title||'', source=item.source||'';
+  const cn=/中国|内地|我国|香港|澳门|台湾|港交所|港证监|沪深|沪市|深市|北交所|证监会|交易商协会|发改委|发展改革委|生态环境部|工信部|工业和信息化部|人民银行|^财政部|^商务部|^国务院|市场监管总局|国家能源局|^农发行|^A\s*股|北京|上海|广东|深圳|广州|HKEX|HKMA/i;
+  const west=/欧洲|欧盟|欧美|欧委会|欧元区|欧央行|英国|英格兰|威尔士|苏格兰|北爱尔兰|爱尔兰|法国|德国|荷兰|丹麦|西班牙|意大利|希腊|比利时|瑞典|芬兰|挪威|冰岛|葡萄牙|卢森堡|波兰|捷克|奥地利|匈牙利|瑞士|罗马尼亚|鹿特丹|美国|北美|加州|加利福尼亚|纽约州|加拿大|输欧|对欧出口|输美|美联储|美证监|欧银|EFRAG|EUROBAT|\b(?:EU|UK|USA?|ESRS|CSRD|CBAM|CSDDD|EUDR|EBA|ESMA|ECB|SEC|FCA|FRC|EPA|CARB)\b/i;
+  const other=/澳大利亚|澳洲|新西兰|印度|巴西|日本|韩国|墨西哥|南非|巴基斯坦|印度尼西亚|新加坡|越南|泰国|东南亚|非洲/;
+  for(const field of [title,source]){
+    if(other.test(field)&&!west.test(field)&&!cn.test(field))return '国际及其他';
+    if(cn.test(field))return '国内';
+    if(west.test(field))return '欧美';
+  }
+  let host='';
+  try{host=new URL(item.url).hostname.toLowerCase()}catch{}
+  if(/\.(cn|hk|mo|tw)$/.test(host)||/^(cn|hk|tw|mo)-/.test(item.key))return '国内';
+  if(/\.(gov|us|ca|eu|uk|de|fr|nl|ch|es|be|at|ie|it|se|dk|pl|no|fi|pt)$/.test(host)||
+     /^(us|uk|gb|ca|eu|fr|de|nl|es|it|ch|dk|eib|eurobat|amf)-/.test(item.key))return '欧美';
+  return '国际及其他';
 }
-export function shareData(issue,href){
+
+// Use a whole factual sentence. Keep qualifications intact, and label analysis
+// separately when a summary has no compact standalone sentence.
+export function keyPoint(item){
+  const sentences=(item.summary||'').match(/[^。！？]+[。！？]?/gu)||[];
+  const facts=sentences.map(s=>s.trim()).filter(s=>s.length>=10&&s.length<=74&&
+    !/^(前两项|上述|其中|其余|后者|前者|分别|此外|相比之下|与此同时|另有|据此|相较|由此|但|而|这意味着)/.test(s)&&
+    !/(?:日公开|日公布|日刊登|日刊登公报|更新指引|日发布|日公告|日签署|日成文|次日生效)。?$/.test(s)&&
+    s.replace(/。$/,'')!==item.title);
+  const fact=facts.find(s=>/不禁止|自愿实施|不适用|不涉及实际付款/.test(s))||
+    facts.find(s=>/须|允许|不得|适用于|不涉及|不低于|取代|豁免|排除|仍需|占比|环比|同比|环降|原要求|补助|测试|生效|施行|截止/.test(s))||facts[0];
+  if(fact)return {label:'要点',text:fact};
+  if(item.impact)return {label:'影响',text:item.impact};
+  return {label:'进展',text:item.status||item.summary||item.source||''};
+}
+function tag(r){
+  return r.kind==='watch'?'提醒日 '+r.due:r.status;
+}
+export function shareData(issue,href,includeOther=false){
   const link=new URL(href);
   link.search='?day='+issue.day+'&src=share';
   link.hash='daily';
-  const rows=digest(issue).map(x=>x.item);
-  const leads=rows.filter(r=>r.focus);
-  const picks=(leads.length?leads:rows).slice(0,3);
-  const note=['ESG 简报｜'+issue.day,...picks.map((r,i)=>
-    (i+1)+'｜'+r.title+'\n'+tag(r)+'\n'+r.impact+'\n来源 · '+r.source+'（'+r.published+'）'),
-    '你工作中更需要政策到期提醒，还是按行业整理的行动清单？','经纬 Atlas · 仅供研究参考','#ESG #可持续发展'].join('\n\n');
-  return {picks,note,link:link.href};
+  const buckets=new Map(['国内','欧美','国际及其他'].map(key=>[key,[]]));
+  for(const item of issue.items)buckets.get(regionOf(item)).push(item);
+  const optional=!!(buckets.get('国际及其他').length&&buckets.get('国际及其他').length<issue.items.length);
+  const groups=[];
+  const rank=r=>r.kind==='watch'?5:({S:0,A:1,B:2,C:3}[r.grade]??4);
+  for(const [name,rows] of buckets){
+    if(!rows.length||(optional&&name==='国际及其他'&&!includeOther))continue;
+    rows.sort((a,b)=>rank(a)-rank(b)||(a.kind==='watch'?a.due.localeCompare(b.due):
+       (b.reach||0)-(a.reach||0)||b.published.localeCompare(a.published)));
+    groups.push({name,rows});
+  }
+  const picks=groups.flatMap(g=>g.rows);
+  const note=['经纬 Atlas · ESG 每日简报｜'+issue.day,...groups.map(({name,rows})=>
+    '【'+name+'】\n'+rows.map(r=>{
+      const point=keyPoint(r);
+      return r.category+' · '+r.published+' 发布\n'+r.title+'\n'+point.label+'｜'+point.text+'\n'+r.source+' · '+tag(r);
+    }).join('\n\n')),'仅供研究参考，政策以原文为准。',link.href].join('\n\n');
+  return {groups,picks,note,link:link.href,optional};
 }
 // Keep dates, numbers and short English terms together. Attach punctuation
 // to its neighbour before measuring so a closing mark cannot start a line.
@@ -35,10 +78,10 @@ export function wrapText(text,width,measure){
   return lines;
 }
 // Flat graticule with a charted route. Keep the title area clear at all sizes.
-function atlasMark(g,detail){
+function atlasMark(g){
   g.save();
-  g.translate(detail?965:940,detail?76:194);
-  const scale=detail ? .53 : 1;
+  g.translate(965,76);
+  const scale=.53;
   g.scale(scale,scale);
   g.rotate(-.30);
   g.beginPath();g.arc(0,0,171,0,2*Math.PI);
@@ -59,148 +102,146 @@ function atlasMark(g,detail){
   }
   g.restore();
 }
-function poster(day,picks,n,total){
-  const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1440;
-  const g=canvas.getContext('2d'),r=picks[n-1],accent=accents[n?n-1:0];
-  const pad=64,w=952;
+export function poster(day,groups){
+  const canvas=document.createElement('canvas'),g=canvas.getContext('2d');
+  const pad=52,w=976;
+  const setFont=(size,weight)=>{g.font=weight+' '+size+'px Arial,'+font;g.textBaseline='middle'};
+  const measure=s=>g.measureText(s).width;
   function rect(x,y,width,height,color,radius=0){
     g.fillStyle=color;
-    if(!radius){g.fillRect(x,y,width,height);return}
-    g.beginPath();
-    if(g.roundRect)g.roundRect(x,y,width,height,radius);else g.rect(x,y,width,height);
-    g.fill();
+    if(!radius||!g.roundRect){g.fillRect(x,y,width,height);return}
+    g.beginPath();g.roundRect(x,y,width,height,radius);g.fill();
   }
-  const setFont=(size,bold)=>{g.font=bold+' '+size+'px Arial,'+font;g.textBaseline='middle'};
-  const text=(str,x,y,size,color,bold=600)=>{
-    setFont(size,bold);g.fillStyle=color;g.fillText(str,x,y);
-  };
-  const backdrop=g.createLinearGradient(0,0,650,1440);
-  backdrop.addColorStop(0,'#063F41');backdrop.addColorStop(.42,'#04212B');backdrop.addColorStop(1,'#082F36');
-  rect(0,0,1080,1440,backdrop);
-  atlasMark(g,!!r);
-  // The header and footer stay in the same position on every slide.
-  g.save();g.translate(90,76);g.rotate(-.4);g.strokeStyle=accent;g.lineWidth=3;
-  for(const rad of [26,12]){g.beginPath();g.ellipse(0,0,rad,26,0,0,2*Math.PI);g.stroke()}
-  g.beginPath();g.moveTo(-26,0);g.lineTo(26,0);g.stroke();g.restore();
-  text('经纬 Atlas',132,76,40,'#ffffff',700);
-  text(day.replaceAll('-','.'),384,78,35,'#c5e7dc',500);
-  const measure=t=>g.measureText(t).width;
-  function layout(str,size,weight,width,lead=1.36){
+  function text(str,x,y,size,color,weight=600){
+    setFont(size,weight);g.fillStyle=color;g.fillText(str,x,y);
+  }
+  function block(s,size,weight,lineHeight,width=w){
     setFont(size,weight);
-    let lines=wrapText(str,width,measure);
-    if(lines.length>1&&measure(lines.at(-1))<width*.27){
-      for(let k=.94;k>=.68;k-=.06){
-        const next=wrapText(str,width*k,measure);
+    let lines=wrapText(s,width,measure);
+    if(lines.length>1&&measure(lines.at(-1))<width*.23){
+      for(let k=.94;k>=.65;k-=.06){
+        const next=wrapText(s,width*k,measure);
         if(next.length!==lines.length)break;
         lines=next;
       }
     }
-    const h=Math.ceil(size*lead);
-    return {height:h*lines.length,draw(x,y,color){
-      lines.forEach((s,j)=>text(s.trim(),x,y+h*(j+.5),size,color,weight));
+    return {height:lineHeight*lines.length,draw(x,y,color){
+      lines.forEach((l,j)=>text(l.trim(),x,y+(j+.5)*lineHeight,size,color,weight));
     }};
   }
-  if(!r){
-    text('ESG',60,227,114,accent,800);text('每日简报',327,224,92,'white',700);
-    text((picks[0].focus?'本期重点 ':'本期速览 ')+picks.length+' 条',pad,348,38,'#fff');
-    text('／  全刊 '+total+' 条',322,349,34,'#b0d7ce',400);
-    const rows=scale=>picks.map((item,i)=>{
-      const compact=picks.length===3,main=layout(item.title,Math.round((compact?53:62)*scale),700,816,1.3);
-      const meta=layout(tag(item),Math.round(33*scale),600,816);
-      const note=compact?null:layout(item.impact,Math.round(38*scale),400,816,1.45);
-      return {meta,main,note,height:meta.height+16+main.height+(note?note.height+22:0)};
+  const sections=groups.map(({name,rows})=>{
+    const [color,pale]=({'国内':['#006958','#ddf7ed'],'欧美':['#204DB6','#e6efff'],'国际及其他':['#7539a5','#f1e7ff']})[name];
+    const entries=rows.map(r=>{
+      const point=keyPoint(r);
+      const title=block(r.title,46,700,59);
+      const note=block(point.text,38,400,51,w-104);
+      const label=r.category+(r.kind==='watch'?'  ·  提醒日 '+r.due:'');
+      const meta=block(label,33,600,46,w-350);
+      return {r,title,note,meta,label:point.label,height:meta.height+title.height+note.height+71};
     });
-    let scale=1,blocks=rows(scale);
-    const height=()=>blocks.reduce((s,b)=>s+b.height,0);
-    while(height()+52*blocks.length>898&&scale>.38){scale-=.02;blocks=rows(scale)}
-    const gap=(898-height())/blocks.length;
-    let y=418;
-    blocks.forEach(({meta,main,note,height},i)=>{
-      rect(pad,y,w,2,'#396067');y+=gap/2;
-      text('0'+(i+1),pad-3,y+meta.height*.5+9,69,accents[i],700);
-      meta.draw(200,y,accents[i]);main.draw(200,y+meta.height+16,ivory);
-      if(note)note.draw(200,y+meta.height+main.height+38,'#bfdfdb');
-      y+=height+gap/2;
-    });
-  }else{
-    function detail(scale){
-      const block=(s,size,bold,width=w,leading)=>layout(s,Math.round(size*scale),bold,width,leading);
-      const meta=block(tag(r),35,600,665),title=block(r.title,65,700,w,1.28);
-      const body=block(r.summary,42,400,w,1.57),impact=block(r.impact,44,700,w-80,1.39);
-      const source=block('来源 · '+r.source+'   /   '+r.published,31,500);
-      const split=164+meta.height+25+title.height+56;
-      const card=impact.height+126;
-      return {meta,title,body,impact,source,split,card,end:split+54+body.height+46+card+42+source.height};
+    return {name,color,pale,entries};
+  });
+  const height=258+sections.reduce((h,s)=>h+100+s.entries.reduce((n,e)=>n+e.height,0),0)+122;
+  // Fit older mobile canvas limits before allocating. Never crop a row.
+  const scale=Math.min(1,15600/height,Math.sqrt(14500000/(1080*height)));
+  canvas.width=Math.floor(1080*scale);canvas.height=Math.ceil(height*scale);
+  g.scale(scale,scale);
+  rect(0,0,1080,height,'white');
+  rect(0,0,1080,258,ink);
+  atlasMark(g);
+  text('经纬 Atlas',pad,63,41,accents[0],700);
+  text(day.replaceAll('-','.'),345,64,38,'#C9E7E3',500);
+  text('ESG 每日简报',pad-3,164,83,ivory,700);
+  const count=sections.reduce((n,s)=>n+s.entries.length,0);
+  const total=count+' 条';
+  setFont(39,700);
+  text(total,1080-pad-measure(total),202,39,accents[0],700);
+  let y=258;
+  for(const {name,color,pale,entries} of sections){
+    rect(0,y,1080,100,pale);
+    rect(0,y,14,100,color);
+    text(name,pad,y+50,47,color,700);
+    const n=entries.length+' 条';
+    setFont(34,600);
+    text(n,1080-pad-measure(n),y+51,34,color);
+    y+=100;
+    for(const {r,meta,title,note,label,height} of entries){
+      meta.draw(pad,y+24,color);
+      const date='发布 '+r.published.replaceAll('-','.');
+      setFont(33,500);
+      text(date,1080-pad-measure(date),y+47,33,'#4a6270',500);
+      title.draw(pad,y+meta.height+32,ink);
+      const top=y+meta.height+title.height+43;
+      rect(pad,top+2,88,47,pale,8);
+      text(label,pad+10,top+26,33,color);
+      note.draw(pad+104,top,'#324c58');
+      y+=height;
+      rect(pad,y-2,w,2,'#dbe6e9');
     }
-    let scale=1,b=detail(scale);
-    while(b.end>1294&&scale>.34){scale-=.02;b=detail(scale)}
-    const {meta,title,body,impact,source,split,card}=b;
-    meta.draw(pad,164,accent);
-    title.draw(pad,189+meta.height,'white');
-    rect(0,split,1080,1500-split,ivory,42);
-    body.draw(pad,split+54,ink);
-    const y=split+54+body.height+Math.min(90,46+(1294-b.end)*.3);
-    rect(pad,y,w,card,accent,28);
-    text('工作提示',pad+40,y+53,34,ink,700);
-    impact.draw(pad+40,y+86,ink);
-    source.draw(pad,Math.min(1294-source.height,y+card+62),'#34565b');
   }
-  const muted=r?'#416465':'#b1cfc9';
-  rect(pad,1316,w,2,r?'#bfdbd0':'#396067');
-  text('仅供研究参考，政策以原文为准',pad,1374,30,muted,500);
-  const count=picks.length+1;
-  for(let j=0;j<count;j++)rect(678+j*54,1369,44,9,j===n?(r?'#00675e':accent):(r?'#bfd6d1':'#396067'),4);
-  text((n+1)+' / '+count,927,1374,35,r?ink:'white',700);
-  return canvas.toDataURL('image/png');
+  rect(0,y,1080,122,ink);
+  text('经纬 Atlas',pad,y+60,39,accents[0],700);
+  text('仅供研究参考，政策以原文为准',535,y+61,33,ivory,500);
+  const png=canvas.toDataURL('image/png');
+  if(!png.startsWith('data:image/png'))throw Error('PNG unavailable');
+  return png;
 }
 export function openShare(issue,onAction){
-  const {link,picks,note}=shareData(issue,location.href);
   const el=document.createElement('dialog');el.id='shareBox';el.setAttribute('aria-labelledby','posterTitle');
-  el.innerHTML=`<div class="posterHead"><h2 id="posterTitle">分享简报</h2><button aria-label="关闭分享">×</button></div>
-    <img alt="本期简报封面"><div class="posterNav"><button>上一张</button><span aria-live="polite"></span><button>下一张</button></div>
-    <div class="shareTools"><a class="saveArt">保存本张</a><button data-copy="note">复制配文</button><button data-copy="link">复制本期链接</button><button id="nativeShare">分享链接</button></div>
-    <p role="status">长按图片也可保存。配文含来源，链接固定到本期。</p><textarea hidden readonly aria-label="手动复制"></textarea>`;
+  el.innerHTML=`<div class="posterHead"><h2 id="posterTitle">分享本期长图</h2><button aria-label="关闭分享">×</button></div>
+    <div class="shareScope"><span aria-live="polite"></span><label><input type="checkbox">含国际及其他</label></div>
+    <div class="posterScroll" tabindex="0" role="region" aria-label="长图预览"><img alt="本期简报长图"></div>
+    <div class="shareTools"><a class="saveArt">保存长图</a><button id="nativeShare">分享长图</button><button data-copy="note">复制配文</button><button data-copy="link">复制本期链接</button></div>
+    <p role="status"></p><textarea hidden readonly aria-label="手动复制"></textarea>`;
   document.body.append(el);
-  const $=s=>el.querySelector(s),status=$('[role=status]'),img=$('img'),save=$('a');
-  const [prev,next]=el.querySelectorAll('.posterNav button');
-  let index=0;
-  function show(i){
-    index=i;
-    prev.disabled=!i;next.disabled=i===picks.length;
-    $('.posterNav span').textContent=(i?(picks[0].focus?'重点 ':'速览 ')+i:'封面')+'  ·  '+(i+1)+' / '+(picks.length+1);
+  const $=s=>el.querySelector(s),status=$('[role=status]'),img=$('img'),save=$('a'),scope=$('input'),native=$('#nativeShare');
+  let data,file,objectUrl;
+  function release(){
+    if(objectUrl)URL.revokeObjectURL(objectUrl);
+    objectUrl=null;
+  }
+  function show(){
+    data=shareData(issue,location.href,scope.checked);
+    $('.shareScope label').hidden=!data.optional;
+    const summary=data.groups.map(g=>g.name+' '+g.rows.length+' 条').join('  ·  ');
+    $('.shareScope span').textContent=summary;
     $('textarea').hidden=true;
-    img.alt=i?picks[i-1].title:'ESG 每日简报 · '+issue.day;
-    save.download='Atlas-'+issue.day+'-0'+(i+1)+'.png';
-    try{save.href=img.src=poster(issue.day,picks,i,issue.items.length);status.textContent='长按图片也可保存。配文含来源，链接固定到本期。'}
-    catch{save.removeAttribute('href');img.removeAttribute('src');status.textContent='当前浏览器无法生成图片，可复制配文或链接。'}
+    img.alt=issue.day+' ESG 每日简报，'+summary+'。'+data.picks.map(r=>r.title).join('。');
+    save.download='Atlas-'+issue.day+'.png';
+    release();file=null;
+    img.removeAttribute('src');save.removeAttribute('href');
+    try{
+      save.href=img.src=poster(issue.day,data.groups);
+      $('.posterScroll').scrollTop=0;
+      status.textContent='上下滑动预览，长按图片也可保存。';
+      const binary=atob(img.src.split(',')[1]),bytes=new Uint8Array(binary.length);
+      for(let i=0;i<bytes.length;i++)bytes[i]=binary.charCodeAt(i);
+      const png=new File([bytes],save.download,{type:'image/png'});
+      objectUrl=URL.createObjectURL(png);
+      save.href=objectUrl;
+      if(navigator.canShare&&navigator.share&&navigator.canShare({files:[png]}))file=png;
+    }catch{
+      if(!img.hasAttribute('src')){
+        status.textContent='当前浏览器无法生成长图，可复制配文或本期链接。';
+      }
+    }
+    native.hidden=!navigator.share;
+    native.textContent=file?'分享长图':'分享链接';
+    save.style.gridColumn=native.hidden?'1/-1':'auto';
   }
   $('.posterHead button').onclick=()=>el.close();
-  el.onclose=()=>el.remove();
-  prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
-  let touch;
-  img.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
-  img.addEventListener('touchend',e=>{
-    if(!touch)return;
-    const end=e.changedTouches[0],dx=end.clientX-touch.clientX,dy=end.clientY-touch.clientY;
-    touch=null;
-    const to=index-Math.sign(dx);
-    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.6&&to>=0&&to<=picks.length)show(to);
-  },{passive:true});
-  el.addEventListener('keydown',e=>{
-    if(e.target.tagName==='TEXTAREA')return;
-    if(e.key==='ArrowLeft'&&index)show(index-1);
-    if(e.key==='ArrowRight'&&index<picks.length)show(index+1);
-  });
+  el.onclose=()=>{release();el.remove()};
+  scope.onchange=show;
   save.onclick=()=>{if(save.hasAttribute('href'))onAction()};
   for(const b of el.querySelectorAll('[data-copy]'))b.onclick=async()=>{
-    const str=b.dataset.copy==='link'?link:note;
-    try{await navigator.clipboard.writeText(str);status.textContent='已复制'+(str===link?'本期链接':'配文');onAction()}
+    const isLink=b.dataset.copy==='link',str=isLink?data.link:data.note;
+    try{await navigator.clipboard.writeText(str);status.textContent='已复制'+(isLink?'本期链接':'配文');onAction()}
     catch{const t=$('textarea');t.hidden=false;t.value=str;t.focus();t.select();status.textContent='请长按下方文字复制。'}
   };
-  if(!navigator.share){$('#nativeShare').remove();$('.shareTools [data-copy=link]').style.gridColumn='1/-1'}
-  else $('#nativeShare').onclick=async()=>{
-    try{await navigator.share({title:'经纬 Atlas · '+issue.day,text:picks[0].title,url:link});onAction()}
-    catch(e){if(e.name!=='AbortError')status.textContent='请改用复制本期链接。'}
+  native.onclick=async()=>{
+    const title='经纬 Atlas · '+issue.day;
+    try{await navigator.share(file?{title,files:[file]}:{title,url:data.link});onAction()}
+    catch(e){if(e.name!=='AbortError')status.textContent='可改用保存长图或复制本期链接。'}
   };
-  show(0);el.showModal();
+  show();el.showModal();
 }
