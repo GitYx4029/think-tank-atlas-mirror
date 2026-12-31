@@ -270,6 +270,121 @@
       "theme": "可持续金融"
     },
     {
+      "id": "research-msci-amoc-planetary-boundaries-20261216",
+      "source_id": "msci",
+      "institute": "MSCI Institute",
+      "published_at": "2026-12-16",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "将气候临界点和行星边界压力映射到投资组合",
+      "original_title": "What tipping points and planetary boundaries mean for portfolios",
+      "summary": "MSCI Institute介绍两项Exeter学者研究：一项将AMOC崩溃情景映射到近1万处、价值3.4亿欧元的欧洲商业地产，约4,500处可估算面积的资产额外供暖成本约1.78亿至3.13亿欧元/年；另一项以8,000多家公司比较九个行星边界中的四类可测压力。前者是压力测试，非崩溃预测。",
+      "why_it_matters": "投资者可把传统气候情景未覆盖的临界点风险转化为资产级压力测试，同时把碳足迹与水、土地及生物多样性压力分开衡量，避免单一减碳指标替代自然风险分析。",
+      "url": "https://www.msci-institute.com/education/climate-scholars-program/what-tipping-points-and-planetary-boundaries-mean-for-portfolios-findings-from-the-msci-institutes-exeter-scholars/",
+      "themes": [
+        "可持续金融",
+        "气候与能源",
+        "自然与生物多样性"
+      ],
+      "regions": [
+        "欧洲",
+        "全球"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-issb-compliance-guidance-20261215",
+      "source_id": "issb",
+      "institute": "国际可持续准则理事会／IFRS基金会",
+      "published_at": "2026-12-15",
+      "change_type": "新增内容",
+      "content_type": "方法与工具",
+      "title": "ISSB发布合规声明实施材料：必须明确且无保留",
+      "original_title": "Stating compliance with ISSB Standards",
+      "summary": "IFRS基金会教育材料解释，只有在应用ISSB准则全部要求时，企业才能作出明确且无保留的合规声明，不能以“部分符合”“除外符合”或模糊的“参照、对齐”表述替代。材料同时说明重大性、法定豁免、首年过渡安排、比例性机制和司法辖区额外要求如何影响合规判断；材料本身不增加准则要求。",
+      "why_it_matters": "企业和鉴证机构可据此区分完整采用、部分采用和本地变体，避免把对齐声明误写成ISSB合规声明；投资者也可据披露基础判断可比性边界。",
+      "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/issb-standards/stating-compliance-with-issb-standards.pdf",
+      "themes": [
+        "可持续金融",
+        "披露与鉴证"
+      ],
+      "regions": [
+        "全球"
+      ],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-iea-africa-transmission-finance-20261215",
+      "source_id": "iea",
+      "institute": "国际能源署（IEA）",
+      "published_at": "2026-12-15",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "非洲输电网络未来十年需约750亿美元投资",
+      "original_title": "Financing Transmission Networks in Africa",
+      "summary": "IEA估算非洲未来十年输电网络需要约750亿美元投资，而过去十年年均投资约25亿美元；约70%的融资来自国家输电企业，私营投资仍有限。报告结合各国案例分析项目规划、监管确定性、公用事业财务健康、风险分配以及开发性金融和公私合作如何动员资本，并以情景分析评估电网扩张效果。",
+      "why_it_matters": "电网开发商和融资方可据此拆分投资缺口、监管和公用事业信用约束，设计开发性金融与私营资本的风险分担，而不能只用资金规模判断项目可融资性。",
+      "url": "https://www.iea.org/reports/financing-transmission-networks-in-africa",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "非洲"
+      ],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-msci-el-nino-ski-20261214",
+      "source_id": "msci",
+      "institute": "MSCI",
+      "published_at": "2026-12-14",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "厄尔尼诺并非同一场冬天：滑雪场的局地气候风险",
+      "original_title": "One El Niño, Different Winters for Ski Resorts",
+      "summary": "MSCI用1951—2025年气候数据和10,955家北半球运营滑雪场，分析厄尔尼诺增强与12月至次年4月温度、降水的历史关联。近73%的滑雪场历史上更暖，超过45%更干，但同一区域内差异明显；数据截至2025年12月31日，属于历史响应分析，不是2026—27季预测。",
+      "why_it_matters": "资产管理人可把区域气候信号下钻到具体地点，识别滑雪场及其他地理分散资产的物理风险暴露，避免以区域平均掩盖局地差异。",
+      "url": "https://www.msci.com/research-and-insights/blog-post/one-el-nino-different-winters-for-ski-resorts",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "全球"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-unepfi-cop31-debrief-20261214",
+      "source_id": "unepfi",
+      "institute": "联合国环境规划署金融倡议（UNEP FI）",
+      "published_at": "2026-12-14",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "UNEP FI复盘COP31：气候谈判结果对金融机构的含义",
+      "original_title": "Policy De-brief on UNFCCC COP31",
+      "summary": "UNEP FI政策简报梳理COP31在安塔利亚的谈判结果及会后进展，覆盖气候融资、第二次全球盘点、适应、减缓、损失与损害、公正转型和国际碳市场，并讨论这些政策变化如何影响银行、保险公司和投资者的国家政策、监管框架、行业转型路径与投资机会。",
+      "why_it_matters": "金融机构可用该简报把国际气候政策结果映射到融资政策、监管准备和新兴市场资本动员；其中对投资机会的判断属于政策分析，不等于已生效的监管义务。",
+      "url": "https://www.unepfi.org/themes/climate-change/policy-de-brief-on-unfccc-cop31/",
+      "themes": [
+        "可持续金融",
+        "气候与能源"
+      ],
+      "regions": [
+        "全球"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
       "id": "market-unepfi-asia-adaptation-20261211",
       "source_id": "unepfi",
       "institute": "联合国环境规划署金融倡议（UNEP FI）",
@@ -287,6 +402,29 @@
       ],
       "regions": [
         "亚太"
+      ],
+      "industry_tags": [],
+      "related_policy_ids": [],
+      "theme": "可持续金融"
+    },
+    {
+      "id": "research-cdp-disclosure-factsheet-20261211",
+      "source_id": "cdp",
+      "institute": "CDP",
+      "published_at": "2026-12-11",
+      "change_type": "新增内容",
+      "content_type": "研究与数据",
+      "title": "CDP 2026披露数据：超2万家企业覆盖六类环境议题",
+      "original_title": "Disclosure Data Factsheet 2026",
+      "summary": "CDP披露数据事实表称，2026年有超过20,300家企业通过CDP披露气候变化、森林、水安全、生物多样性和塑料等数据，覆盖全球市值约63%。首次纳入海洋问题后共有570家公司披露海洋数据，其中日本、巴西、美国和中国合计292家；另有超过10,000家企业填报中小企业问卷。",
+      "why_it_matters": "金融机构可将CDP披露覆盖度与主题缺口作为环境数据尽调的背景指标，但应区分披露数量、市值覆盖和实际环境绩效，不能把披露本身当作评级结论。",
+      "url": "https://www.cdp.net/en/insights/disclosure-data-factsheet-2026",
+      "themes": [
+        "可持续金融",
+        "自然与生物多样性"
+      ],
+      "regions": [
+        "全球"
       ],
       "industry_tags": [],
       "related_policy_ids": [],
@@ -359,7 +497,9 @@
       "industry_tags": [],
       "related_policy_ids": [],
       "theme": "可持续金融"
-    },
+    }
+  ],
+  "previews": [
     {
       "id": "market-nzaoa-observer-20261126",
       "source_id": "unepfi",
@@ -368,10 +508,6 @@
       "change_type": "新增内容",
       "content_type": "市场实践",
       "title": "净零资产所有者联盟新增观察员加入路径",
-      "original_title": "NZAOA opens new ‘observer’ pathway for asset owners; retains 1.5°C pledge",
-      "summary": "联盟通过治理更新，新增资产所有者观察员身份，观察员可在最长三年内争取成为正式签署方。正式签署方的目标和进展可由联盟或满足同等最低要求的独立第三方审查；更新后的承诺声明保留对《巴黎协定》目标的支持。",
-      "why_it_matters": "有助于判断资产所有者的参与身份与审查安排；观察员不等同于已作正式净零承诺的签署方。",
-      "url": "https://www.unepfi.org/industries/investment/nzaoa-opens-new-observer-pathway-for-asset-owners-retains-1-5c-pledge/",
       "themes": [
         "可持续投资",
         "气候与能源"
@@ -389,10 +525,6 @@
       "change_type": "新增内容",
       "content_type": "方法与工具",
       "title": "Climate Bonds 更新电网绿色认证标准",
-      "original_title": "Climate Bonds expands green Certification eligibility for electricity grids, opening new opportunity for emerging markets",
-      "summary": "新版输配电与储能认证标准保留原有科学门槛，并为有可信政策和承诺、迈向 2050 年近净零电力系统的电网新增资格路径。适用范围含主电网、微电网和符合条件的储能资产，并引入环境不造成重大损害要求。",
-      "why_it_matters": "为判断转型中的电网项目何时可能获得该机构的绿色认证提供依据；它是认证标准，不是通用法定义务。",
-      "url": "https://www.climatebonds.net/news-events/blog/climate-bonds-expands-green-certification-eligibility-electricity-grids-opening-new-opportunity-emerging-markets",
       "themes": [
         "可持续金融",
         "气候与能源"
@@ -410,10 +542,6 @@
       "change_type": "新增内容",
       "content_type": "方法与工具",
       "title": "转型性气候融资工作论文公开征询",
-      "original_title": "Transformational Finance for Climate: From theory of change to implementation – COP31 working paper",
-      "summary": "工作论文征询稿提出四步方法：由各国主导，识别系统性障碍，筛选具有转型潜力的措施，并协调融资与伙伴推进实施。作者建议衔接国家自主贡献和适应计划，让私营部门更早参与可融资方案设计。",
-      "why_it_matters": "可用于分析国家气候目标如何转成项目和融资安排；框架是作者建议，并非获通过的国际规则。",
-      "url": "https://www.unepfi.org/themes/climate-change/blog-transformational-finance-for-climate-cop31/",
       "themes": [
         "可持续金融",
         "气候与能源"
@@ -431,10 +559,6 @@
       "change_type": "新增内容",
       "content_type": "研究与数据",
       "title": "《世界能源展望2026》：能源安全与转型路径",
-      "original_title": "World Energy Outlook 2026",
-      "summary": "IEA结合最新能源数据与多种情景，分析能源供给冲击、技术选择和政策应对对能源安全、可负担性、排放及经济发展的影响。",
-      "why_it_matters": "为研判能源价格风险、电力需求及长期转型提供情景参考。",
-      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
       "themes": [
         "气候与能源"
       ],
@@ -453,10 +577,6 @@
       "change_type": "新增内容",
       "content_type": "研究与数据",
       "title": "识别支持可持续金融分类标准动员资金的政策工具",
-      "original_title": "Identifying Policy Levers that Support Taxonomies in Mobilising Finance",
-      "summary": "报告研究可持续金融分类标准如何嵌入政策框架，支持资金流向气候和环境目标，重点分析中国和欧盟。机构指出，符合分类标准的数据有限，限制了对政策实际效果的评估。",
-      "why_it_matters": "有助于理解绿色金融标准、配套政策与数据如何共同影响融资实践。",
-      "url": "https://www.climatebonds.net/data-insights/publications/identifying-policy-levers-support-taxonomies-mobilising-finance",
       "themes": [
         "可持续金融"
       ],
@@ -473,10 +593,6 @@
       "change_type": "新增内容",
       "content_type": "研究与数据",
       "title": "净零资产所有者联盟2026年进展报告",
-      "original_title": "NZAOA 2026 Progress Report",
-      "summary": "报告称，联盟成员2025年气候解决方案投资达7,870亿美元，2023年为5,550亿美元；首个目标周期内88%的目标完全实现。统计范围限于联盟及其报告口径。",
-      "why_it_matters": "提供资产所有者目标完成及气候解决方案投资的实践数据。",
-      "url": "https://www.unepfi.org/publications/nzaoa-2026-progress-report/",
       "themes": [
         "可持续金融"
       ],
@@ -484,9 +600,7 @@
       "industry_tags": [],
       "related_policy_ids": [],
       "theme": "可持续金融"
-    }
-  ],
-  "previews": [
+    },
     {
       "id": "research-550522bfe6f845",
       "source_id": "msci",
